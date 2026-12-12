@@ -3,7 +3,7 @@
    - data/*.json：stale-while-revalidate
    - 地圖圖磚：只快取使用者實際看過的，有上限，不預抓
    - YouTube、攝影機圖片、縮圖：完全不經手，一律走網路 */
-const VERSION = 'v1.0.2';
+const VERSION = 'v1.0.3';
 const SHELL = 'hk-shell-' + VERSION;
 const DATA = 'hk-data-' + VERSION;
 const TILES = 'hk-tiles-1';            // 圖磚快取跨版本沿用

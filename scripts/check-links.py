@@ -157,7 +157,8 @@ def classify_embed(info):
 
 def parse_channel_live(html):
     """解析 /channel/<UC…>/live：canonical 指向哪裡、是否真的在直播。"""
-    out = {"videoId": None, "isLive": '"isLive":true' in html, "toChannel": False,
+    # 預定直播的頁面也帶 "isLive":true，但同時有 "isUpcoming":true（2026-12-12 實測）；那不算正在直播
+    out = {"videoId": None, "isLive": '"isLive":true' in html and '"isUpcoming":true' not in html, "toChannel": False,
            "missing": False, "hasCanonical": False}
     m = re.search(r'<link rel="canonical" href="([^"]+)"', html)
     if m:

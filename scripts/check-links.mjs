@@ -136,7 +136,8 @@ function classifyEmbed(info) {
 
 /** 解析 /channel/<UC…>/live：canonical 指向哪裡、是否真的在直播。 */
 function parseChannelLive(html) {
-  const out = { videoId: null, isLive: html.includes('"isLive":true'), toChannel: false, missing: false, hasCanonical: false };
+  // 預定直播的頁面也帶 "isLive":true，但同時有 "isUpcoming":true（2026-12-12 實測）；那不算正在直播
+  const out = { videoId: null, isLive: html.includes('"isLive":true') && !html.includes('"isUpcoming":true'), toChannel: false, missing: false, hasCanonical: false };
   const m = html.match(/<link rel="canonical" href="([^"]+)"/);
   if (m) {
     out.hasCanonical = true;

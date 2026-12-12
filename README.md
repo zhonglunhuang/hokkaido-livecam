@@ -33,7 +33,7 @@ fonts/
   OFL-Iansui.txt        字型授權（必須與字型一起保留）
 img/
   scene-*.svg       沒有縮圖時顯示的手繪示意圖，共 11 張（160×160，會被裁成圓形）
-  paper-light.png  paper-dark.png  paper.png    128×128 可重複的紙紋
+  paper-light*.png  paper-dark*.png    可重複的紙紋（80px 磚，各有 1x／2x／3x 三種密度：-1x、無後綴、-3x）
 icons/              favicon 與 PWA 圖示
 vendor/             Leaflet 與 Leaflet.markercluster（連同授權檔）
 scripts/

@@ -17,7 +17,7 @@ const mqReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 const mqDark = window.matchMedia('(prefers-color-scheme: dark)');
 const mqRail = window.matchMedia('(min-width:1024px),(orientation:landscape) and (max-height:500px)');
 const reduced = () => mqReduced.matches;
-const VERSION = '1.0.2';
+const VERSION = '1.0.3';
 const HOKKAIDO = { s: 41.30, n: 45.60, w: 139.30, e: 145.90 };   // 與 livecam-data-audit 的範圍框一致
 const inHokkaido = (lat, lng) => lat >= HOKKAIDO.s && lat <= HOKKAIDO.n && lng >= HOKKAIDO.w && lng <= HOKKAIDO.e;
 const TABS = ['nearby', 'map', 'spots', 'favs'];

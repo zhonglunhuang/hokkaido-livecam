@@ -18,7 +18,7 @@
      再補 research/cameras-*.md 出現的漢字（依出現次數由多到少），在大小上限內能放多少放多少。
      正式資料還沒整理完時，用它先把可能出現的地名字備好。
 
-大小上限預設 260 KB。第 1、2 層超過上限時，照 skill 的做法把第 2 層縮成只收短名稱與景點名；
+大小上限預設 272 KB。第 1、2 層超過上限時，照 skill 的做法把第 2 層縮成只收短名稱與景點名；
 還是超過就照樣產出並以結束碼 1 提醒。檔案不存在一律略過、不報錯；可重複執行，輸出固定。
 """
 import argparse
@@ -177,7 +177,7 @@ def ordered(chars):
 def main():
     ap = argparse.ArgumentParser(description="重新產生芫荽手寫字型子集")
     ap.add_argument("--font", help="Iansui-Regular.ttf 的路徑（也可用環境變數 IANSUI_TTF）")
-    ap.add_argument("--max-kb", type=float, default=260.0, help="大小上限（KB），預設 260")
+    ap.add_argument("--max-kb", type=float, default=272.0, help="大小上限（KB），預設 272")
     ap.add_argument("--no-research", action="store_true", help="不用 research/ 的漢字補字")
     ap.add_argument("--check", action="store_true", help="只檢查資料用字是否都在現有子集裡")
     args = ap.parse_args()
