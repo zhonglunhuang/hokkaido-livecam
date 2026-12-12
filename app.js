@@ -17,7 +17,7 @@ const mqReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 const mqDark = window.matchMedia('(prefers-color-scheme: dark)');
 const mqRail = window.matchMedia('(min-width:1024px),(orientation:landscape) and (max-height:500px)');
 const reduced = () => mqReduced.matches;
-const VERSION = '1.0.1';
+const VERSION = '1.0.2';
 const HOKKAIDO = { s: 41.30, n: 45.60, w: 139.30, e: 145.90 };   // 與 livecam-data-audit 的範圍框一致
 const inHokkaido = (lat, lng) => lat >= HOKKAIDO.s && lat <= HOKKAIDO.n && lng >= HOKKAIDO.w && lng <= HOKKAIDO.e;
 const TABS = ['nearby', 'map', 'spots', 'favs'];
@@ -66,7 +66,7 @@ const state = {
   cams: [], camById: new Map(), spots: [], spotById: new Map(),
   tab: null, openCam: null, openSpot: null,
   favs: new Set(), filter: { q: '', types: new Set(), scenes: new Set(), favOnly: false }, openAreas: new Set(), shutAreas: new Set(),
-  center: null, geo: { status: 'idle' }, radius: 20, nearLimit: 25, pickerOpen: false,
+  center: null /* boot() 一定會填：沒選過就是 DEFAULT_CENTER */, geo: { status: 'idle' }, radius: 20, nearLimit: 25, pickerOpen: false,
   saver: root.classList.contains('saver'), mapOk: false, player: null, dirty: new Set(TABS)
 };
 
@@ -297,7 +297,8 @@ function camDist(cam) {
   const c = state.center; if (!c || !cam.hasPos) return null;
   return { km: haversine(c.lat, c.lng, cam.lat, cam.lng), approx: (c.acc > 1000) || cam.approx };
 }
-const distText = cam => { const d = camDist(cam); return d ? fmtDist(d.km, d.approx) : ''; };
+/* 預設中心（札幌）不是使用者的位置：只有「我附近」頁（上方有寫明以札幌為中心）才在雪球上標距離 */
+const distText = cam => { if (isDefault() && state.tab !== 'nearby') return ''; const d = camDist(cam); return d ? fmtDist(d.km, d.approx) : ''; };
 /* 木牌上的名稱：括號內、括號外各包成一個不拆開的區塊，換行點優先落在括號前後，不會落在括號中間（一行放不下才在區塊內換行） */
 const plateName = s => { const parts = esc(s).split(/(（[^（）]*）|\([^()]*\))/).filter(Boolean); return parts.length < 2 ? parts.join('') : parts.map(t => `<span class="nb">${t}</span>`).join(''); };
 function globeHtml(cam, size, i) {
@@ -329,7 +330,12 @@ const wobbleIO = 'IntersectionObserver' in window ? new IntersectionObserver(es 
 function watchGlobes(el) { if (wobbleIO && !reduced()) $$('.globe', el).forEach(g => wobbleIO.observe(g)); }
 
 /* ================= 我附近 ================= */
-function setCenter(c) { state.center = c; state.nearLimit = 25; markDirty(); }
+/* 預設中心：札幌市中心（大通公園）。使用者 2026-12-12 指定：一進站就以札幌列出附近鏡頭，不先問定位、不先要人選地點。
+   kind 'default' 不是使用者的位置：不畫「你在這裡」、文案不說「離你」。ref 對應景點選單裡的大通公園。 */
+const DEFAULT_CENTER = { kind: 'default', lat: 43.0599, lng: 141.3475, acc: 0, label: '札幌', ref: 's:douou-spot-odori' };
+const isDefault = () => !state.center || state.center.kind === 'default';
+const GEO_KEEP = 864e5;   // 上次定位記 24 小時；更久就回到札幌（人多半已經移動了）
+function setCenter(c) { state.center = c || Object.assign({}, DEFAULT_CENTER); state.nearLimit = 25; markDirty(); }
 function areaOf(lat, lng) {
   let best = null, bd = 1e9;
   state.cams.forEach(c => { if (!c.hasPos) return; const d = haversine(lat, lng, c.lat, c.lng); if (d < bd) { bd = d; best = c; } });
@@ -341,9 +347,9 @@ function locate(done) {
   state.geo = { status: 'locating' }; if (state.tab === 'nearby') renderNearby();
   navigator.geolocation.getCurrentPosition(pos => {
     const lat = pos.coords.latitude, lng = pos.coords.longitude, acc = pos.coords.accuracy || 0;
-    if (!inHokkaido(lat, lng)) {
-      state.geo = { status: 'outside' }; store.del('lastGeo');
-      if (state.center && state.center.kind === 'geo') setCenter(null);
+    if (!inHokkaido(lat, lng) || acc > 50000) {   // 不在北海道，或誤差大到連在哪個地區都分不出來：退回札幌（手動選過的地點則維持）
+      state.geo = { status: inHokkaido(lat, lng) ? 'coarse' : 'outside' }; store.del('lastGeo');
+      if (state.center.kind === 'geo') setCenter(null);
       return fin(false);
     }
     const me = { kind: 'geo', lat, lng, acc, ts: Date.now() };
@@ -352,7 +358,7 @@ function locate(done) {
   }, err => {
     state.geo = { status: err && err.code === 1 ? 'denied' : err && err.code === 3 ? 'timeout' : 'unavailable' };
     const last = store.get('lastGeo');
-    if (err && err.code !== 1 && last && Number.isFinite(last.lat) && Date.now() - last.ts < 864e5 && !(state.center && state.center.kind === 'manual')) setCenter(Object.assign({}, last, { kind: 'geo', stale: true }));
+    if (err && err.code !== 1 && last && Number.isFinite(last.lat) && Date.now() - last.ts < GEO_KEEP && state.center.kind !== 'manual') setCenter(Object.assign({}, last, { kind: 'geo', stale: true }));
     fin(false);
   }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });   // 預設 timeout 是 Infinity，一定要明確設定
 }
@@ -378,35 +384,28 @@ function pickerHtml() {
   byArea(state.spots.filter(s => s.hasPos && s.area && s.cams.length), s => s).forEach(s => { if (seen.has(s.area)) return; seen.add(s.area); const i = areaIdx(s.area); if (i >= 0 && AREAS[i][1]) top.push([s.area]); });
   const groups = new Map();
   byArea(state.spots.filter(s => s.hasPos), s => s).forEach(s => { const k = [s.region, s.area].filter(Boolean).join('・') || '其他'; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(s); });
-  const cur = state.center && state.center.kind === 'manual' ? state.center.ref : '';
-  return '<div class="panel framed" id="picker"><h3 id="pickerH">改選景點當中心</h3><p class="sub">不用開定位。選一個地區或景點，就依它的位置排出最近的鏡頭。</p>' +
+  const cur = state.center.kind !== 'geo' ? state.center.ref || '' : '';
+  return '<div class="panel framed" id="picker"><h3 id="pickerH">更換地點</h3><p class="sub">不用開定位。選一個地區或景點，就依它的位置排出最近的鏡頭。</p>' +
     '<div class="chips" role="group" aria-label="選擇地區">' + top.map(a => `<button type="button" class="chip" data-center="a:${esc(a[0])}" aria-pressed="${cur === 'a:' + a[0]}"><span>${esc(a[0])}</span></button>`).join('') + '</div>' +
     '<label class="field">或選一個景點<select id="pickSpot"><option value="">請選擇景點…</option>' +
     Array.from(groups.entries()).map(g => `<optgroup label="${esc(g[0])}">` + g[1].map(s => `<option value="s:${esc(s.id)}"${cur === 's:' + s.id ? ' selected' : ''}>${esc(s.zh)}</option>`).join('') + '</optgroup>').join('') +
     '</select></label></div>';
 }
 function renderNearby() {
-  const p = $('#page-nearby'), c = state.center, g = state.geo;
-  let h = `<div><h2 class="h2" id="h-nearby">${HOLLY}${c ? (c.kind === 'geo' ? '離你最近的雪球' : '離這裡最近的雪球') : '我附近的雪球'}</h2>${SQUIG}</div>`;
+  const p = $('#page-nearby'), c = state.center, g = state.geo, dflt = c.kind === 'default';
+  let h = `<div><h2 class="h2" id="h-nearby">${HOLLY}${c.kind === 'geo' ? '離你最近的雪球' : dflt ? '札幌市中心附近的雪球' : '離這裡最近的雪球'}</h2>${SQUIG}</div>`;
   if (!state.loaded) { p.innerHTML = h + loadingHtml(); return; }
-  const msgs = {
-    denied: ['未取得定位權限。', '可改用手動選擇地點，或到瀏覽器設定重新允許定位。', '<button type="button" class="mini-btn plain" data-act="reload">重新整理</button>'],
-    unavailable: ['目前無法取得位置（訊號不佳或在室內）。', '可以再試一次，或改用手動選擇地點。', ''],
-    timeout: ['定位逾時，請再試一次。', c && c.stale ? '先沿用之前的位置。' : '也可以改用手動選擇地點。', ''],
-    outside: ['你目前不在北海道。', '出發前可先瀏覽各景點；抵達後這裡會顯示離你最近的鏡頭。', '<a class="mini-btn plain" href="#spots">瀏覽全部景點</a>']
-  }[g.status];
-  const msgHtml = msgs ? `<div class="msg" role="status">${msgs[0]}<small>${msgs[1]}</small>${msgs[2] ? '<div style="margin-top:8px">' + msgs[2] + '</div>' : ''}</div>` : '';
-  if (g.status === 'locating') h += '<p class="msg" role="status">正在取得你的位置…<small>最多等 10 秒；也可以直接在下面選一個地點。</small></p>';
-  if (c) {
-    const title = c.kind === 'geo' ? '你在 ' + esc(areaOf(c.lat, c.lng)) + ' 一帶' : '以 ' + esc(c.label) + ' 為中心';
-    const sub = c.kind === 'geo' ? (c.stale ? '使用 ' + ago(c.ts) + '的位置' : c.acc > 1000 ? '位置為約略值（±' + Math.max(1, Math.round(c.acc / 1000)) + ' 公里）' : '依直線距離由近到遠排好了') : '依直線距離由近到遠';
-    h += msgHtml + `<div class="here framed">${PIN}<div class="txt"><b>${title}</b><span>${sub}</span></div><div class="acts2">` +
-      `<button type="button" class="mini-btn" data-act="locate">${c.kind === 'geo' ? '重新定位' : '使用我的位置'}</button>` +
+  // 定位失敗一律一行說明，清單照常列出（退回札幌；選過地點或有舊位置就沿用）
+  const why = { denied: '沒有取得定位權限', unavailable: '目前抓不到你的位置', timeout: '定位逾時', outside: '你目前不在北海道', coarse: '定位不夠準確' }[g.status];
+  if (why) h += `<p class="msg" role="status">${why}，${c.kind === 'geo' ? '先沿用之前的位置' : '先以' + (dflt ? '札幌' : '「' + esc(c.label) + '」') + '為中心'}。</p>`;
+  if (g.status === 'locating') h += '<p class="msg" role="status">正在找你的位置…<small>最多等 10 秒。</small></p>';
+  {
+    const title = c.kind === 'geo' ? '你在 ' + esc(areaOf(c.lat, c.lng)) + ' 一帶' : '以' + (dflt ? '札幌' : ' ' + esc(c.label) + ' ') + '為中心';
+    const sub = c.kind === 'geo' ? (c.stale ? '使用 ' + ago(c.ts) + '的位置' : c.acc > 1000 ? '位置為約略值（±' + Math.max(1, Math.round(c.acc / 1000)) + ' 公里）' : '依直線距離由近到遠排好了') : dflt ? '大通公園起算，由近到遠' : '依直線距離由近到遠';
+    h += `<div class="here framed">${PIN}<div class="txt"><b>${title}</b><span>${sub}</span></div><div class="acts2">` +
+      `<button type="button" class="mini-btn" data-act="locate"${g.status === 'locating' ? ' disabled' : ''}>${c.kind === 'geo' ? '重新定位' : '使用我的位置'}</button>` +
       `<button type="button" class="mini-btn plain" data-act="picker" aria-expanded="${state.pickerOpen}">更換地點</button></div></div>`;
     if (state.pickerOpen) h += pickerHtml();
-  } else {
-    h += `<div class="panel framed"><p>開啟定位，就能依距離列出離你最近的即時影像。位置只在手機上使用，不會上傳。</p>${msgHtml}` +
-      `<button type="button" class="btn primary tall" data-act="locate"${g.status === 'locating' ? ' disabled' : ''}>${PIN}${g.status === 'idle' || g.status === 'locating' ? '使用我的位置' : '再試一次定位'}</button></div>` + pickerHtml();
   }
   if (c) {
     const all = state.cams.filter(x => x.hasPos).map(x => ({ cam: x, km: haversine(c.lat, c.lng, x.lat, x.lng) })).sort((a, b) => a.km - b.km);
@@ -419,7 +418,7 @@ function renderNearby() {
       // 大雪球：範圍內「可在站內直接看、而且狀態已確認」的最近一台；沒有才退回最近的一台。其餘全部保留，仍依距離排
       let hi = list.findIndex(x => x.cam.mode !== 'link' && camState(x.cam) === 'live'); if (hi < 0) hi = 0;
       const hero = list[hi].cam, others = list.filter((x, i) => i !== hi), rest = others.slice(0, state.nearLimit - 1), left = others.length - rest.length;
-      const call = hi === 0 ? (c.kind === 'geo' ? '離你最近！' : '離這裡最近！') : hero.mode === 'yt' ? '最近的直播！' : '最近的畫面！';
+      const call = hi === 0 ? (c.kind === 'geo' ? '離你最近！' : dflt ? '離市中心最近！' : '離這裡最近！') : hero.mode === 'yt' ? '最近的直播！' : '最近的畫面！';
       h += '<div class="nearby-body"><div class="col-hero"><div class="hero">' + guide(call) + decoTree('l') + decoMan('r') + globeHtml(hero, 'lg', 0) + '</div></div><div class="col-rest">' +
         (rest.length ? `<div><h2 class="h2">${hi === 0 ? '再走遠一點' : '附近的其他鏡頭'}</h2><p class="sub">${hi === 0 ? '' : '大雪球是最近一台能直接在這裡看的。'}點一下雪球，搖一搖就看得到現場。距離是直線距離，由近到遠，共 ${list.length} 台。</p></div><div class="grid2">` + rest.map((x, i) => globeHtml(x.cam, 'sm', i + 1)).join('') + '</div>' : '<p class="sub">這個範圍內只有這一台。把範圍放大看看。</p>') +
         (left > 0 ? `<button type="button" class="btn" data-act="more">再看 ${Math.min(24, left)} 台</button>` : '') + '</div></div>';
@@ -746,7 +745,7 @@ function updateMe() {
 }
 function renderMapSide() {
   const el = $('#mapSide'); if (!el) return;
-  const c = state.center;
+  const c = isDefault() ? null : state.center;   // 預設札幌不是使用者的位置：地圖清單不依它排序、不標距離
   let list = filteredSpots().filter(r => r.cams.length && r.spot.hasPos).map(r => ({ r, km: c ? Math.min.apply(null, r.cams.filter(x => x.hasPos).map(x => haversine(c.lat, c.lng, x.lat, x.lng)).concat(haversine(c.lat, c.lng, r.spot.lat, r.spot.lng) + 1e-9)) : null }));
   if (c) list.sort((a, b) => a.km - b.km);
   el.innerHTML = `<h2 class="h2">${HOLLY}雪球地圖</h2><p class="sub">${list.length} 個景點${filterActive() ? '（已套用「景點」頁的篩選）' : ''}${c ? '，由近到遠' : ''}。點一列，地圖會移到那裡。</p>` +
@@ -760,7 +759,7 @@ function showSpot(id) {
   [prev, id].forEach(k => { const m = k && markers.get(k); if (m) m.setIcon(spotIcon(m._spot, m._cams)); });
   $$('#mapSide [data-spot]').forEach(b => b.setAttribute('aria-current', String(b.dataset.spot === state.openSpot)));
   if (!sp) { card.hidden = true; card.innerHTML = ''; return; }
-  const m = markers.get(id), cams = m ? m._cams : sp.cams, c = state.center;
+  const m = markers.get(id), cams = m ? m._cams : sp.cams, c = isDefault() ? null : state.center;
   const ds = c ? cams.map(camDist).filter(Boolean).sort((a, b) => a.km - b.km) : [];
   const km = ds.length ? fmtDist(ds[0].km, ds[0].approx) : '';
   card.innerHTML = `<div class="hd"><div><h3 id="spotCardH" tabindex="-1">${esc(sp.zh)}</h3><p>${sp.ja && sp.ja !== sp.zh ? `<span lang="ja">${esc(sp.ja)}</span>・` : ''}${esc([sp.region, sp.area].filter(Boolean).join('・'))}${km ? '・最近的鏡頭距離 ' + esc(km) : ''}・${cams.length} 台鏡頭</p></div>` +
@@ -903,7 +902,7 @@ function renderSheet(cam) {
     '<div class="under"><div class="under" id="shLive" aria-live="polite"></div>' +
     (mode === 'link' && extUrl(cam) ? ext(extUrl(cam), isYt(extUrl(cam)) ? '到 YouTube 看 ↗' : '開啟外部網站 ↗（日文）', 'btn primary tall') : '') +
     notes.map(n => `<p>${esc(n)}</p>`).join('') + links.filter(Boolean).map(l => `<p class="soft">${l}</p>`).join('') + '</div>' +
-    `<div class="dist">${d ? '距離' + (state.center.kind === 'geo' ? '你' : '「' + esc(state.center.label) + '」') + ' ' + esc(fmtDist(d.km, d.approx)) : esc(place)}<span>${esc([d && place, d && '直線距離', cam.approx && '攝影機位置為約略值', cam.noPos && '位置未公開'].filter(Boolean).join('・'))}</span></div>` +
+    `<div class="dist">${d ? (state.center.kind === 'geo' ? '距離你' : isDefault() ? '距札幌市中心' : '距離「' + esc(state.center.label) + '」') + ' ' + esc(fmtDist(d.km, d.approx)) : esc(place)}<span>${esc([d && place, d && '直線距離', cam.approx && '攝影機位置為約略值', cam.noPos && '位置未公開'].filter(Boolean).join('・'))}</span></div>` +
     '<dl class="facts">' +
     (cam.operator ? `<dt>營運單位</dt><dd>${esc(cam.operator)}</dd>` : '') +
     (cam.viewTarget ? `<dt>拍攝內容</dt><dd>${esc(cam.viewTarget)}</dd>` : '') +
@@ -957,7 +956,8 @@ function openCam(id, from) {
 }
 
 /* ================= 路由 ================= */
-function defaultTab() { return isTokyoTz ? 'nearby' : state.favs.size ? 'favs' : 'spots'; }
+/* 預設首頁一律「我附近」（使用者 2026-12-12 指定）；網址帶 hash 時由 route() 先照 hash */
+function defaultTab() { return 'nearby'; }
 function parseHash() {
   const h = location.hash.replace(/^#\/?/, ''), i = h.indexOf('/'), a = i < 0 ? h : h.slice(0, i);
   let b = i < 0 ? '' : h.slice(i + 1); try { b = decodeURIComponent(b); } catch (e) { /* 原樣使用 */ }
@@ -990,12 +990,12 @@ function setTab(tab) {
 function route() {
   const r = parseHash();
   if (r.cam) {
-    if (!state.tab) setTab(defaultTab() === 'nearby' ? 'nearby' : 'spots');
+    if (!state.tab) setTab(defaultTab());
     if (state.loaded || state.loadError) openSheetUI(r.cam);
     return;
   }
   closeSheetUI();
-  setTab(r.tab || state.tab || defaultTab());
+  setTab(r.tab || (location.hash.length > 1 && state.tab) || defaultTab());   // 沒有 hash（含按返回退到進站那一筆）＝預設首頁；#main 這類頁內錨點則留在原分頁
   if (state.tab === 'map') { if (state.loaded) showSpot(r.spot || null); } else if (state.openSpot) showSpot(null);
   document.title = TAB_TITLE[state.tab] + '｜北海道雪球追景';
 }
@@ -1099,7 +1099,8 @@ function boot() {
   const r = Number(store.get('radius', 20)); state.radius = [5, 20, 50, 0].includes(r) ? r : 20;
   const manual = store.get('manual'), last = store.get('lastGeo');
   if (manual && Number.isFinite(manual.lat) && Number.isFinite(manual.lng)) state.center = Object.assign({}, manual, { kind: 'manual' });
-  else if (last && Number.isFinite(last.lat) && Date.now() - last.ts < 30 * 60000) state.center = Object.assign({}, last, { kind: 'geo', stale: true });   // 不呼叫定位，只沿用半小時內的舊位置
+  else if (last && Number.isFinite(last.lat) && Number.isFinite(last.lng) && Date.now() - last.ts < GEO_KEEP) state.center = Object.assign({}, last, { kind: 'geo', stale: true });   // 不呼叫定位，只沿用 24 小時內的舊位置（畫面會標「使用 X 前的位置」）
+  else state.center = Object.assign({}, DEFAULT_CENTER);   // 沒選過：札幌市中心
   syncTheme(); buildAmbient();
   { const cl = $('#contactLine'), ch = contactHtml(); if (cl && ch) { cl.innerHTML = ch; cl.hidden = false; } }
   if (reduced() && store.get('snow') !== true) root.classList.add('no-snow');
