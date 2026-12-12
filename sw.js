@@ -1,9 +1,10 @@
 /* 北海道雪球追景 service worker
    - app shell 預先快取（改版時改 VERSION，舊快取會在啟用時清掉）
-   - data/*.json：stale-while-revalidate
+   - data/cameras.json、spots.json：stale-while-revalidate；背景拿到內容不同的新資料時通知頁面（頁面只提示，不自動重載）
+   - data/health.json：網路優先，3 秒逾時或離線才用快取（每日檢查結果第一次開啟就生效）
    - 地圖圖磚：只快取使用者實際看過的，有上限，不預抓
    - YouTube、攝影機圖片、縮圖：完全不經手，一律走網路 */
-const VERSION = 'v1.0.3';
+const VERSION = 'v1.0.4';
 const SHELL = 'hk-shell-' + VERSION;
 const DATA = 'hk-data-' + VERSION;
 const TILES = 'hk-tiles-1';            // 圖磚快取跨版本沿用
@@ -86,12 +87,38 @@ async function otherPage(request) {
 async function staleWhileRevalidate(event) {
   const cache = await caches.open(DATA);
   const hit = await cache.match(event.request, { ignoreSearch: true });
-  const update = fetch(event.request).then(res => {
-    if (res.ok && res.type === 'basic') return cache.put(event.request.url.split('?')[0], res.clone()).then(() => res);   // 404 與錯誤回應不進快取
+  const oldText = hit ? hit.clone().text().catch(() => null) : null;   // 要在把 hit 交給頁面之前先複製，之後 body 就被讀走了
+  const update = fetch(event.request).then(async res => {
+    if (!(res.ok && res.type === 'basic')) return res;   // 404 與錯誤回應不進快取
+    const old = await oldText;
+    const text = old == null ? null : await res.clone().text().catch(() => null);
+    await cache.put(event.request.url.split('?')[0], res.clone());
+    if (old != null && text != null && old !== text) {   // 這次畫面用的是舊資料，而新資料內容不同：告訴頁面
+      const list = await self.clients.matchAll({ type: 'window' });
+      list.forEach(c => c.postMessage({ type: 'DATA_UPDATED', url: event.request.url.split('?')[0] }));
+    }
     return res;
   });
   if (hit) { event.waitUntil(update.catch(() => {})); return hit; }
   return update;
+}
+
+// health.json：網路優先。3 秒內沒回來（或離線、回錯誤）就先用快取；網路回應晚到時仍會寫進快取
+const HEALTH_TIMEOUT = 3000;
+async function networkFirst(event) {
+  const cache = await caches.open(DATA);
+  const key = event.request.url.split('?')[0];
+  const net = fetch(event.request).then(async res => {
+    if (res.ok && res.type === 'basic') await cache.put(key, res.clone());
+    return res;
+  });
+  event.waitUntil(net.catch(() => {}));
+  const timer = new Promise(resolve => setTimeout(resolve, HEALTH_TIMEOUT, null));
+  const first = await Promise.race([net.catch(() => null), timer]);
+  if (first && first.ok) return first;
+  const hit = await cache.match(key);
+  if (hit) return hit;
+  return first || net;   // 沒有快取：等網路（失敗就讓頁面自己處理，health 是選用資料）
 }
 
 async function tile(event) {
@@ -128,6 +155,7 @@ self.addEventListener('fetch', event => {
   if (!url.pathname.startsWith(scope)) return;
   const path = url.pathname.slice(scope.length);
   if (req.mode === 'navigate') { event.respondWith(path === '' || path === 'index.html' ? navigation(req) : otherPage(req)); return; }
+  if (path === 'data/health.json') { event.respondWith(networkFirst(event)); return; }
   if (/^data\/[^/]+\.json$/.test(path)) { event.respondWith(staleWhileRevalidate(event)); return; }
   if (/^(index\.html|tokens\.css|styles\.css|app\.js|manifest\.webmanifest)$/.test(path) || /^(vendor|img|icons|fonts)\//.test(path) || path === '') {
     event.respondWith(shellFirst(req)); return;

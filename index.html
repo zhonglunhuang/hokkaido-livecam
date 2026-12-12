@@ -24,12 +24,111 @@ var s=g('saver');if(s==null)s=!!(navigator.connection&&navigator.connection.save
 if(s)d.classList.add('saver','no-webfont');
 if(g('snow')===false||s)d.classList.add('no-snow');})();
 </script>
+<style>
+/* 進站讀取畫面（使用者 2026-12-12 指定）：全部行內，不靠外部 CSS／字型／圖片／app.js；只動 transform 與 opacity。規格見 livecam-design「進站讀取畫面」 */
+.splash{--sp-bg:#F6F1E6;--sp-line:#4A4F5C;--sp-ink:#4A4F5C;--sp-text:#2B2F3A;--sp-soft:#535968;--sp-glass:#E9F0F3;--sp-snow:#FFFFFF;--sp-edge:rgba(90,110,140,.55);--sp-wood:#C99B6B;--sp-wood2:#A8743F;--sp-wash:#EFDCBE;--sp-berry:#B5475A;--sp-holly:#3F7358;--sp-holly2:#D5E4D6;--sp-butter:#F0D58C;
+position:fixed;z-index:9999;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:16px;box-sizing:border-box;text-align:center;background:var(--sp-bg);color:var(--sp-text);
+font-family:var(--f-hand,"Hannotate TC","HanziPen TC","PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif);animation:sp-bye .4s ease 8.5s forwards}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .splash{--sp-bg:#334154;--sp-line:#E4E8EE;--sp-ink:#55617A;--sp-text:#F4F1E8;--sp-soft:#C9D1DD;--sp-glass:#2A3646;--sp-snow:#EEF2F8;--sp-edge:rgba(0,0,0,0);--sp-wood:#C9A27A;--sp-wood2:#8A6A48;--sp-wash:#5A4E3E;--sp-berry:#D06A7B;--sp-holly:#7DBD9A;--sp-holly2:#2F4D42}}
+:root[data-theme="dark"] .splash{--sp-bg:#334154;--sp-line:#E4E8EE;--sp-ink:#55617A;--sp-text:#F4F1E8;--sp-soft:#C9D1DD;--sp-glass:#2A3646;--sp-snow:#EEF2F8;--sp-edge:rgba(0,0,0,0);--sp-wood:#C9A27A;--sp-wood2:#8A6A48;--sp-wash:#5A4E3E;--sp-berry:#D06A7B;--sp-holly:#7DBD9A;--sp-holly2:#2F4D42}
+.splash.out{opacity:0;pointer-events:none;transition:opacity .3s ease}
+.splash.fail{animation:none!important}
+.sp-art{display:block;width:min(64vw,44vh,300px);height:auto;overflow:visible}
+.sp-globe{transform-origin:120px 228px;animation:sp-rock 2.6s ease-in-out infinite}
+.sp-f{fill:var(--sp-snow);stroke:var(--sp-edge);stroke-width:.6;transform:translateY(var(--y));animation:sp-fall var(--d) linear var(--l) infinite}
+.sp-star{fill:var(--sp-butter);stroke:var(--sp-line);stroke-width:1;stroke-linejoin:round;animation:sp-twinkle 2.6s ease-in-out infinite}
+.sp-star.b{animation-delay:-.9s}.sp-star.c{animation-delay:-1.7s}
+.sp-name{margin:8px 0 0;font-size:1.5rem;line-height:1.3;font-weight:400;letter-spacing:.06em}
+.sp-msg{margin:0;font-size:1rem;line-height:1.5;color:var(--sp-soft)}
+.sp-dash{display:block;width:132px;height:12px;margin-top:2px}
+.sp-dash path{fill:none;stroke:var(--sp-berry);stroke-width:2.2;stroke-linecap:round;animation:sp-draw 2s ease-in-out infinite}
+.sp-dash path:nth-child(2){animation-delay:.22s}.sp-dash path:nth-child(3){animation-delay:.44s}.sp-dash path:nth-child(4){animation-delay:.66s}.sp-dash path:nth-child(5){animation-delay:.88s}
+.sp-retry{min-height:48px;margin-top:8px;padding:0 18px;font:inherit;font-size:1rem;color:var(--sp-text);background:transparent;border:1.6px solid var(--sp-line);border-radius:5px 7px 4px 6px}
+.sp-retry[hidden]{display:none}
+.splash.fail .sp-dash{display:none}
+.splash.fail .sp-globe,.splash.fail .sp-f,.splash.fail .sp-star{animation:none}
+.no-snow .sp-f{animation:none}
+@keyframes sp-rock{0%,100%{transform:rotate(-2.6deg)}50%{transform:rotate(2.6deg)}}
+@keyframes sp-fall{0%{transform:translateY(0);opacity:0}12%{opacity:1}82%{opacity:1}100%{transform:translateY(150px);opacity:0}}
+@keyframes sp-twinkle{0%,100%{transform:scale(1) rotate(-6deg)}50%{transform:scale(1.2) rotate(8deg)}}
+@keyframes sp-draw{0%,8%{opacity:0}26%,78%{opacity:1}100%{opacity:0}}
+@keyframes sp-bye{to{opacity:0;visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.splash{animation:sp-bye .01s linear 8.5s forwards!important}.sp-globe,.sp-f,.sp-star,.sp-dash path{animation:none!important}}
+@media (orientation:landscape) and (max-height:480px){.sp-art{width:min(40vw,52vh)}.sp-name{font-size:1.25rem;margin-top:2px}}
+</style>
+<noscript><style>.splash{display:none}</style></noscript>
+</head>
+<body>
+<div class="splash" id="splash" role="status" aria-live="polite" aria-label="北海道雪球追景，載入中">
+<svg class="sp-art" viewBox="0 0 240 250" aria-hidden="true" focusable="false">
+<defs>
+<clipPath id="spClip"><circle cx="120" cy="108" r="86.500"/></clipPath>
+<pattern id="spHG" width="3.4" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-50)"><path d="M1 0v10" stroke="var(--sp-holly)" stroke-width="1.25" opacity=".85"/><path d="M2.7 1v6" stroke="var(--sp-holly)" stroke-width=".7" opacity=".6"/></pattern>
+<pattern id="spHW" width="3.6" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><path d="M1 0v10" stroke="var(--sp-wood2)" stroke-width="1.1" opacity=".7"/><path d="M2.8 2v6" stroke="var(--sp-wood2)" stroke-width=".6" opacity=".5"/></pattern>
+<pattern id="spHB" width="3.2" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><path d="M1 0v10" stroke="var(--sp-berry)" stroke-width="1.5" opacity=".9"/><path d="M2.5 1v7" stroke="var(--sp-berry)" stroke-width=".8" opacity=".65"/></pattern>
+</defs>
+<path class="sp-star a" style="transform-origin:28px 46px" d="M28 39l1.9600000000000002 5.04 5.04 1.9600000000000002-5.04 1.9600000000000002-1.9600000000000002 5.04-1.9600000000000002-5.04-5.04-1.9600000000000002 5.04-1.9600000000000002 z"/><path class="sp-star b" style="transform-origin:214px 62px" d="M214 56l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002 z"/><path class="sp-star c" style="transform-origin:200px 22px" d="M200 17.5l1.2600000000000002 3.2399999999999998 3.2399999999999998 1.2600000000000002-3.2399999999999998 1.2600000000000002-1.2600000000000002 3.2399999999999998-1.2600000000000002-3.2399999999999998-3.2399999999999998-1.2600000000000002 3.2399999999999998-1.2600000000000002 z"/>
+<path d="M72 238q48-3 98 0M88 243.500q32-2 66 0" fill="none" stroke="var(--sp-line)" stroke-width="1.1" stroke-linecap="round" opacity=".35"/>
+<g class="sp-globe">
+<circle cx="120" cy="108" r="88" fill="var(--sp-glass)"/>
+<g clip-path="url(#spClip)">
+<path d="M28 152q26-15 56-8t50-5 78 5v60H28z" fill="var(--sp-snow)"/>
+<path d="M30 151q26-14 54-7t50-5 76 5" fill="none" stroke="var(--sp-line)" stroke-width=".9" stroke-linecap="round" opacity=".45"/>
+<rect x="97" y="99" width="9" height="15" fill="url(#spHB)" stroke="var(--sp-line)" stroke-width="1.1"/><path d="M95 99q5.500-5 13 0v3.500H95z" fill="var(--sp-snow)" stroke="var(--sp-line)" stroke-width="1"/>
+<rect x="62" y="121" width="46" height="32" fill="var(--sp-wash)"/><rect x="62" y="121" width="46" height="32" fill="url(#spHW)" stroke="var(--sp-line)" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M54 124l31-27 31 27q-5 4-10 0-5.500 4-10.500 0-5 4-10.500 0-5 4-10.500 0-5 4-10.500 0-5 4-10 0z" fill="var(--sp-snow)" stroke="var(--sp-line)" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="66.500" y="130" width="11" height="11" fill="var(--sp-butter)" stroke="var(--sp-line)" stroke-width="1.1"/><path d="M72 130v11M66.500 135.500h11" stroke="var(--sp-line)" stroke-width=".8"/>
+<rect x="86" y="133" width="12.500" height="20" rx="1.500" fill="var(--sp-wood)" stroke="var(--sp-line)" stroke-width="1.2"/>
+<circle cx="92.200" cy="139.500" r="3.300" fill="none" stroke="var(--sp-holly)" stroke-width="2"/><circle cx="92.200" cy="142.800" r="1.300" fill="var(--sp-berry)"/>
+<rect x="134.500" y="146" width="8" height="10" fill="var(--sp-wood)" stroke="var(--sp-line)" stroke-width="1.1"/>
+<path d="M138.500 76l15 23h-8l14 22h-9l14 26h-52l14-26h-9l14-22h-8z" fill="var(--sp-holly2)"/><path d="M138.500 76l15 23h-8l14 22h-9l14 26h-52l14-26h-9l14-22h-8z" fill="url(#spHG)" stroke="var(--sp-line)" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M138.500 76l7.500 11.500q-7.500 4-15 0z" fill="var(--sp-snow)" stroke="var(--sp-line)" stroke-width=".8" stroke-linejoin="round"/>
+<path d="M125 120q6 4 12 0t14 1l-3-5h-19z" fill="var(--sp-snow)" opacity=".95"/><path d="M119 146q8 4 15 0t13 1 11-1l-3-5h-33z" fill="var(--sp-snow)" opacity=".95"/>
+<circle cx="132" cy="108" r="2.700" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width=".7"/><circle cx="147" cy="129" r="2.700" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width=".7"/><circle cx="127" cy="135" r="2.700" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width=".7"/><circle cx="144" cy="106" r="2.300" fill="var(--sp-butter)" stroke="var(--sp-line)" stroke-width=".7"/><circle cx="138" cy="137" r="2.300" fill="var(--sp-butter)" stroke="var(--sp-line)" stroke-width=".7"/>
+<path class="sp-star b" style="transform-origin:138.5px 72px" d="M138.5 66l1.6800000000000002 4.32 4.32 1.6800000000000002-4.32 1.6800000000000002-1.6800000000000002 4.32-1.6800000000000002-4.32-4.32-1.6800000000000002 4.32-1.6800000000000002 z"/>
+<circle cx="178" cy="151" r="14" fill="var(--sp-snow)" stroke="var(--sp-ink)" stroke-width="1.4"/>
+<circle cx="178" cy="131" r="10.500" fill="var(--sp-snow)" stroke="var(--sp-ink)" stroke-width="1.4"/>
+<path d="M168.500 138.500q9.500 5 19 0l1 4.500q-10.500 5-21 0z" fill="var(--sp-holly)" stroke="var(--sp-ink)" stroke-width=".9" stroke-linejoin="round"/><path d="M183 142l3.500 10-5 1.500-2.500-10.500z" fill="var(--sp-holly)" stroke="var(--sp-ink)" stroke-width=".9" stroke-linejoin="round"/>
+<circle cx="174.300" cy="129.500" r="1.300" fill="var(--sp-ink)"/><circle cx="181.700" cy="129.500" r="1.300" fill="var(--sp-ink)"/>
+<path d="M177.500 132.300l8.500 2-8.500 1.800z" fill="#E08A3C" stroke="var(--sp-ink)" stroke-width=".7" stroke-linejoin="round"/>
+<path d="M173.500 136q4.500 2.500 9 0" fill="none" stroke="var(--sp-ink)" stroke-width=".9" stroke-linecap="round"/>
+<circle cx="178" cy="148" r="1.200" fill="var(--sp-ink)"/><circle cx="178" cy="154" r="1.200" fill="var(--sp-ink)"/>
+<path d="M169 123.500L176 106q11 0 16.500 13.500l-4.500 2q-2.500-6.500-6-7.500l4 9.500z" fill="url(#spHB)" stroke="var(--sp-ink)" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="166" y="120.500" width="24" height="6" rx="3" fill="var(--sp-snow)" stroke="var(--sp-ink)" stroke-width="1.1"/>
+<circle cx="191" cy="121" r="3.600" fill="var(--sp-snow)" stroke="var(--sp-ink)" stroke-width="1.1"/>
+<circle class="sp-f" cx="93" cy="24" r="1.7" style="--y:84px;--d:5.1s;--l:-0.4s"/><circle class="sp-f" cx="100" cy="24" r="1.6" style="--y:72px;--d:4.7s;--l:-0.2s"/><circle class="sp-f" cx="55" cy="24" r="1.6" style="--y:35px;--d:4.5s;--l:-5.0s"/><circle class="sp-f" cx="78" cy="24" r="2.3" style="--y:68px;--d:5.9s;--l:-3.5s"/><circle class="sp-f" cx="192" cy="24" r="1.6" style="--y:37px;--d:5.6s;--l:-1.7s"/><circle class="sp-f" cx="62" cy="24" r="1.9" style="--y:90px;--d:5.5s;--l:-1.1s"/><circle class="sp-f" cx="141" cy="24" r="2.0" style="--y:27px;--d:4.8s;--l:-0.4s"/><circle class="sp-f" cx="75" cy="24" r="2.4" style="--y:90px;--d:4.5s;--l:-1.9s"/><circle class="sp-f" cx="113" cy="24" r="1.9" style="--y:49px;--d:5.5s;--l:-4.2s"/><circle class="sp-f" cx="131" cy="24" r="2.2" style="--y:55px;--d:5.7s;--l:-4.4s"/><circle class="sp-f" cx="193" cy="24" r="1.7" style="--y:38px;--d:4.5s;--l:-4.5s"/><circle class="sp-f" cx="118" cy="24" r="1.6" style="--y:89px;--d:5.1s;--l:-4.6s"/><circle class="sp-f" cx="177" cy="24" r="1.9" style="--y:90px;--d:5.2s;--l:-3.6s"/>
+</g>
+<path d="M50 82q9-27 33-40" fill="none" stroke="var(--sp-snow)" stroke-width="4.500" stroke-linecap="round" opacity=".9"/><path d="M45 99q.5-4 2-8" fill="none" stroke="var(--sp-snow)" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+<circle cx="120" cy="108" r="88" fill="none" stroke="var(--sp-line)" stroke-width="2.200"/>
+<circle cx="120.800" cy="107.400" r="87" fill="none" stroke="var(--sp-line)" stroke-width=".9" opacity=".5" transform="rotate(16 120 108)"/>
+<path d="M64 186h112l9 33q1.500 9-8 9H63q-9.500 0-8-9z" fill="var(--sp-wash)"/><path d="M64 186h112l9 33q1.500 9-8 9H63q-9.500 0-8-9z" fill="url(#spHW)" stroke="var(--sp-line)" stroke-width="2" stroke-linejoin="round"/>
+<path d="M61.500 195.500q58-2.500 117.500-.5" fill="none" stroke="var(--sp-line)" stroke-width=".9" stroke-linecap="round" opacity=".55"/>
+<path d="M120 207q-15-13-21-3.500t21 3.500zM120 207q15-13 21-3.500t-21 3.500z" fill="var(--sp-bg)"/><path d="M120 207q-15-13-21-3.500t21 3.500zM120 207q15-13 21-3.500t-21 3.500z" fill="url(#spHB)" stroke="var(--sp-line)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M118 209l-9 13 6.500-1 2 5 4.500-15zM122 209l9 13-6.500-1-2 5-4.500-15z" fill="var(--sp-bg)"/><path d="M118 209l-9 13 6.500-1 2 5 4.500-15zM122 209l9 13-6.500-1-2 5-4.500-15z" fill="url(#spHB)" stroke="var(--sp-line)" stroke-width="1.100" stroke-linejoin="round"/>
+<circle cx="120" cy="207.500" r="4" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width="1.1"/>
+<path d="M62 184q-13-9-24-3 9 10 24 3z" fill="var(--sp-holly2)"/><path d="M62 184q-13-9-24-3 9 10 24 3z" fill="url(#spHG)" stroke="var(--sp-line)" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M66 181q-3-15-15-19-3 12 15 19z" fill="var(--sp-holly2)"/><path d="M66 181q-3-15-15-19-3 12 15 19z" fill="url(#spHG)" stroke="var(--sp-line)" stroke-width="1.1" stroke-linejoin="round"/>
+<circle cx="66" cy="186" r="3.400" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width=".9"/><circle cx="71.500" cy="181.500" r="3.100" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width=".9"/><circle cx="72" cy="188.500" r="2.900" fill="var(--sp-berry)" stroke="var(--sp-line)" stroke-width=".9"/>
+</g>
+</svg>
+<p class="sp-name">北海道雪球追景</p>
+<p class="sp-msg" id="splashMsg">正在搖一搖雪球…</p>
+<svg class="sp-dash" viewBox="0 0 132 12" aria-hidden="true" focusable="false"><path d="M4 7q9-4 19-.5"/><path d="M30 6.500q9-3.500 19 .5"/><path d="M56 7q9-4 19-.5"/><path d="M82 6.500q9-3.500 19 .5"/><path d="M108 7q9-4 19-.5"/></svg>
+<button type="button" class="sp-retry" id="splashRetry" hidden onclick="location.reload()">重新整理</button>
+</div>
+<script>
+/* 讀取畫面的收場：app.js 就緒後呼叫 __splashDone（最短顯示 0.8 秒，淡出 0.3 秒後從 DOM 移除）；8 秒保險；app.js 載不到時改顯示說明。CSS 另有 8.5 秒自動淡出，JS 壞掉也不會卡住 */
+(function(){var s=document.getElementById('splash'),t0=Date.now(),done=false;
+function rm(){if(s&&s.parentNode)s.parentNode.removeChild(s)}
+window.__splashDone=function(){if(done)return;done=true;setTimeout(function(){s.className+=' out';setTimeout(rm,340)},Math.max(0,800-(Date.now()-t0)))};
+window.__splashFail=function(){if(done)return;done=true;s.className+=' fail';var m=document.getElementById('splashMsg'),b=document.getElementById('splashRetry');if(m)m.textContent='沒能載入完成，請確認網路後重新整理。';if(b)b.hidden=false};
+setTimeout(window.__splashDone,8000)})();
+</script>
+<!-- 樣式表放在讀取畫面之後：讀取畫面不必等它們下載就能先畫出來 -->
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
-</head>
-<body>
 <a class="skip" href="#main">跳到主要內容</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><pattern id="hHolly" width="3.2" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-50)"><path d="M0.96 0v11" stroke="var(--holly)" stroke-width="1.2" opacity=".85"/><path d="M2.56 1v6.1" stroke="var(--holly)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hHolly2" width="2.5" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="2.5" height="11" fill="url(#hHolly)" opacity="0.3"/><path d="M0.75 0v11" stroke="var(--holly)" stroke-width="1.2" opacity=".85"/><path d="M2.00 1v6.1" stroke="var(--holly)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hBerry" width="3.2" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)"><path d="M0.96 0v11" stroke="var(--berry)" stroke-width="1.2" opacity=".85"/><path d="M2.56 1v6.1" stroke="var(--berry)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hBerryB" width="3.8" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(48)"><path d="M1.14 0v11" stroke="var(--berry)" stroke-width="0.9" opacity=".85"/><path d="M3.04 1v6.1" stroke="var(--berry)" stroke-width="0.50" opacity=".6"/></pattern><pattern id="hBerryX" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="url(#hBerry)"/><rect width="80" height="80" fill="url(#hBerryB)"/></pattern><pattern id="hWood" width="3.4" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-60)"><path d="M1.02 0v11" stroke="var(--wood-deep)" stroke-width="1.2" opacity=".85"/><path d="M2.72 1v6.1" stroke="var(--wood-deep)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hWoodD" width="2.3" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M0.69 0v11" stroke="var(--wood-deep)" stroke-width="1.2" opacity=".85"/><path d="M1.84 1v6.1" stroke="var(--wood-deep)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hButter" width="3" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="3" height="11" fill="var(--butter)" opacity="0.8"/><path d="M0.90 0v11" stroke="#C79A2B" stroke-width="0.9" opacity=".85"/><path d="M2.40 1v6.1" stroke="#C79A2B" stroke-width="0.50" opacity=".6"/></pattern><pattern id="hBlue" width="4" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="4" height="11" fill="var(--sea-line)" opacity="0.1"/><path d="M1.20 0v11" stroke="var(--sea-line)" stroke-width="1" opacity=".85"/><path d="M3.20 1v6.1" stroke="var(--sea-line)" stroke-width="0.55" opacity=".6"/></pattern><pattern id="hGraph" width="2.8" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="2.8" height="11" fill="var(--line)" opacity="0.1"/><path d="M0.84 0v11" stroke="var(--line)" stroke-width="0.9" opacity=".85"/><path d="M2.24 1v6.1" stroke="var(--line)" stroke-width="0.50" opacity=".6"/></pattern></defs></svg>
 <div class="app" id="app">
@@ -132,6 +231,6 @@ if(g('snow')===false||s)d.classList.add('no-snow');})();
 
 <script src="vendor/leaflet/leaflet.js" defer></script>
 <script src="vendor/markercluster/leaflet.markercluster.js" defer></script>
-<script src="app.js" defer></script>
+<script src="app.js" defer onerror="window.__splashFail&&window.__splashFail()"></script>
 </body>
 </html>

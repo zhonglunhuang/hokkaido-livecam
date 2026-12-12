@@ -405,6 +405,16 @@ html.map-active,html.map-active body{overflow:hidden;overscroll-behavior:none}  
 - 自動暫停飄雪：分頁隱藏（`visibilitychange`）、面板開啟中、地圖分頁使用中、省流量模式。
 - **`prefers-reduced-motion: reduce`**：`*,*::before,*::after{animation:none!important;transition:none!important}`；飄雪預設關閉；點雪球不搖、直接開面板；面板直接出現；地圖 `animate:false`。
 
+### 進站讀取畫面（使用者 2026-12-12 指定）
+
+- 位置與相依：`index.html` 的 `<body>` 第一個元素 `#splash`，樣式在 `<head>` 的行內 `<style>`（class 一律 `sp-` 開頭）、插畫是行內 SVG；**不依賴** `tokens.css`、`styles.css`、字型、圖片或 `app.js`。四個樣式表的 `<link>` 因此放在 `#splash` 之後（放在 `<head>` 會擋住第一次繪製）。顏色用 `.splash` 自己的 `--sp-*` 變數，淺色底 `#F6F1E6`（＝manifest `background_color`）、深色底 `#334154`，跟著 `data-theme` 與 `prefers-color-scheme`。
+- 畫面：置中一顆色鉛筆雪球（球內：積雪小屋＋門上花圈、掛了紅黃球的聖誕樹與星星、戴聖誕帽圍綠圍巾的雪人、13 片雪），木座上紅緞帶蝴蝶結、左側冬青；球外三顆小星星。下方站名「北海道雪球追景」、讀取字「正在搖一搖雪球…」、五筆逐筆出現的莓紅鉛筆線。全部原創；排線用 SVG `<pattern>`，不用濾鏡。紅綠只當點綴。
+- 動畫只用 `transform`／`opacity`：雪球輕晃 `sp-rock` 2.6s ±2.6°、雪 `sp-fall`、星星 `sp-twinkle`、鉛筆線 `sp-draw`。`prefers-reduced-motion` 全部靜止；`html.no-snow`（飄雪關閉或省流量）時雪不飄。
+- 收場：`app.js` 的 `loadData()` 結束時呼叫 `window.__splashDone()` → 最短顯示 0.8 秒（不得超過 1.2 秒）→ 淡出 0.3 秒 → 從 DOM 移除（不留在可及性樹、不攔點擊）。同一次載入內不會再出現。
+- 保險：JS 8 秒計時自動收場；純 CSS `sp-bye` 在 8.5 秒自動淡出並 `visibility:hidden`；`<noscript>` 直接隱藏；`app.js` 載入失敗（`onerror`）改顯示「沒能載入完成，請確認網路後重新整理。」＋「重新整理」鈕。不得把人卡在讀取畫面。
+- 無障礙：`role="status"`、`aria-label="北海道雪球追景，載入中"`，插畫 `aria-hidden`；`position:fixed`，不造成版面位移。
+- 尺寸：插畫寬 `min(64vw,44vh,300px)`；橫向且高度 ≤480px 時 `min(40vw,52vh)`。320–1280 寬、直橫向都置中。
+
 ## 9. 不要做的事
 
 - 平塗色塊、漸層光澤、陰影、模糊、玻璃反光、斜面浮雕——這一版沒有任何寫實玻璃質感。

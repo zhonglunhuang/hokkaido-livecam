@@ -17,7 +17,7 @@ const mqReduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 const mqDark = window.matchMedia('(prefers-color-scheme: dark)');
 const mqRail = window.matchMedia('(min-width:1024px),(orientation:landscape) and (max-height:500px)');
 const reduced = () => mqReduced.matches;
-const VERSION = '1.0.3';
+const VERSION = '1.0.4';
 const HOKKAIDO = { s: 41.30, n: 45.60, w: 139.30, e: 145.90 };   // 與 livecam-data-audit 的範圍框一致
 const inHokkaido = (lat, lng) => lat >= HOKKAIDO.s && lat <= HOKKAIDO.n && lng >= HOKKAIDO.w && lng <= HOKKAIDO.e;
 const TABS = ['nearby', 'map', 'spots', 'favs'];
@@ -59,7 +59,9 @@ const isTokyoTz = (() => { try { return Intl.DateTimeFormat().resolvedOptions().
 const UA = navigator.userAgent || '';
 const inAppBrowser = /Line\/|FBAN|FBAV|Instagram/i.test(UA);
 const isIOS = /iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
-const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isStandalone = () => ['standalone', 'fullscreen', 'minimal-ui'].some(m => window.matchMedia('(display-mode: ' + m + ')').matches) || navigator.standalone === true;
+/* 已加入主畫面：目前就是獨立視窗，或這個瀏覽器收到過 appinstalled。iOS 的 Safari 無從得知（主畫面 App 與 Safari 的儲存不共用），在 Safari 裡仍會提醒 */
+const isInstalled = () => isStandalone() || !!store.get('installed');
 
 const state = {
   loaded: false, loadError: false, slow: false,
@@ -154,9 +156,11 @@ const fmtMonths = m => m.length > 1 ? m[0] + '–' + m[m.length - 1] + ' 月' : 
 function camState(cam) {
   if (cam.seasonal && outOfSeason(cam)) return 'offseason';
   if (cam.health === 'dead' || cam.health === 'offline') return 'offline';
-  if (cam.status === 'unverified') return 'unknown';
+  if (cam.status === 'unverified' || cam.notLive) return 'unknown';
   return 'live';
 }
+/* 每日檢查標成 degraded（有警告）的原因很多，多數不影響觀看（轉址、頻道改名…）；只有這幾種代表「現在多半沒有直播」，不能再標成直播中 */
+const NOT_LIVE_CODES = new Set(['YT_ENDED', 'YT_ID_ROTATED', 'YT_NO_TITLE', 'YT_SCHEDULED', 'YT_CHANNEL_UPCOMING', 'YT_CHANNEL_MODE_IDLE']);
 const stClass = st => st === 'live' ? 'is-live' : st === 'unknown' ? 'is-unknown' : 'is-offline';
 function stLabel(cam, st = camState(cam)) {
   return st === 'offline' ? '離線' : st === 'offseason' ? '非當季' : st === 'unknown' ? '未確認' : cam.mode === 'yt' ? '直播中' : cam.mode === 'img' ? '定時照片' : '外部連結';
@@ -185,7 +189,7 @@ function buildData(rawCams, rawSpots, rawHealth) {
   const byId = new Map(); cams.forEach(c => { if (!byId.has(c.id)) byId.set(c.id, c); });
   const list = Array.from(byId.values());
   const hl = Array.isArray(rawHealth) ? rawHealth : (rawHealth && typeof rawHealth === 'object') ? Object.keys(rawHealth).map(k => Object.assign({ id: k }, rawHealth[k])) : [];
-  hl.forEach(h => { const c = h && byId.get(String(h.id)); if (c && typeof h.health === 'string') c.health = h.health; });
+  hl.forEach(h => { const c = h && byId.get(String(h.id)); if (c && typeof h.health === 'string') { c.health = h.health; c.notLive = h.health === 'degraded' && c.type === 'youtube' && NOT_LIVE_CODES.has(String(h.lastResult || '').split(/[：:]/)[0].trim()); } });
   const spots = [], spotById = new Map(), taken = new Set();
   (Array.isArray(rawSpots) ? rawSpots : []).forEach(s => {
     if (!s || s.id == null) return;
@@ -240,6 +244,7 @@ async function loadData() {
   clearTimeout(slowT); state.slow = false;
   TABS.forEach(t => state.dirty.add(t));
   renderBanners(); route();
+  if (window.__splashDone) window.__splashDone();   // 資料與首屏就緒（或載入失敗、已顯示錯誤說明）：收掉進站讀取畫面
 }
 
 /* ================= 收藏 ================= */
@@ -362,12 +367,23 @@ function locate(done) {
     fin(false);
   }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 60000 });   // 預設 timeout 是 Infinity，一定要明確設定
 }
+/* 地區的中心＝該地區攝影機最多的景點（平均座標會被外圍景點拉走，例如小樽被積丹、余市拉遠）；同數量時取較靠近各景點中位數座標的 */
+function areaCenterSpot(area) {
+  const ps = state.spots.filter(s => s.area === area && s.hasPos);
+  if (!ps.length) return null;
+  const med = a => { const v = a.slice().sort((x, y) => x - y), m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+  // 札幌例外：本站預設的「札幌」就是大通公園；照台數會選到 5 公里外的「札幌北部街景」（把北區、東區、西區的路口鏡頭收在一起的景點）
+  const dflt = area === DEFAULT_CENTER.label && ps.find(s => 's:' + s.id === DEFAULT_CENTER.ref);
+  if (dflt) return dflt;
+  const mLat = med(ps.map(s => s.lat)), mLng = med(ps.map(s => s.lng));
+  return ps.map(s => ({ s, n: s.cams.length, d: haversine(mLat, mLng, s.lat, s.lng) })).sort((a, b) => b.n - a.n || a.d - b.d)[0].s;
+}
 function pickCenter(val) {
   if (!val) return;
   let c = null;
   if (val.startsWith('a:')) {
-    const area = val.slice(2), ps = state.spots.filter(s => s.area === area && s.hasPos);
-    if (ps.length) c = { kind: 'manual', lat: ps.reduce((a, s) => a + s.lat, 0) / ps.length, lng: ps.reduce((a, s) => a + s.lng, 0) / ps.length, acc: 0, label: area, ref: val };
+    const area = val.slice(2), s = areaCenterSpot(area);
+    if (s) c = { kind: 'manual', lat: s.lat, lng: s.lng, acc: 0, label: area, ref: val };
   } else {
     const s = state.spotById.get(val.slice(2));
     if (s && s.hasPos) c = { kind: 'manual', lat: s.lat, lng: s.lng, acc: 0, label: s.zh, ref: val };
@@ -407,6 +423,7 @@ function renderNearby() {
       `<button type="button" class="mini-btn plain" data-act="picker" aria-expanded="${state.pickerOpen}">更換地點</button></div></div>`;
     if (state.pickerOpen) h += pickerHtml();
   }
+  h += installHintHtml();
   if (c) {
     const all = state.cams.filter(x => x.hasPos).map(x => ({ cam: x, km: haversine(c.lat, c.lng, x.lat, x.lng) })).sort((a, b) => a.km - b.km);
     const R = state.radius, eff = R ? R + (c.acc > 1000 ? c.acc / 1000 : 0) : Infinity;
@@ -538,7 +555,6 @@ function switchHtml(key, on, title, desc) {
 }
 const IOS_STEPS = '<ol class="steps"><li>點 Safari 的 <svg viewBox="0 0 24 24" aria-label="分享圖示" role="img"><path class="ln" d="M12 15V3.5M8 7l4-4 4 4M7 11H5.500v9.500h13V11H17"/></svg> 分享，或 <svg viewBox="0 0 24 24" aria-label="更多圖示" role="img"><circle class="ln" cx="12" cy="12" r="9"/><circle cx="7.5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="16.5" cy="12" r="1.2" fill="currentColor"/></svg>「⋯」選單裡的「分享」。</li><li>選「加入主畫面」（清單裡沒有就往下捲，點「編輯動作」加入）。</li><li>確認「以網頁 App 開啟」是開的，再點「加入」。</li></ol><p class="sub">加到主畫面後，收藏比較不會被清掉。安裝後到收藏頁「貼上收藏」，就能把收藏帶過來。</p>';
 function installPanel() {
-  if (isStandalone()) return '<p class="sub">已經安裝在主畫面了。</p>';
   if (inAppBrowser) return '<p class="sub">請先用 Safari 或 Chrome 開啟這個網站，才能加到主畫面。</p>';
   if (deferredInstall) return '<p class="sub">像 App 一樣一點就開，訊號不好時也能看清單。</p><button type="button" class="btn primary tall" data-act="install">安裝到主畫面</button>';
   if (isIOS) return IOS_STEPS;
@@ -560,7 +576,7 @@ function renderFavs() {
     '<section class="panel framed" aria-labelledby="h-move"><h3 id="h-move">收藏搬家</h3><p class="sub">收藏只存在這支手機的這個瀏覽器裡。Safari 和主畫面 App 不共用，太久沒開也可能被清掉。把它複製成一段文字，就能在另一邊貼回來。</p>' +
     `<div class="btn-row"><button type="button" class="btn" data-act="export"${list.length ? '' : ' disabled'}>複製我的收藏</button><button type="button" class="btn" data-act="import-open" aria-expanded="false">貼上收藏</button></div>` +
     '<div id="importBox" hidden><label class="field">把複製的收藏文字貼在這裡<textarea id="importText" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea></label><div class="btn-row" style="margin-top:10px"><button type="button" class="btn primary" data-act="import">加入這些收藏</button></div></div></section>' +
-    `<section class="panel framed" aria-labelledby="h-inst"><h3 id="h-inst">加到主畫面</h3>${installPanel()}</section>` +
+    (isInstalled() ? '' : `<section class="panel framed" aria-labelledby="h-inst"><h3 id="h-inst">加到主畫面</h3>${installPanel()}</section>`) +
     `<section class="panel framed" aria-labelledby="h-about"><h3 id="h-about">關於</h3><p class="sub">這裡收錄北海道各景點的公開即時影像連結。映像・画像の著作権は各配信元に帰属します；本站不轉存、不代理任何畫面。直播與照片可能隨時中斷或更換網址。${contactHtml()}</p><p class="sub">日本比台灣快 1 小時；頁面上的時間都以日本時間標示。</p></section></div>`;
   p.innerHTML = h; watchGlobes(p);
 }
@@ -637,16 +653,40 @@ const shareUrl = hash => location.origin + location.pathname + '?openExternalBro
 
 /* ================= PWA：安裝引導、service worker ================= */
 let deferredInstall = null, swReg = null;
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; state.dirty.add('favs'); if (state.tab === 'favs') renderFavs(); });
-window.addEventListener('appinstalled', () => { deferredInstall = null; hideNotice('install'); state.dirty.add('favs'); if (state.tab === 'favs') renderFavs(); toast('已安裝到主畫面。'); });
-let installPending = false;
-const installSt = () => { const s = store.get('install'), o = (s && typeof s === 'object') ? s : {}; return { n: Number(o.n) || 0, at: Number(o.at) || 0 }; };   // 存壞了也不拋例外
+const installRefresh = () => { state.dirty.add('favs'); state.dirty.add('nearby'); if (state.tab === 'favs') renderFavs(); if (state.tab === 'nearby' && state.loaded) renderNearby(); };
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; installRefresh(); });
+window.addEventListener('appinstalled', () => { deferredInstall = null; store.set('installed', 1); hideNotice('install'); installRefresh(); toast('已安裝到主畫面。'); });
+/* 加到主畫面的提醒（使用者 2026-12-12 指定）：首頁內容流裡一張固定的小卡＋收藏頁設定區的常駐入口；已安裝就都不顯示。
+   關閉後 7 天內不再出現，例外是之後第一次收藏時再出現一次。首頁小卡與分頁列上方的小卡共用這一套判斷，不會同時出現。 */
+let installPending = false, hintOpen = false;
+const HINT_REST = 7 * 864e5;
+const hintSt = () => { const s = store.get('installHint'), o = (s && typeof s === 'object') ? s : {}; return { at: Number(o.at) || 0, fav: !!o.fav }; };   // 存壞了也不拋例外
+const hintHidden = () => isInstalled() || Date.now() - hintSt().at < HINT_REST;
+function dismissHint() { store.set('installHint', { at: Date.now(), fav: hintSt().fav }); hintOpen = false; hideNotice('install'); installRefresh(); }
+const HINT_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect class="ln" x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path class="ln" d="M12 8.500v6M9 11.500h6"/></svg>';
+function installHintHtml() {
+  if (hintHidden()) return '';
+  hideNotice('install');   // 首頁小卡出現時，分頁列上方那張安裝小卡就收掉
+  let go, more = '';
+  if (inAppBrowser) go = '<button type="button" class="mini-btn" data-act="copy-url">複製網址</button>';
+  else if (deferredInstall) go = '<button type="button" class="mini-btn" data-act="hint-go">安裝</button>';
+  else {
+    go = `<button type="button" class="mini-btn" data-act="hint-go" aria-expanded="${hintOpen}" aria-controls="hintMore">${hintOpen ? '收起步驟' : '看步驟'}</button>`;
+    if (hintOpen) more = `<div class="more" id="hintMore">${isIOS ? IOS_STEPS : '<p class="sub">打開瀏覽器的選單，選「安裝」或「加到主畫面」。選單裡沒有的話，請改用 Chrome 或 Safari 開啟這個網站。</p>'}</div>`;
+  }
+  return `<div class="here framed hint" role="region" aria-label="加到主畫面">${HINT_ICON}<div class="txt"><b>加到主畫面</b><span>${inAppBrowser ? '請先用 Safari 或 Chrome 開啟這個網站，才能加到主畫面。' : '下次一點就開，沒網路也能看清單。'}</span></div>` +
+    `<div class="acts2">${go}<button type="button" class="mini-btn plain" data-act="hint-close" aria-label="關閉加到主畫面的提醒">關閉</button></div>${more}</div>`;
+}
 function maybeInstallNotice(afterFav) {
-  if (isStandalone() || inAppBrowser) return;
-  const st = installSt();
-  if (st.n >= 3 || Date.now() - st.at < 14 * 864e5) return;
-  if (state.openCam) { installPending = installPending || !!afterFav; return; }   // 面板開著時提示會被蓋在底下：等面板關了再出現
-  if (!afterFav && !(store.get('visits', 0) >= 2 && store.get('viewed', 0) >= 3)) return;
+  if (!afterFav || isInstalled()) return;
+  const st = hintSt();
+  if (Date.now() - st.at < HINT_REST) {   // 關閉過：之後第一次收藏時再出現一次，僅此一次
+    if (st.fav) return;
+    store.set('installHint', { at: 0, fav: true }); state.dirty.add('nearby');
+  }
+  if (inAppBrowser) return;                // 內建瀏覽器：頂端橫幅與首頁小卡已經說明要換瀏覽器
+  if (state.openCam) { installPending = true; return; }   // 面板開著時提示會被蓋在底下：等面板關了再出現
+  if (state.tab === 'nearby') { if (state.loaded) renderNearby(); return; }   // 首頁小卡就在眼前，不再疊一張
   let body;
   if (deferredInstall) body = '<h3>把追景放到主畫面</h3><p>像 App 一樣一點就開，訊號不好時也能看清單。</p><div class="btn-row"><button type="button" class="btn primary" data-act="install">安裝</button><button type="button" class="btn" data-act="install-no">不用了</button></div>';
   else if (isIOS && !/CriOS|FxiOS|EdgiOS/.test(UA)) body = '<h3>把追景加到主畫面</h3><p>收藏比較不會被清掉。在 Safari 點「分享」，再選「加入主畫面」。</p><div class="btn-row"><button type="button" class="btn" data-act="install-how">看詳細步驟</button><button type="button" class="btn" data-act="install-no">不用了</button></div>';   // 完整三步驟在收藏頁，這裡保持精簡不佔半個螢幕
@@ -655,11 +695,14 @@ function maybeInstallNotice(afterFav) {
 }
 function doInstall() {
   const ev = deferredInstall; if (!ev) return;
-  deferredInstall = null; hideNotice('install');
+  deferredInstall = null; hideNotice('install'); installRefresh();
   ev.prompt(); if (ev.userChoice) ev.userChoice.then(() => { state.dirty.add('favs'); if (state.tab === 'favs') renderFavs(); }).catch(() => {});
 }
 function showUpdate() {
   showNotice('update', 5, '<h3>有新版本</h3><p>更新後會重新載入頁面，收藏不會不見。</p><div class="btn-row"><button type="button" class="btn primary" data-act="update">更新</button><button type="button" class="btn" data-act="update-later">稍後</button></div>');
+}
+function showDataUpdate() {
+  showNotice('data', 4, '<h3>攝影機資料有更新</h3><p>重新整理後會顯示最新的清單，收藏不會不見。</p><div class="btn-row"><button type="button" class="btn primary" data-act="data-reload">重新整理</button><button type="button" class="btn" data-act="data-later">稍後</button></div>');
 }
 function initSW() {
   const okHost = location.protocol === 'https:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
@@ -667,6 +710,8 @@ function initSW() {
   const hadController = !!navigator.serviceWorker.controller;
   let reloading = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (!hadController || reloading) return; reloading = true; location.reload(); });
+  // service worker 在背景拿到內容不同的 cameras.json／spots.json：只提示，不自動重載（可能正在看直播）
+  navigator.serviceWorker.addEventListener('message', e => { if (e.data && e.data.type === 'DATA_UPDATED') showDataUpdate(); });
   navigator.serviceWorker.register('sw.js').then(reg => {
     swReg = reg;
     const check = () => { if (reg.waiting && navigator.serviceWorker.controller) showUpdate(); };
@@ -816,7 +861,7 @@ function frameIdle(cam) {
   if (cam.mode === 'yt') {
     const pv = cam.videoId ? ytThumb(cam, true) : cam.sceneSrc;   // 4:3 的 hqdefault 以 cover 鋪進 16:9 的框，上下黑邊剛好被裁掉
     f.innerHTML = `<img src="${esc(pv)}" data-scene="${esc(cam.sceneSrc)}" alt="" width="320" height="180" decoding="async"><button type="button" class="play" data-act="play" aria-label="播放 ${esc(cam.zh)} 即時影像"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.500z"/></svg></span></button>`;
-    u.innerHTML = (offline ? '<p>需要網路才能看直播。</p>' : `<p>播放即時影像（會使用較多流量，每分鐘約 5–20 MB）。${state.saver ? '省流量模式下 2 分鐘後自動停止。' : ''}</p>`) + '<p class="soft">上面是預覽圖，不是現在的畫面。</p>';
+    u.innerHTML = (offline ? '<p>需要網路才能看直播。</p>' : `<p>播放即時影像（會使用較多流量，每分鐘約 5–20 MB）。${state.saver ? '省流量模式下 2 分鐘後自動停止；開頭如果有 YouTube 廣告，同樣會用到流量。' : ''}</p>`) + '<p class="soft">上面是預覽圖，不是現在的畫面。</p>';
   } else if (cam.mode === 'img') {
     if (state.saver || offline) {
       f.innerHTML = `<img src="${esc(cam.sceneSrc)}" alt="" width="320" height="180">${offline ? '' : `<button type="button" class="play" data-act="img-load" aria-label="載入 ${esc(cam.zh)} 的照片"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.500z"/></svg></span></button>`}`;
@@ -865,7 +910,7 @@ function startPlayer(cam) {
   const mins = state.saver ? 2 : 5;
   state.player = { id: cam.id, t: setTimeout(() => stopPlayer(true, true), mins * 60000) };
   // 播放器在 YouTube 的框架裡，本站看不到它有沒有真的播出來，所以文案不說「播放中」，並把備援連結放在播放器正下方
-  u.innerHTML = `<p>播放器已載入，靜音開始（點播放器上的喇叭開聲音）。每分鐘約 5–20 MB，${mins} 分鐘後自動停止。</p><div class="btn-row"><button type="button" class="btn" data-act="stop">停止播放</button>${ext(ytWatch(cam), '看不到畫面？到 YouTube 看 ↗', 'btn')}</div>`;
+  u.innerHTML = `<p>播放器已載入，靜音開始（點播放器上的喇叭開聲音）。每分鐘約 5–20 MB，${mins} 分鐘後自動停止。</p><div class="btn-row"><button type="button" class="btn" data-act="stop">停止播放</button>${ext(ytWatch(cam), '看不到畫面？到 YouTube 看 ↗', 'btn')}</div><p class="soft">部分頻道會先播一段 YouTube 廣告，播完才是即時畫面。</p>`;
   $('#sheet').dataset.playing = '1';
   store.set('viewed', (store.get('viewed', 0) || 0) + 1);
 }
@@ -884,7 +929,7 @@ function sheetFavBtn(cam) {
 function renderSheet(cam) {
   const st = camState(cam), sh = $('#sheet'), d = camDist(cam), mode = cam.mode;
   const notes = [];
-  if (st === 'unknown') notes.push('這台還沒確認過能不能看，可能看不到畫面。');
+  if (st === 'unknown') notes.push(cam.notLive ? '直播目前未開放，可能已結束或暫停。可以晚點再試，或到 YouTube 頻道找目前的直播。' : '這台還沒確認過能不能看，可能看不到畫面。');
   if (st === 'offline') notes.push('這個鏡頭暫時無法連線。可以晚點再試，或前往來源網站。');
   if (st === 'offseason') notes.push('現在不是這台攝影機的開放季節（約 ' + fmtMonths(cam.seasonMonths) + '），可能沒有畫面。');
   else if (outOfSeason(cam)) notes.push((/流冰/.test(cam.scene + cam.tags.join('') + cam.zh) ? '流冰季約 ' : '主要季節約 ') + fmtMonths(cam.seasonMonths) + '；現在是季節外，畫面仍可觀看。');
@@ -1008,6 +1053,8 @@ function measure() {
   root.style.setProperty('--top-h', top.offsetHeight + 'px');
   root.style.setProperty('--tabbar-h', (rail ? 0 : tabs.offsetHeight) + 'px');
   root.style.setProperty('--rail-w', (rail ? tabs.offsetWidth : 0) + 'px');
+  const ban = $('#banners');   // 地圖分頁的橫幅浮在地圖上：把左上的圖磚署名往下推到橫幅下方，署名必須始終完整可見
+  root.style.setProperty('--map-ban-h', (ban && ban.offsetHeight ? ban.offsetHeight + 6 : 0) + 'px');
   if (map && state.tab === 'map') map.invalidateSize({ animate: false });
 }
 
@@ -1039,10 +1086,13 @@ document.addEventListener('click', e => {
     case 'import-open': { const b = $('#importBox'); b.hidden = !b.hidden; t.setAttribute('aria-expanded', String(!b.hidden)); if (!b.hidden) $('#importText').focus(); return; }
     case 'import': return importFavs($('#importText').value);
     case 'install': return doInstall();
-    case 'install-no': store.set('install', { n: installSt().n + 1, at: Date.now() }); return hideNotice('install');
+    case 'install-no': case 'hint-close': return dismissHint();
+    case 'hint-go': if (deferredInstall) return doInstall(); hintOpen = !hintOpen; return renderNearby();
     case 'install-how': hideNotice('install'); go('#favs'); { const h = $('#h-inst'); if (h) h.scrollIntoView({ block: 'start' }); } return;
     case 'update': return applyUpdate();
     case 'update-later': return hideNotice('update');
+    case 'data-reload': return location.reload();
+    case 'data-later': return hideNotice('data');
     case 'saver-on': setSaver(true); store.set('saverHint', 1); return hideNotice('saver');
     case 'saver-no': store.set('saverHint', 1); return hideNotice('saver');
     case 'saver-off': return setSaver(false);
@@ -1089,7 +1139,7 @@ window.addEventListener('online', () => { renderBanners(); if (!state.loaded) lo
 window.addEventListener('offline', () => { renderBanners(); if (state.player) stopPlayer(true); });
 window.addEventListener('resize', measure);
 window.addEventListener('orientationchange', () => setTimeout(measure, 300));
-if (window.ResizeObserver) new ResizeObserver(measure).observe($('#top'));
+if (window.ResizeObserver) { const ro = new ResizeObserver(measure); ro.observe($('#top')); ro.observe($('#banners')); }
 const onMq = (mq, fn) => { if (mq.addEventListener) mq.addEventListener('change', fn); else if (mq.addListener) mq.addListener(fn); };
 onMq(mqDark, syncTheme); onMq(mqRail, measure);
 
@@ -1112,7 +1162,6 @@ function boot() {
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   if (isTokyoTz && store.get('saver') == null && !store.get('saverHint') && !state.saver)
     showNotice('saver', 3, '<h3>到日本了！</h3><p>漫遊流量有限的話，可以開啟省流量模式。</p><div class="btn-row"><button type="button" class="btn primary" data-act="saver-on">開啟</button><button type="button" class="btn" data-act="saver-no">不用</button></div>');
-  setTimeout(() => maybeInstallNotice(false), 4000);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure).catch(() => {});
 }
 boot();
