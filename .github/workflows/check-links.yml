@@ -1,0 +1,51 @@
+# 每天檢查攝影機來源是否還活著，把結果寫回 data/health.json。
+# 設計依據：.claude/skills/livecam-data-audit 第 10 節。注意：尚未實際在 GitHub 的機器上跑過。
+# GitHub 機房 IP 很可能被 YouTube 與日本地方政府網站擋：被擋的結果是「unknown」，不算失效、不讓工作失敗；
+# CI 模式下只有硬訊號（oEmbed 401／404、圖片或來源頁 404、資料格式錯誤）才會讓這個工作失敗。
+# 摘要若寫「本次檢查被擋」，請改在自己的電腦上執行：node scripts/check-links.mjs --local
+name: check-links
+
+on:
+  schedule:
+    - cron: '17 21 * * *'   # UTC；日本時間 06:17，避開整點
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-links
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: 檢查連結
+        id: check
+        env:
+          # 在 repo 的 Settings → Secrets and variables → Actions → Variables 設定 LIVECAM_SITE（正式站網址，結尾要有 /）
+          LIVECAM_SITE: ${{ vars.LIVECAM_SITE }}
+        run: |
+          set +e
+          node scripts/check-links.mjs --ci --summary "$GITHUB_STEP_SUMMARY"
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+      - name: 提交 health.json
+        run: |
+          if [ -n "$(git status --porcelain data/health.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/health.json
+            git commit -m "chore: 更新攝影機健康狀態 [skip ci]"
+            git push
+          fi
+      - name: 有硬訊號失敗時讓工作失敗
+        if: steps.check.outputs.code != '0'
+        run: |
+          echo "連結檢查結束碼 ${{ steps.check.outputs.code }}（1＝有攝影機確定失效；2＝腳本或資料檔有問題），請看上方摘要。"
+          exit 1

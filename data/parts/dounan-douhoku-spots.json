@@ -1,0 +1,642 @@
+[
+  {
+    "id": "hakodateyama",
+    "name_zh": "函館山（夜景、纜車）",
+    "name_ja": "函館山",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7594,
+    "lng": 140.7046,
+    "aliases": [
+      "函館山夜景",
+      "百萬夜景",
+      "函館山纜車",
+      "はこだてやま",
+      "Mt. Hakodate"
+    ],
+    "cameraIds": [
+      "dounan-hakodateyama-summit-yt",
+      "dounan-hakodateyama-summit-img",
+      "dounan-hakodate-hbc",
+      "dounan-hakodateyama-stv",
+      "dounan-hakodate-sumiyoshi-port",
+      "dounan-kijihiki-hakodate"
+    ],
+    "hasCamera": true,
+    "note": "山頂有纜車官方直播與靜態圖；另有電視台俯瞰鏡頭與北斗市的遠景。沒有纜車車廂或山麓站鏡頭。"
+  },
+  {
+    "id": "kanemori",
+    "name_zh": "金森紅磚倉庫／函館灣區",
+    "name_ja": "金森赤レンガ倉庫・ベイエリア",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7662,
+    "lng": 140.7164,
+    "aliases": [
+      "紅磚倉庫",
+      "金森倉庫",
+      "灣區",
+      "赤レンガ",
+      "ベイエリア",
+      "Kanemori"
+    ],
+    "cameraIds": [
+      "dounan-hakodate-bay-hbc"
+    ],
+    "hasCamera": true,
+    "note": "沒有紅磚倉庫專屬鏡頭；以 HBC 灣區靜態圖（目前只外連）作替代視角。"
+  },
+  {
+    "id": "goryokaku",
+    "name_zh": "五稜郭公園／五稜郭塔",
+    "name_ja": "五稜郭公園・五稜郭タワー",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7946,
+    "lng": 140.754,
+    "aliases": [
+      "五稜郭",
+      "五稜郭塔",
+      "五稜星之夢",
+      "ごりょうかく",
+      "Goryokaku"
+    ],
+    "cameraIds": [
+      "dounan-goryokaku-park-uramon"
+    ],
+    "hasCamera": true,
+    "note": "五稜郭塔沒有公開鏡頭。只有公園裏門橋側的 http 檢視頁（外連、影像未確認）。"
+  },
+  {
+    "id": "asaichi",
+    "name_zh": "函館朝市／函館站前",
+    "name_ja": "函館朝市・函館駅前",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7722,
+    "lng": 140.7248,
+    "aliases": [
+      "朝市",
+      "函館站",
+      "函館車站",
+      "あさいち",
+      "函館駅"
+    ],
+    "cameraIds": [
+      "dounan-hakodate-ekimae-1",
+      "dounan-hakodate-ekimae-2"
+    ],
+    "hasCamera": true,
+    "note": "沒有朝市專屬鏡頭；函館站前兩路直播為替代視角（畫面為站前廣場與市電，朝市在旁）。"
+  },
+  {
+    "id": "motomachi",
+    "name_zh": "元町／八幡坂",
+    "name_ja": "元町・八幡坂",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7645,
+    "lng": 140.7112,
+    "aliases": [
+      "八幡坂",
+      "元町教會群",
+      "舊函館區公會堂",
+      "もとまち",
+      "はちまんざか"
+    ],
+    "cameraIds": [
+      "dounan-jujigai-hakodateyama",
+      "dounan-hakodate-park"
+    ],
+    "hasCamera": true,
+    "note": "目前沒有元町或八幡坂的公開鏡頭。列入的是附近替代視角：十字街市電望函館山（約 500 公尺外）、函館公園（外連、影像未確認）。座標為估計值。"
+  },
+  {
+    "id": "yunokawa",
+    "name_zh": "湯之川溫泉",
+    "name_ja": "湯の川温泉",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.779,
+    "lng": 140.788,
+    "aliases": [
+      "湯之川",
+      "湯川溫泉",
+      "ゆのかわ",
+      "Yunokawa",
+      "熱帶植物園猴子泡湯"
+    ],
+    "cameraIds": [
+      "dounan-miharashi-park",
+      "dounan-yunokawa-sky"
+    ],
+    "hasCamera": true,
+    "note": "沒有溫泉街或海岸的景觀鏡頭；只有一台只拍天空且只能外連的直播，以及附近見晴公園（外連、影像未確認）。座標為估計值。"
+  },
+  {
+    "id": "hakodate-city",
+    "name_zh": "函館市區其他",
+    "name_ja": "函館市内",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7687,
+    "lng": 140.7288,
+    "aliases": [
+      "函館",
+      "函館市區",
+      "はこだて"
+    ],
+    "cameraIds": [
+      "dounan-hakodate-mihara-crossing",
+      "dounan-goryokaku-rail"
+    ],
+    "hasCamera": true,
+    "note": "市區路口與鐵道鏡頭，非景點，看積雪路況用。"
+  },
+  {
+    "id": "hakodate-airport",
+    "name_zh": "函館機場",
+    "name_ja": "函館空港",
+    "region": "道南",
+    "area": "函館",
+    "lat": 41.7699,
+    "lng": 140.825,
+    "aliases": [
+      "函館空港",
+      "HKD"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "onuma",
+    "name_zh": "大沼公園",
+    "name_ja": "大沼国定公園",
+    "region": "道南",
+    "area": "北斗・大沼",
+    "lat": 41.9809,
+    "lng": 140.6701,
+    "aliases": [
+      "大沼",
+      "大沼國定公園",
+      "駒岳",
+      "駒ヶ岳",
+      "おおぬま",
+      "Onuma"
+    ],
+    "cameraIds": [
+      "dounan-kijihiki-onuma"
+    ],
+    "hasCamera": true,
+    "note": "湖畔沒有公開攝影機。替代：北斗市 Kijihiki 高原望大沼・駒岳的遠景直播（高原道路冬季封閉，冬季是否持續需觀察）。"
+  },
+  {
+    "id": "matsumae",
+    "name_zh": "松前（松前城）",
+    "name_ja": "松前城・松前公園",
+    "region": "道南",
+    "area": "松前",
+    "lat": 41.4298,
+    "lng": 140.1084,
+    "aliases": [
+      "松前城",
+      "松前公園",
+      "まつまえ",
+      "Matsumae"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "esashi",
+    "name_zh": "江差",
+    "name_ja": "江差",
+    "region": "道南",
+    "area": "江差",
+    "lat": 41.869,
+    "lng": 140.1275,
+    "aliases": [
+      "江差",
+      "鷗島",
+      "えさし",
+      "Esashi"
+    ],
+    "cameraIds": [
+      "dounan-esashi-hbc",
+      "dounan-esashi-stv",
+      "dounan-esashi-kamomejima"
+    ],
+    "hasCamera": true,
+    "note": "電視台市街鏡頭與鷗島燈塔海面鏡頭。座標為估計值。"
+  },
+  {
+    "id": "asahikawa",
+    "name_zh": "旭川市區（旭川站、買物公園）",
+    "name_ja": "旭川市街",
+    "region": "道北",
+    "area": "旭川",
+    "lat": 43.7628,
+    "lng": 142.3579,
+    "aliases": [
+      "旭川",
+      "旭川站",
+      "買物公園",
+      "平和通",
+      "あさひかわ",
+      "Asahikawa"
+    ],
+    "cameraIds": [
+      "douhoku-asahikawa-hbc",
+      "douhoku-asahikawa-stv",
+      "douhoku-asahikawa-weathercam",
+      "douhoku-asahikawa-3points"
+    ],
+    "hasCamera": true,
+    "note": "沒有旭川站或買物公園的專屬鏡頭；列入的是市區俯瞰與街道鏡頭。"
+  },
+  {
+    "id": "asahiyama-zoo",
+    "name_zh": "旭山動物園",
+    "name_ja": "旭山動物園",
+    "region": "道北",
+    "area": "旭川",
+    "lat": 43.7686,
+    "lng": 142.4793,
+    "aliases": [
+      "旭山",
+      "企鵝散步",
+      "あさひやまどうぶつえん",
+      "Asahiyama Zoo"
+    ],
+    "cameraIds": [
+      "douhoku-asahiyama-zoo-penguin"
+    ],
+    "hasCamera": true,
+    "note": "只有企鵝放飼場一路在直播（影片 ID 每場更換）；海豹、狼、黑猩猩場次檢核時尚未開播，未收錄。"
+  },
+  {
+    "id": "biei-town",
+    "name_zh": "美瑛市區",
+    "name_ja": "美瑛市街",
+    "region": "道北",
+    "area": "美瑛",
+    "lat": 43.5883,
+    "lng": 142.467,
+    "aliases": [
+      "美瑛",
+      "美瑛站",
+      "びえい",
+      "Biei"
+    ],
+    "cameraIds": [
+      "douhoku-biei-shikinotou",
+      "douhoku-biei-tokachidake-view"
+    ],
+    "hasCamera": true,
+    "note": "兩台民間直播皆關閉嵌入，只能外連到 YouTube。座標為估計值。"
+  },
+  {
+    "id": "aoiike",
+    "name_zh": "美瑛 青池",
+    "name_ja": "白金 青い池",
+    "region": "道北",
+    "area": "美瑛",
+    "lat": 43.4935,
+    "lng": 142.6141,
+    "aliases": [
+      "青池",
+      "白金青池",
+      "青い池",
+      "Blue Pond",
+      "青池點燈"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "patchwork",
+    "name_zh": "美瑛 拼布之路",
+    "name_ja": "パッチワークの路",
+    "region": "道北",
+    "area": "美瑛",
+    "lat": 43.6092,
+    "lng": 142.4643,
+    "aliases": [
+      "拼布之路",
+      "Ken & Mary 之木",
+      "七星之木",
+      "親子之木",
+      "パッチワークの路"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "附近花田的鏡頭目前連不上或已停用。地圖位置是 Ken & Mary 之木。"
+  },
+  {
+    "id": "shikisai",
+    "name_zh": "美瑛 四季彩之丘",
+    "name_ja": "四季彩の丘",
+    "region": "道北",
+    "area": "美瑛",
+    "lat": 43.5281,
+    "lng": 142.466,
+    "aliases": [
+      "四季彩之丘",
+      "四季彩の丘",
+      "Shikisai",
+      "雪上摩托車"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "shirogane",
+    "name_zh": "白金溫泉／白鬚瀑布／十勝岳望岳台",
+    "name_ja": "白金温泉・白ひげの滝",
+    "region": "道北",
+    "area": "美瑛",
+    "lat": 43.4739,
+    "lng": 142.6382,
+    "aliases": [
+      "白金溫泉",
+      "白鬚瀑布",
+      "白ひげの滝",
+      "望岳台",
+      "しろがね"
+    ],
+    "cameraIds": [
+      "douhoku-tokachidake-bogakudai",
+      "douhoku-tokachidake-hinangoya"
+    ],
+    "hasCamera": true,
+    "note": "沒有溫泉街或白鬚瀑布的鏡頭。替代：上方的十勝岳防災鏡頭（望岳台、避難小屋，低解析度，目前只外連）。"
+  },
+  {
+    "id": "kamifurano",
+    "name_zh": "上富良野（千望峠、十勝岳溫泉）",
+    "name_ja": "上富良野",
+    "region": "道北",
+    "area": "富良野",
+    "lat": 43.4556,
+    "lng": 142.4672,
+    "aliases": [
+      "上富良野",
+      "千望峠",
+      "十勝岳溫泉",
+      "日之出公園",
+      "かみふらの"
+    ],
+    "cameraIds": [
+      "douhoku-kamifurano-town"
+    ],
+    "hasCamera": true,
+    "note": "町官網一頁 5 路靜態圖，只能外連。座標為估計值。"
+  },
+  {
+    "id": "farm-tomita",
+    "name_zh": "富田農場（中富良野）",
+    "name_ja": "ファーム富田",
+    "region": "道北",
+    "area": "富良野",
+    "lat": 43.4173,
+    "lng": 142.4255,
+    "aliases": [
+      "富田農場",
+      "薰衣草",
+      "ファーム富田",
+      "Farm Tomita"
+    ],
+    "cameraIds": [
+      "douhoku-farm-tomita-hanabito"
+    ],
+    "hasCamera": true,
+    "note": "夏季花田景點；鏡頭全年更新但冬季為雪地。"
+  },
+  {
+    "id": "furano",
+    "name_zh": "富良野（滑雪場、森林精靈露台、市區）",
+    "name_ja": "富良野",
+    "region": "道北",
+    "area": "富良野",
+    "lat": 43.3233,
+    "lng": 142.3541,
+    "aliases": [
+      "富良野",
+      "富良野滑雪場",
+      "森林精靈露台",
+      "ニングルテラス",
+      "新富良野王子",
+      "ふらの",
+      "Furano"
+    ],
+    "cameraIds": [
+      "douhoku-furano-ski-ropeway-summit"
+    ],
+    "hasCamera": true,
+    "note": "只有滑雪場官方頁的纜車山頂鏡頭（外連；本次被機器人牆擋下，未能驗證）。北之峰區 YouTube 目前離線、富良野市區與森林精靈露台沒有鏡頭。座標為新富良野王子飯店。"
+  },
+  {
+    "id": "tomamu",
+    "name_zh": "星野 TOMAMU 度假村",
+    "name_ja": "星野リゾート トマム",
+    "region": "道北",
+    "area": "占冠",
+    "lat": 43.0671,
+    "lng": 142.6218,
+    "aliases": [
+      "TOMAMU",
+      "星野度假村",
+      "愛絲冰城",
+      "雲海平台",
+      "トマム",
+      "Hoshino Tomamu"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "官網的冬季頁與雪場頁都沒有鏡頭，舊的 YouTube 直播已停用。"
+  },
+  {
+    "id": "sounkyo",
+    "name_zh": "層雲峽溫泉／黑岳",
+    "name_ja": "層雲峡温泉・黒岳",
+    "region": "道北",
+    "area": "層雲峽",
+    "lat": 43.7275,
+    "lng": 142.9473,
+    "aliases": [
+      "層雲峽",
+      "冰瀑祭",
+      "流星銀河瀑布",
+      "黑岳纜車",
+      "そううんきょう",
+      "Sounkyo"
+    ],
+    "cameraIds": [
+      "douhoku-kurodake-onsen-view",
+      "douhoku-kurodake-summit-view",
+      "douhoku-sounkyo-r39"
+    ],
+    "hasCamera": true,
+    "note": "沒有溫泉街、瀑布或冰瀑祭會場的專屬鏡頭。替代：黑岳纜車 5 合目俯瞰溫泉街與望山頂的直播，以及溫泉街入口的國道鏡頭（外連）。"
+  },
+  {
+    "id": "asahidake",
+    "name_zh": "旭岳（纜車、姿見）",
+    "name_ja": "大雪山 旭岳",
+    "region": "道北",
+    "area": "旭岳",
+    "lat": 43.652,
+    "lng": 142.7996,
+    "aliases": [
+      "旭岳",
+      "大雪山",
+      "旭岳纜車",
+      "姿見池",
+      "あさひだけ",
+      "Asahidake"
+    ],
+    "cameraIds": [
+      "douhoku-asahidake-ropeway-img",
+      "douhoku-asahidake-biodic"
+    ],
+    "hasCamera": true,
+    "note": "纜車官方靜態圖（目前只外連）與環境省定點影像；官方 YouTube 直播目前離線。"
+  },
+  {
+    "id": "wakkanai",
+    "name_zh": "稚內市區／稚內港／北防波堤巨蛋",
+    "name_ja": "稚内市街・稚内港",
+    "region": "道北",
+    "area": "稚內",
+    "lat": 45.4166,
+    "lng": 141.6772,
+    "aliases": [
+      "稚內",
+      "稚內港",
+      "北防波堤",
+      "稚內站",
+      "わっかない",
+      "Wakkanai"
+    ],
+    "cameraIds": [
+      "douhoku-wakkanai-hbc",
+      "douhoku-wakkanai-stv",
+      "douhoku-wakkanai-surfeel",
+      "douhoku-wakkanai-chuo"
+    ],
+    "hasCamera": true,
+    "note": "沒有北防波堤巨蛋或渡輪碼頭的專屬鏡頭；列入的是市區俯瞰、港灣海景與市中心街景。"
+  },
+  {
+    "id": "soya",
+    "name_zh": "宗谷岬",
+    "name_ja": "宗谷岬",
+    "region": "道北",
+    "area": "稚內",
+    "lat": 45.5228,
+    "lng": 141.9365,
+    "aliases": [
+      "宗谷岬",
+      "日本最北端",
+      "そうやみさき",
+      "Cape Soya"
+    ],
+    "cameraIds": [
+      "douhoku-soya-lighthouse"
+    ],
+    "hasCamera": true,
+    "note": "只有燈塔朝海面的鏡頭，不一定看得到「日本最北端之地」碑。"
+  },
+  {
+    "id": "noshappu",
+    "name_zh": "野寒布岬",
+    "name_ja": "ノシャップ岬",
+    "region": "道北",
+    "area": "稚內",
+    "lat": 45.4487,
+    "lng": 141.6432,
+    "aliases": [
+      "野寒布岬",
+      "ノシャップ岬",
+      "Noshappu"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "rishiri",
+    "name_zh": "利尻島",
+    "name_ja": "利尻島",
+    "region": "道北",
+    "area": "利尻禮文",
+    "lat": 45.2425,
+    "lng": 141.2285,
+    "aliases": [
+      "利尻",
+      "利尻富士",
+      "利尻山",
+      "鴛泊",
+      "りしり",
+      "Rishiri"
+    ],
+    "cameraIds": [
+      "douhoku-rishiri-oshidomari-port",
+      "douhoku-rishiri-peshi-from-ferry",
+      "douhoku-rishiri-peshi",
+      "douhoku-rishiri-motodomari",
+      "douhoku-rishiri-otatomari",
+      "douhoku-rishiri-senhoshi",
+      "douhoku-rishiri-town-mt"
+    ],
+    "hasCamera": true,
+    "note": "鴛泊港一帶民間直播 4 路、島南兩路（頻道要求轉用前先聯絡，暫列外連）、利尻町官方利尻山圖（外連）。座標為鴛泊港估計值。"
+  },
+  {
+    "id": "rebun",
+    "name_zh": "禮文島",
+    "name_ja": "礼文島",
+    "region": "道北",
+    "area": "利尻禮文",
+    "lat": 45.301,
+    "lng": 141.048,
+    "aliases": [
+      "禮文",
+      "礼文",
+      "香深",
+      "れぶん",
+      "Rebun"
+    ],
+    "cameraIds": [
+      "douhoku-rebun-rishirifuji"
+    ],
+    "hasCamera": true,
+    "note": "只有禮文町從香深望利尻富士的低解析度靜態圖（目前只外連）。座標為估計值。"
+  },
+  {
+    "id": "rumoi",
+    "name_zh": "留萌",
+    "name_ja": "留萌",
+    "region": "道北",
+    "area": "留萌",
+    "lat": 43.941,
+    "lng": 141.637,
+    "aliases": [
+      "留萌",
+      "黃金岬",
+      "るもい",
+      "Rumoi"
+    ],
+    "cameraIds": [
+      "douhoku-rumoi-hbc",
+      "douhoku-rumoi-stv"
+    ],
+    "hasCamera": true,
+    "note": "電視台市區鏡頭；黃金岬鏡頭營運者不明且只有 http，未收錄。"
+  }
+]

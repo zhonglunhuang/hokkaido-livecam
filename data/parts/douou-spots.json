@@ -1,0 +1,1119 @@
+[
+  {
+    "id": "douou-spot-odori",
+    "name_zh": "大通公園",
+    "name_ja": "大通公園",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0599,
+    "lng": 141.3475,
+    "aliases": [
+      "おおどおりこうえん",
+      "Odori Park",
+      "白色燈樹節",
+      "ホワイトイルミネーション"
+    ],
+    "cameraIds": [
+      "douou-sapporo-odori-hbc",
+      "douou-sapporo-odori-stv",
+      "douou-sapporo-stv-honsha",
+      "douou-sapporo-sosei-asahi",
+      "douou-sapporo-sosei-sodane",
+      "douou-sapporo-chuo-lofi"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-tvtower",
+    "name_zh": "札幌電視塔",
+    "name_ja": "さっぽろテレビ塔",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0611,
+    "lng": 141.3565,
+    "aliases": [
+      "テレビ塔",
+      "Sapporo TV Tower",
+      "電視塔"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "塔上沒有鏡頭，可從大通公園的鏡頭看到電視塔。",
+    "seeAlso": [
+      "douou-spot-odori"
+    ]
+  },
+  {
+    "id": "douou-spot-snowfes",
+    "name_zh": "札幌雪祭會場（大通・薄野・Tsudome）",
+    "name_ja": "さっぽろ雪まつり会場",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0588,
+    "lng": 141.3425,
+    "aliases": [
+      "雪まつり",
+      "Snow Festival",
+      "雪祭",
+      "つどーむ"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "會期約在 2 月初。大通會場可以看大通公園的鏡頭，薄野會場可以看薄野路口的鏡頭；Tsudome 會場沒有鏡頭。會期前後電視台可能另開雪祭直播，1 月下旬值得再回來看看。",
+    "seeAlso": [
+      "douou-spot-odori",
+      "douou-spot-susukino"
+    ]
+  },
+  {
+    "id": "douou-spot-sapporo-station",
+    "name_zh": "札幌車站・JR 塔",
+    "name_ja": "札幌駅・JRタワー",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0687,
+    "lng": 141.3508,
+    "aliases": [
+      "さっぽろえき",
+      "Sapporo Station",
+      "JR Tower",
+      "札幌站"
+    ],
+    "cameraIds": [
+      "douou-sapporo-station-hbc",
+      "douou-sapporo-station-hbcnews",
+      "douou-sapporo-station-stv",
+      "douou-sapporo-station-htb",
+      "douou-sapporo-kita7nishi"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-tokeidai",
+    "name_zh": "札幌市時計台",
+    "name_ja": "札幌市時計台",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0626,
+    "lng": 141.3536,
+    "aliases": [
+      "とけいだい",
+      "Clock Tower",
+      "時計台",
+      "鐘樓"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "最近的是約 200 公尺外的創世廣場與大通公園鏡頭，但拍不到時計台本身。",
+    "seeAlso": [
+      "douou-spot-odori"
+    ]
+  },
+  {
+    "id": "douou-spot-akarenga",
+    "name_zh": "北海道廳舊本廳舍（紅磚廳舍）",
+    "name_ja": "北海道庁旧本庁舎",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.064,
+    "lng": 141.348,
+    "aliases": [
+      "赤れんが庁舎",
+      "紅磚",
+      "道廳"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "HBC 的大通公園鏡頭偶爾會轉向道廳方向。",
+    "seeAlso": [
+      "douou-spot-odori"
+    ]
+  },
+  {
+    "id": "douou-spot-susukino",
+    "name_zh": "薄野",
+    "name_ja": "すすきの",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0554,
+    "lng": 141.3534,
+    "aliases": [
+      "Susukino",
+      "ススキノ",
+      "薄野"
+    ],
+    "cameraIds": [
+      "douou-sapporo-susukino",
+      "douou-sapporo-r36-sosei"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-tanukikoji",
+    "name_zh": "狸小路商店街",
+    "name_ja": "狸小路商店街",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0572,
+    "lng": 141.3521,
+    "aliases": [
+      "たぬきこうじ",
+      "Tanukikoji",
+      "狸小路"
+    ],
+    "cameraIds": [
+      "douou-sapporo-tanuki4",
+      "douou-sapporo-tanuki8"
+    ],
+    "hasCamera": true,
+    "note": "4 丁目鏡頭的營運者禁止轉載，只能外開 YouTube；8 丁目可直接內嵌。"
+  },
+  {
+    "id": "douou-spot-nijo",
+    "name_zh": "二條市場",
+    "name_ja": "二条市場",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0583,
+    "lng": 141.3585,
+    "aliases": [
+      "にじょういちば",
+      "Nijo Market"
+    ],
+    "cameraIds": [
+      "douou-sapporo-minami1-higashi4",
+      "douou-sapporo-tongu"
+    ],
+    "hasCamera": true,
+    "note": "市場本身沒有鏡頭；列出的是東側約 300 公尺的市區路口鏡頭。"
+  },
+  {
+    "id": "douou-spot-nakajima",
+    "name_zh": "中島公園",
+    "name_ja": "中島公園",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0445,
+    "lng": 141.354,
+    "aliases": [
+      "なかじまこうえん",
+      "Nakajima Park"
+    ],
+    "cameraIds": [
+      "douou-sapporo-nakajima-st",
+      "douou-sapporo-shiden-nakajima"
+    ],
+    "hasCamera": true,
+    "note": "園內沒有鏡頭；只有站前道路與市電站的街景。"
+  },
+  {
+    "id": "douou-spot-shiden",
+    "name_zh": "札幌市電沿線（南 1 條・中央區役所前）",
+    "name_ja": "札幌市電（南1条通・中央区役所前）",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0576,
+    "lng": 141.3407,
+    "aliases": [
+      "市電",
+      "路面電車",
+      "しでん",
+      "Streetcar",
+      "電車"
+    ],
+    "cameraIds": [
+      "douou-sapporo-shiden-minami1",
+      "douou-sapporo-shiden-kuyakusho"
+    ],
+    "hasCamera": true,
+    "note": "市電在市中心西側的兩個鏡頭；中島公園通站的鏡頭在「中島公園」。座標為兩台鏡頭的中間。",
+    "seeAlso": [
+      "douou-spot-nakajima"
+    ]
+  },
+  {
+    "id": "douou-spot-sapporo-city",
+    "name_zh": "札幌市區遠景・桑園",
+    "name_ja": "札幌市街（遠景・桑園）",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0745,
+    "lng": 141.327,
+    "aliases": [
+      "札幌",
+      "さっぽろ",
+      "Sapporo",
+      "桑園",
+      "そうえん",
+      "天氣"
+    ],
+    "cameraIds": [
+      "douou-sapporo-soen",
+      "douou-sapporo-winter-puu",
+      "douou-sapporo-livecam-city"
+    ],
+    "hasCamera": true,
+    "note": "看札幌整體天氣用的鏡頭。兩台遠景的拍攝位置沒有公開，地圖位置取桑園的天氣鏡頭。"
+  },
+  {
+    "id": "douou-spot-sapporo-north",
+    "name_zh": "札幌北部街景（北區・東區・西區）",
+    "name_ja": "札幌市北区・東区・西区の街並み",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.107,
+    "lng": 141.3436,
+    "aliases": [
+      "北区",
+      "東区",
+      "西区",
+      "北24条",
+      "元町",
+      "新川",
+      "発寒",
+      "麻生",
+      "路況"
+    ],
+    "cameraIds": [
+      "douou-sapporo-kita24",
+      "douou-sapporo-shindo-ishikari",
+      "douou-sapporo-shinkawa-ic",
+      "douou-sapporo-kita50higashi",
+      "douou-sapporo-motomachi-1",
+      "douou-sapporo-motomachi-2",
+      "douou-sapporo-nishibarato",
+      "douou-sapporo-hassamu"
+    ],
+    "hasCamera": true,
+    "note": "住宅區的路口與街景，適合看市區的積雪與路況。座標為這幾台鏡頭的中心（麻生一帶）。"
+  },
+  {
+    "id": "douou-spot-sapporo-southeast",
+    "name_zh": "札幌東南部街景（白石・厚別・清田・巨蛋）",
+    "name_ja": "札幌市白石区・厚別区・清田区・豊平区の街並み",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0265,
+    "lng": 141.4322,
+    "aliases": [
+      "白石区",
+      "厚別区",
+      "清田区",
+      "豊平区",
+      "大谷地",
+      "札幌巨蛋",
+      "札幌ドーム",
+      "路況"
+    ],
+    "cameraIds": [
+      "douou-sapporo-shiroishi-hondori",
+      "douou-sapporo-oyachi-ic",
+      "douou-sapporo-utsukushigaoka",
+      "douou-sapporo-premist"
+    ],
+    "hasCamera": true,
+    "note": "市區往新千歲機場方向的街景與路況。座標為位置已知的幾台鏡頭的中心（月寒東一帶）。"
+  },
+  {
+    "id": "douou-spot-moiwa",
+    "name_zh": "藻岩山（山頂展望台・纜車）",
+    "name_ja": "藻岩山",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0222,
+    "lng": 141.3225,
+    "aliases": [
+      "もいわやま",
+      "Mt. Moiwa",
+      "藻岩山夜景"
+    ],
+    "cameraIds": [
+      "douou-moiwa-summit",
+      "douou-moiwa-531",
+      "douou-moiwa-from-city"
+    ],
+    "hasCamera": true,
+    "note": "",
+    "seeAlso": [
+      "douou-spot-moiwa-ski"
+    ]
+  },
+  {
+    "id": "douou-spot-moiwa-ski",
+    "name_zh": "札幌藻岩山滑雪場",
+    "name_ja": "札幌藻岩山スキー場",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0156,
+    "lng": 141.3284,
+    "aliases": [
+      "もいわやまスキー場",
+      "Sapporo Moiwa Ski",
+      "藻岩山"
+    ],
+    "cameraIds": [
+      "douou-moiwa-ski-a",
+      "douou-moiwa-ski-b"
+    ],
+    "hasCamera": true,
+    "note": "在藻岩山南側，和山頂展望台、纜車是不同的入口。",
+    "seeAlso": [
+      "douou-spot-moiwa"
+    ]
+  },
+  {
+    "id": "douou-spot-okurayama",
+    "name_zh": "大倉山跳台競技場",
+    "name_ja": "大倉山ジャンプ競技場",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0515,
+    "lng": 141.2899,
+    "aliases": [
+      "おおくらやま",
+      "Okurayama"
+    ],
+    "cameraIds": [
+      "douou-okurayama"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-bankei",
+    "name_zh": "札幌盤溪滑雪場",
+    "name_ja": "さっぽろばんけいスキー場",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.027,
+    "lng": 141.2772,
+    "aliases": [
+      "ばんけい",
+      "Bankei",
+      "盤渓"
+    ],
+    "cameraIds": [
+      "douou-bankei"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-maruyama",
+    "name_zh": "圓山公園・北海道神宮",
+    "name_ja": "円山公園・北海道神宮",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0546,
+    "lng": 141.3092,
+    "aliases": [
+      "まるやま",
+      "Maruyama",
+      "北海道神宮",
+      "円山動物園",
+      "圓山動物園"
+    ],
+    "cameraIds": [
+      "douou-miyanomori-karos"
+    ],
+    "hasCamera": true,
+    "note": "圓山公園、北海道神宮本宮、圓山動物園都沒有公開攝影機。替代視角是約 1 公里外宮之森的社區電台屋頂鏡頭（位置為概略值）。市中心的「北海道神宮頓宮」鏡頭不是這裡。"
+  },
+  {
+    "id": "douou-spot-shiroikoibito",
+    "name_zh": "白色戀人公園",
+    "name_ja": "白い恋人パーク",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0887,
+    "lng": 141.2717,
+    "aliases": [
+      "しろいこいびとパーク",
+      "Shiroi Koibito Park"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-hitsujigaoka",
+    "name_zh": "羊之丘展望台",
+    "name_ja": "さっぽろ羊ヶ丘展望台",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 42.9986,
+    "lng": 141.395,
+    "aliases": [
+      "ひつじがおか",
+      "Hitsujigaoka",
+      "克拉克博士"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "附近只有一台札幌巨蛋周邊的積雪鏡頭（位置不明，在「札幌東南部街景」裡），只能參考積雪。",
+    "seeAlso": [
+      "douou-spot-sapporo-southeast"
+    ]
+  },
+  {
+    "id": "douou-spot-takino",
+    "name_zh": "真駒內滝野靈園（頭大佛）",
+    "name_ja": "真駒内滝野霊園 頭大仏",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 42.9205,
+    "lng": 141.3627,
+    "aliases": [
+      "頭大仏",
+      "頭大佛",
+      "Hill of the Buddha"
+    ],
+    "cameraIds": [
+      "douou-takino-daibutsu"
+    ],
+    "hasCamera": true,
+    "note": "靜態圖只外連；畫面是否看得到頭大佛未實看。"
+  },
+  {
+    "id": "douou-spot-kaitaku",
+    "name_zh": "北海道開拓之村",
+    "name_ja": "北海道開拓の村",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0483,
+    "lng": 141.4958,
+    "aliases": [
+      "開拓の村",
+      "Kaitaku no Mura"
+    ],
+    "cameraIds": [
+      "douou-kaitaku-inner",
+      "douou-kaitaku-outer"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-teine",
+    "name_zh": "手稻滑雪場",
+    "name_ja": "サッポロテイネ",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.0835,
+    "lng": 141.1985,
+    "aliases": [
+      "テイネ",
+      "Teine",
+      "手稲"
+    ],
+    "cameraIds": [
+      "douou-teine-highland",
+      "douou-teine-olympia",
+      "douou-teine-stills",
+      "douou-teine-from-city"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-kokusai",
+    "name_zh": "札幌國際滑雪場",
+    "name_ja": "札幌国際スキー場",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 43.075,
+    "lng": 141.092,
+    "aliases": [
+      "Sapporo Kokusai",
+      "札幌國際"
+    ],
+    "cameraIds": [
+      "douou-kokusai-base",
+      "douou-kokusai-summit",
+      "douou-kokusai-snow"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-jozankei",
+    "name_zh": "定山溪溫泉",
+    "name_ja": "定山渓温泉",
+    "region": "道央",
+    "area": "札幌",
+    "lat": 42.9648,
+    "lng": 141.1601,
+    "aliases": [
+      "じょうざんけい",
+      "Jozankei",
+      "定山溪"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "溫泉街沒有鏡頭。同方向最近的是約 15 公里外的札幌國際滑雪場，只能參考山區雪況。",
+    "seeAlso": [
+      "douou-spot-kokusai"
+    ]
+  },
+  {
+    "id": "douou-spot-otaru-canal",
+    "name_zh": "小樽運河・小樽市區",
+    "name_ja": "小樽運河",
+    "region": "道央",
+    "area": "小樽",
+    "lat": 43.2015,
+    "lng": 141.0012,
+    "aliases": [
+      "おたるうんが",
+      "Otaru Canal",
+      "小樽",
+      "堺町通",
+      "北一硝子",
+      "音樂盒堂"
+    ],
+    "cameraIds": [
+      "douou-otaru-hbc",
+      "douou-otaru-stv"
+    ],
+    "hasCamera": true,
+    "note": "沒有貼近運河步道或堺町通的鏡頭；兩台都是俯瞰市區／港的遠景（HBC 靜態圖只外連、STV 只能外開）。",
+    "seeAlso": [
+      "douou-spot-otaru-port",
+      "douou-spot-tenguyama"
+    ]
+  },
+  {
+    "id": "douou-spot-tenguyama",
+    "name_zh": "小樽天狗山",
+    "name_ja": "小樽天狗山",
+    "region": "道央",
+    "area": "小樽",
+    "lat": 43.172,
+    "lng": 140.9721,
+    "aliases": [
+      "てんぐやま",
+      "Tenguyama",
+      "小樽夜景"
+    ],
+    "cameraIds": [
+      "douou-otaru-tenguyama",
+      "douou-otaru-tenguyama-hbc"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-otaru-port",
+    "name_zh": "小樽港・祝津（築港、日和山燈塔）",
+    "name_ja": "小樽港・祝津",
+    "region": "道央",
+    "area": "小樽",
+    "lat": 43.2112,
+    "lng": 141.0196,
+    "aliases": [
+      "小樽港",
+      "築港",
+      "祝津",
+      "しゅくつ",
+      "日和山灯台",
+      "小樽水族館",
+      "鰊御殿"
+    ],
+    "cameraIds": [
+      "douou-otaru-marina",
+      "douou-otaru-hiyoriyama"
+    ],
+    "hasCamera": true,
+    "note": "築港的遊艇港與祝津的日和山燈塔（小樽水族館附近），兩處相距約 6 公里；座標為兩者的中間。",
+    "seeAlso": [
+      "douou-spot-otaru-canal"
+    ]
+  },
+  {
+    "id": "douou-spot-cts",
+    "name_zh": "新千歲機場",
+    "name_ja": "新千歳空港",
+    "region": "道央",
+    "area": "新千歲・支笏湖",
+    "lat": 42.7878,
+    "lng": 141.6808,
+    "aliases": [
+      "しんちとせくうこう",
+      "New Chitose Airport",
+      "CTS",
+      "機場"
+    ],
+    "cameraIds": [
+      "douou-chitose-hbc",
+      "douou-chitose-stv-terminal",
+      "douou-chitose-stvnews",
+      "douou-chitose-htb",
+      "douou-chitose-stv-runway"
+    ],
+    "hasCamera": true,
+    "note": "",
+    "seeAlso": [
+      "douou-spot-chitose-city"
+    ]
+  },
+  {
+    "id": "douou-spot-chitose-city",
+    "name_zh": "千歲市區（千歲站前）",
+    "name_ja": "千歳市街（千歳駅前）",
+    "region": "道央",
+    "area": "新千歲・支笏湖",
+    "lat": 42.8212,
+    "lng": 141.6505,
+    "aliases": [
+      "千歳",
+      "ちとせ",
+      "Chitose",
+      "千歲站"
+    ],
+    "cameraIds": [
+      "douou-chitose-ekimae"
+    ],
+    "hasCamera": true,
+    "note": "離新千歲機場約 5 公里的市區。座標為千歲市公所。",
+    "seeAlso": [
+      "douou-spot-cts"
+    ]
+  },
+  {
+    "id": "douou-spot-shikotsu",
+    "name_zh": "支笏湖",
+    "name_ja": "支笏湖",
+    "region": "道央",
+    "area": "新千歲・支笏湖",
+    "lat": 42.7727,
+    "lng": 141.4041,
+    "aliases": [
+      "しこつこ",
+      "Lake Shikotsu",
+      "冰濤祭",
+      "氷濤まつり"
+    ],
+    "cameraIds": [
+      "douou-shikotsu-hoohoo"
+    ],
+    "hasCamera": true,
+    "note": "只有一台民間店家的鏡頭。"
+  },
+  {
+    "id": "douou-spot-toya",
+    "name_zh": "洞爺湖（溫泉街・湖畔）",
+    "name_ja": "洞爺湖温泉",
+    "region": "道央",
+    "area": "洞爺湖",
+    "lat": 42.5644,
+    "lng": 140.8177,
+    "aliases": [
+      "とうやこ",
+      "Lake Toya",
+      "洞爺湖溫泉"
+    ],
+    "cameraIds": [
+      "douou-toya-windsor-lake",
+      "douou-toya-windsor-bay",
+      "douou-toya-geoview"
+    ],
+    "hasCamera": true,
+    "note": "溫泉街沒有確定位置的鏡頭：溫莎飯店兩台在湖西側山頂（距溫泉街約 6 公里），GeoView Toya 位置未公開。",
+    "seeAlso": [
+      "douou-spot-usuzan"
+    ]
+  },
+  {
+    "id": "douou-spot-usuzan",
+    "name_zh": "昭和新山・有珠山纜車",
+    "name_ja": "昭和新山・有珠山ロープウェイ",
+    "region": "道央",
+    "area": "洞爺湖",
+    "lat": 42.5426,
+    "lng": 140.8644,
+    "aliases": [
+      "しょうわしんざん",
+      "Showa Shinzan",
+      "有珠山",
+      "熊牧場"
+    ],
+    "cameraIds": [
+      "douou-usuzan-ropeway",
+      "douou-usu-jma-tsukiura",
+      "douou-usu-jma-higashi"
+    ],
+    "hasCamera": true,
+    "note": "纜車山頂站的照片，加上氣象廳從洞爺湖畔拍有珠山的兩台火山監視鏡頭；昭和新山山麓與熊牧場沒有鏡頭。",
+    "seeAlso": [
+      "douou-spot-toya"
+    ]
+  },
+  {
+    "id": "douou-spot-noboribetsu",
+    "name_zh": "登別溫泉・地獄谷",
+    "name_ja": "登別温泉・地獄谷",
+    "region": "道央",
+    "area": "登別",
+    "lat": 42.4976,
+    "lng": 141.1453,
+    "aliases": [
+      "のぼりべつ",
+      "Noboribetsu",
+      "地獄谷",
+      "じごくだに",
+      "熊牧場"
+    ],
+    "cameraIds": [
+      "douou-noboribetsu-jigokudani",
+      "douou-noboribetsu-414m"
+    ],
+    "hasCamera": true,
+    "note": "溫泉街（極樂通、泉源公園、熊牧場）沒有公開攝影機；地獄谷只有氣象廳火山監視鏡頭，只能外開。",
+    "seeAlso": [
+      "douou-spot-karurusu"
+    ]
+  },
+  {
+    "id": "douou-spot-karurusu",
+    "name_zh": "登別 Karurusu 溫泉（Sanlaiva 滑雪場）",
+    "name_ja": "カルルス温泉・サンライバスキー場",
+    "region": "道央",
+    "area": "登別",
+    "lat": 42.5168,
+    "lng": 141.1087,
+    "aliases": [
+      "カルルス",
+      "Karurusu",
+      "サンライバ",
+      "Sanlaiva"
+    ],
+    "cameraIds": [
+      "douou-karurusu-sanlaiva"
+    ],
+    "hasCamera": true,
+    "note": "在登別溫泉北方約 6 公里的山區。",
+    "seeAlso": [
+      "douou-spot-noboribetsu"
+    ]
+  },
+  {
+    "id": "douou-spot-niseko",
+    "name_zh": "二世古（各滑雪場）",
+    "name_ja": "ニセコ",
+    "region": "道央",
+    "area": "二世古",
+    "lat": 42.862,
+    "lng": 140.6979,
+    "aliases": [
+      "ニセコ",
+      "Niseko",
+      "二世谷",
+      "新雪谷",
+      "比羅夫",
+      "Hirafu"
+    ],
+    "cameraIds": [
+      "douou-hirafu-mountain-center",
+      "douou-hirafu-base",
+      "douou-hirafu-ace-yotei",
+      "douou-hirafu-ace-annupuri",
+      "douou-nisekovillage-gondola",
+      "douou-nisekovillage-greenleaf",
+      "douou-hanazono",
+      "douou-annupuri",
+      "douou-annupuri-powcom-gondola",
+      "douou-annupuri-powcom-summit",
+      "douou-annupuri-northern",
+      "douou-niseko-moiwa-a",
+      "douou-niseko-moiwa-b"
+    ],
+    "hasCamera": true,
+    "note": "",
+    "seeAlso": [
+      "douou-spot-yotei"
+    ]
+  },
+  {
+    "id": "douou-spot-yotei",
+    "name_zh": "羊蹄山",
+    "name_ja": "羊蹄山",
+    "region": "道央",
+    "area": "二世古",
+    "lat": 42.827,
+    "lng": 140.8067,
+    "aliases": [
+      "ようていざん",
+      "Mt. Yotei",
+      "蝦夷富士"
+    ],
+    "cameraIds": [
+      "douou-niseko-viewplaza",
+      "douou-yotei-honda",
+      "douou-yotei-kimobetsu",
+      "douou-kutchan-town",
+      "douou-makkari-village",
+      "douou-yotei-htm"
+    ],
+    "hasCamera": true,
+    "note": "",
+    "seeAlso": [
+      "douou-spot-niseko"
+    ]
+  },
+  {
+    "id": "douou-spot-rusutsu",
+    "name_zh": "留壽都度假村",
+    "name_ja": "ルスツリゾート",
+    "region": "道央",
+    "area": "留壽都",
+    "lat": 42.751,
+    "lng": 140.8955,
+    "aliases": [
+      "ルスツ",
+      "Rusutsu",
+      "留寿都"
+    ],
+    "cameraIds": [
+      "douou-rusutsu-official",
+      "douou-rusutsu-isola-snow"
+    ],
+    "hasCamera": true,
+    "note": "官方三台雪場鏡頭擋外站請求，只能外開官方頁；降雪鏡頭靜態圖只外連。"
+  },
+  {
+    "id": "douou-spot-kiroro",
+    "name_zh": "Kiroro 度假村",
+    "name_ja": "キロロリゾート",
+    "region": "道央",
+    "area": "Kiroro",
+    "lat": 43.0717,
+    "lng": 140.9872,
+    "aliases": [
+      "キロロ",
+      "Kiroro",
+      "赤井川"
+    ],
+    "cameraIds": [
+      "douou-kiroro-base",
+      "douou-kiroro-asari",
+      "douou-kiroro-nagamine",
+      "douou-kiroro-snow",
+      "douou-kiroro-img-asari",
+      "douou-kiroro-img-nagamine",
+      "douou-kiroro-img-mc",
+      "douou-kiroro-stv"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-yoichi",
+    "name_zh": "余市（NIKKA 蒸餾所）",
+    "name_ja": "余市・ニッカウヰスキー余市蒸溜所",
+    "region": "道央",
+    "area": "小樽",
+    "lat": 43.1862,
+    "lng": 140.7895,
+    "aliases": [
+      "よいち",
+      "Yoichi",
+      "ニッカ",
+      "NIKKA",
+      "竹鶴"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-shakotan",
+    "name_zh": "積丹（神威岬・島武意海岸）",
+    "name_ja": "積丹・神威岬",
+    "region": "道央",
+    "area": "小樽",
+    "lat": 43.3336,
+    "lng": 140.3467,
+    "aliases": [
+      "しゃこたん",
+      "Shakotan",
+      "神威岬",
+      "かむいみさき",
+      "積丹藍"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "冬季神威岬步道也常封閉。"
+  },
+  {
+    "id": "douou-spot-escon",
+    "name_zh": "ES CON FIELD 北海道（F Village）",
+    "name_ja": "エスコンフィールドHOKKAIDO",
+    "region": "道央",
+    "area": "札幌近郊",
+    "lat": 42.9901,
+    "lng": 141.5498,
+    "aliases": [
+      "エスコン",
+      "ES CON FIELD",
+      "北廣島",
+      "火腿鬥士"
+    ],
+    "cameraIds": [
+      "douou-kitahiroshima-stv",
+      "douou-escon-htb"
+    ],
+    "hasCamera": true,
+    "note": ""
+  },
+  {
+    "id": "douou-spot-ebetsu-tobetsu",
+    "name_zh": "江別・當別",
+    "name_ja": "江別・当別",
+    "region": "道央",
+    "area": "札幌近郊",
+    "lat": 43.1636,
+    "lng": 141.4894,
+    "aliases": [
+      "江別",
+      "えべつ",
+      "Ebetsu",
+      "当別",
+      "とうべつ",
+      "Tobetsu",
+      "酪農学園"
+    ],
+    "cameraIds": [
+      "douou-ebetsu-rakuno",
+      "douou-tobetsu-shirakaba",
+      "douou-tobetsu-nishi"
+    ],
+    "hasCamera": true,
+    "note": "札幌東北方的兩個市町。座標為三台鏡頭的中心。"
+  },
+  {
+    "id": "douou-spot-ishikari",
+    "name_zh": "石狩（石狩灣新港・厚田）",
+    "name_ja": "石狩（石狩湾新港・厚田）",
+    "region": "道央",
+    "area": "札幌近郊",
+    "lat": 43.1714,
+    "lng": 141.3155,
+    "aliases": [
+      "石狩",
+      "いしかり",
+      "Ishikari",
+      "厚田",
+      "あつた",
+      "石狩湾新港"
+    ],
+    "cameraIds": [
+      "douou-ishikari-shinko",
+      "douou-atsuta-cafe"
+    ],
+    "hasCamera": true,
+    "note": "石狩灣新港與北邊約 30 公里的厚田海岸。座標為石狩市公所。"
+  },
+  {
+    "id": "douou-spot-iwamizawa",
+    "name_zh": "岩見澤",
+    "name_ja": "岩見沢",
+    "region": "道央",
+    "area": "岩見澤",
+    "lat": 43.2039,
+    "lng": 141.7596,
+    "aliases": [
+      "岩見沢",
+      "いわみざわ",
+      "Iwamizawa",
+      "豪雪"
+    ],
+    "cameraIds": [
+      "douou-iwamizawa-stv",
+      "douou-iwamizawa-hbc",
+      "douou-iwamizawa-rose",
+      "douou-iwamizawa-kitamura"
+    ],
+    "hasCamera": true,
+    "note": "以大雪聞名的城市。座標為岩見澤車站。"
+  },
+  {
+    "id": "douou-spot-tomakomai",
+    "name_zh": "苫小牧",
+    "name_ja": "苫小牧",
+    "region": "道央",
+    "area": "苫小牧",
+    "lat": 42.6398,
+    "lng": 141.5968,
+    "aliases": [
+      "苫小牧",
+      "とまこまい",
+      "Tomakomai",
+      "樽前山神社"
+    ],
+    "cameraIds": [
+      "douou-tomakomai-hbc",
+      "douou-tomakomai-omotemachi",
+      "douou-tomakomai-omotemachi-traffic",
+      "douou-tomakomai-tarumae-jinja",
+      "douou-tomakomai-sakuragi"
+    ],
+    "hasCamera": true,
+    "note": "座標為苫小牧車站。"
+  },
+  {
+    "id": "douou-spot-muroran",
+    "name_zh": "室蘭（白鳥大橋・地球岬・市區）",
+    "name_ja": "室蘭",
+    "region": "道央",
+    "area": "室蘭",
+    "lat": 42.3543,
+    "lng": 140.9504,
+    "aliases": [
+      "むろらん",
+      "Muroran",
+      "白鳥大橋",
+      "地球岬",
+      "工廠夜景"
+    ],
+    "cameraIds": [
+      "douou-muroran-hbc",
+      "douou-muroran-stv",
+      "douou-muroran-hakucho",
+      "douou-muroran-chikiu"
+    ],
+    "hasCamera": true,
+    "note": "",
+    "seeAlso": [
+      "douou-spot-higashi-muroran"
+    ]
+  },
+  {
+    "id": "douou-spot-higashi-muroran",
+    "name_zh": "東室蘭・鷲別街景",
+    "name_ja": "東室蘭・鷲別の街並み",
+    "region": "道央",
+    "area": "室蘭",
+    "lat": 42.3491,
+    "lng": 141.0256,
+    "aliases": [
+      "東室蘭",
+      "ひがしむろらん",
+      "鷲別",
+      "八丁平",
+      "高砂町"
+    ],
+    "cameraIds": [
+      "douou-muroran-hacchodaira",
+      "douou-muroran-takasago",
+      "douou-noboribetsu-washibetsu"
+    ],
+    "hasCamera": true,
+    "note": "室蘭東側與登別市鷲別的住宅區街景，適合看路面積雪。座標為東室蘭車站。",
+    "seeAlso": [
+      "douou-spot-muroran"
+    ]
+  }
+]

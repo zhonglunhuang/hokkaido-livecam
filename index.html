@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>北海道雪球追景｜Live Camera</title>
+<meta name="description" content="北海道各景點的公開即時影像：看雪況、人潮與天氣，用定位找離你最近的鏡頭。">
+<meta name="theme-color" content="#F3EDDF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2E3A4C" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="雪球追景">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>
+/* 在第一次繪製前套用主題、飄雪與省流量設定，避免閃一下 */
+(function(){var d=document.documentElement,g=function(k){try{return JSON.parse(localStorage.getItem('hk.'+k))}catch(e){return null}};
+var t=g('theme');if(t==='dark'||t==='light')d.setAttribute('data-theme',t);
+var s=g('saver');if(s==null)s=!!(navigator.connection&&navigator.connection.saveData);
+if(s)d.classList.add('saver','no-webfont');
+if(g('snow')===false||s)d.classList.add('no-snow');})();
+</script>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><pattern id="hHolly" width="3.2" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-50)"><path d="M0.96 0v11" stroke="var(--holly)" stroke-width="1.2" opacity=".85"/><path d="M2.56 1v6.1" stroke="var(--holly)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hHolly2" width="2.5" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="2.5" height="11" fill="url(#hHolly)" opacity="0.3"/><path d="M0.75 0v11" stroke="var(--holly)" stroke-width="1.2" opacity=".85"/><path d="M2.00 1v6.1" stroke="var(--holly)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hBerry" width="3.2" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)"><path d="M0.96 0v11" stroke="var(--berry)" stroke-width="1.2" opacity=".85"/><path d="M2.56 1v6.1" stroke="var(--berry)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hBerryB" width="3.8" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(48)"><path d="M1.14 0v11" stroke="var(--berry)" stroke-width="0.9" opacity=".85"/><path d="M3.04 1v6.1" stroke="var(--berry)" stroke-width="0.50" opacity=".6"/></pattern><pattern id="hBerryX" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="url(#hBerry)"/><rect width="80" height="80" fill="url(#hBerryB)"/></pattern><pattern id="hWood" width="3.4" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-60)"><path d="M1.02 0v11" stroke="var(--wood-deep)" stroke-width="1.2" opacity=".85"/><path d="M2.72 1v6.1" stroke="var(--wood-deep)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hWoodD" width="2.3" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M0.69 0v11" stroke="var(--wood-deep)" stroke-width="1.2" opacity=".85"/><path d="M1.84 1v6.1" stroke="var(--wood-deep)" stroke-width="0.66" opacity=".6"/></pattern><pattern id="hButter" width="3" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="3" height="11" fill="var(--butter)" opacity="0.8"/><path d="M0.90 0v11" stroke="#C79A2B" stroke-width="0.9" opacity=".85"/><path d="M2.40 1v6.1" stroke="#C79A2B" stroke-width="0.50" opacity=".6"/></pattern><pattern id="hBlue" width="4" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="4" height="11" fill="var(--sea-line)" opacity="0.1"/><path d="M1.20 0v11" stroke="var(--sea-line)" stroke-width="1" opacity=".85"/><path d="M3.20 1v6.1" stroke="var(--sea-line)" stroke-width="0.55" opacity=".6"/></pattern><pattern id="hGraph" width="2.8" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="2.8" height="11" fill="var(--line)" opacity="0.1"/><path d="M0.84 0v11" stroke="var(--line)" stroke-width="0.9" opacity=".85"/><path d="M2.24 1v6.1" stroke="var(--line)" stroke-width="0.50" opacity=".6"/></pattern></defs></svg>
+<div class="app" id="app">
+  <div class="ambient" id="ambient" aria-hidden="true"></div>
+  <header class="top" id="top">
+    <div class="brand">
+      <svg viewBox="0 0 38 42" aria-hidden="true">
+        <circle cx="19" cy="17" r="14.5" fill="var(--glass)" stroke="var(--line)" stroke-width="1.3"/>
+        <circle cx="19.3" cy="16.8" r="14.2" fill="none" stroke="var(--line)" stroke-width=".8" opacity=".5" transform="rotate(14 19 17)"/>
+        <path d="M6 22q7-5 13-2t13-2q-1 12-13 13.5T6 22z" fill="#fff"/>
+        <path d="M19 8l5 8h-3l4 7H13l4-7h-3z" fill="url(#hHolly)" stroke="var(--line)" stroke-width=".8" stroke-linejoin="round"/><path d="M19 8l2.6 4.2q-2.6 1.3-5.2 0z" fill="#fff"/>
+        <path d="M9 14q2-6 7-8" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="8" y="31" width="22" height="9" rx="3.5" fill="url(#hWood)" stroke="var(--line)" stroke-width="1.3"/>
+        <path d="M8.6 34.5L29.6 33.8" fill="none" stroke="var(--line)" stroke-width=".7" opacity=".5"/>
+      </svg>
+      <div class="brand-t">
+        <h1 class="hand">北海道雪球追景</h1>
+        <small>LIVE CAMERA</small>
+      </div>
+    </div>
+    <button class="tool framed" id="btnSnow" type="button" aria-pressed="true" aria-label="飄雪動畫">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9M12 6l-2-2M12 6l2-2M12 18l-2 2M12 18l2 2"/><path class="ln" id="snowSlash" d="M4 4l16 16" stroke-width="2.2" hidden/></svg>
+      <span id="snowLbl">飄雪中</span>
+    </button>
+    <button class="tool framed" id="btnTheme" type="button" aria-pressed="false" aria-label="深色模式">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M19.5 14.5A8 8 0 019.5 4.5a8 8 0 1010 10z"/><path class="ln" d="M17 4v3M15.5 5.5h3"/></svg>
+      <span id="themeLbl">夜晚</span>
+    </button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="banners" class="banners"></div>
+    <section class="page" id="page-nearby" aria-labelledby="h-nearby" hidden></section>
+    <section class="page page-map" id="page-map" aria-label="雪球地圖" hidden>
+      <aside class="map-side" id="mapSide" aria-label="地圖上的景點清單"></aside>
+      <div class="map-wrap">
+        <div id="map" role="application" aria-label="北海道攝影機地圖，可拖曳與縮放"></div>
+        <div class="map-bottom" id="mapBottom">
+          <div class="map-tools">
+            <details class="legend" id="mapLegend"><summary>圖例</summary><div id="legendBody"></div></details>
+            <button type="button" class="locate" id="mapLocate" aria-label="顯示我的位置"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="ln" cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/><path class="ln" d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></svg></button>
+          </div>
+          <div class="spot-card" id="spotCard" role="region" aria-label="景點的攝影機" hidden></div>
+        </div>
+        <div class="map-gate" id="mapGate" hidden></div>
+      </div>
+    </section>
+    <section class="page" id="page-spots" aria-labelledby="h-spots" hidden></section>
+    <section class="page" id="page-favs" aria-labelledby="h-favs" hidden></section>
+    <noscript><p class="none">這個網站需要開啟 JavaScript 才能顯示攝影機清單。</p></noscript>
+  </main>
+
+  <footer class="foot" id="foot">
+    <svg viewBox="0 0 390 112" aria-hidden="true">
+      <g id="footArt">
+        <path class="il il-drift" d="M-6 114V72q40-22 92-10t96-8 96 12 118-8v56z"/>
+        <g transform="translate(64 58)"><rect class="il" x="-3" y="-4" width="6" height="12" fill="url(#hWoodD)"/><path class="il" d="M0-50 14-28H7l12 20h-38l12-20h-7z" fill="url(#hHolly)"/><path class="il il-snow" d="M0-50l8 12.5q-8 5-16 0z"/></g>
+        <g transform="translate(100 66) scale(.7)"><rect class="il" x="-3" y="-4" width="6" height="12" fill="url(#hWoodD)"/><path class="il" d="M0-50 14-28H7l12 20h-38l12-20h-7z" fill="url(#hHolly2)"/><path class="il il-snow" d="M0-50l8 12.5q-8 5-16 0z"/></g>
+        <g transform="translate(196 62)">
+          <rect class="il" x="22" y="-46" width="11" height="16" fill="url(#hWoodD)"/>
+          <rect class="il" x="-26" y="-22" width="56" height="30" rx="2" fill="url(#hWood)"/>
+          <path class="il" d="M-34-20 2-48l38 28z" fill="url(#hBerryX)"/>
+          <path class="il il-snow" d="M-34-20 2-48l38 28q-9 5-17-1-10 7-21 0-10 6-19 0-9 5-19 1z"/>
+          <rect class="il" x="-16" y="-12" width="14" height="12" rx="2" fill="url(#hButter)"/><path class="il" d="M-9-12V0M-16-6h14" fill="none" stroke-width="1"/>
+          <path class="il" d="M10 8v-18q7-6 12 0V8z" fill="url(#hHolly)"/>
+        </g>
+        <g transform="translate(300 70)">
+          <circle class="il il-snow" cx="0" cy="0" r="15"/><circle class="il il-snow" cx="0" cy="-22" r="10.5"/>
+          <path class="il" d="M-9-15q9 5 18 0l2 5q-11 6-22 0z" fill="url(#hBerry)"/><path d="M7-11l5 11" fill="none" stroke="var(--berry)" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="-3.5" cy="-25" r="1.5" fill="var(--line)"/><circle cx="3.5" cy="-25" r="1.5" fill="var(--line)"/><path class="il" d="M0-22l9 2-9 2z" fill="#F0A24A" stroke-width="1"/>
+          <path class="il" d="M-9-31h18l-2-11h-14z" fill="url(#hHolly)"/><path class="il" d="M-14-6l-12-9M14-6l12-10" fill="none"/>
+        </g>
+        <g transform="translate(346 66) scale(.6)"><rect class="il" x="-3" y="-4" width="6" height="12" fill="url(#hWoodD)"/><path class="il" d="M0-50 14-28H7l12 20h-38l12-20h-7z" fill="url(#hHolly)"/><path class="il il-snow" d="M0-50l8 12.5q-8 5-16 0z"/></g>
+        <path d="M-6 114V96q60-10 120-4t110-6 172 2v26z" fill="url(#hBlue)" stroke="none"/>
+      </g>
+      <use href="#footArt" transform="translate(.9 -.7)" opacity=".42"/>
+      <g transform="translate(196 62)"><g class="smoke"><circle cx="30" cy="-52" r="5"/><circle cx="37" cy="-62" r="6.5"/><circle cx="47" cy="-73" r="8"/></g></g>
+    </svg>
+    <p class="credit">映像・画像の著作権は各配信元に帰属します。畫面由各營運單位提供，本站只提供連結與嵌入，不轉存任何影像。<br>地圖：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener"><span lang="ja">国土地理院 地理院タイル</span></a></p>
+    <p class="credit" id="contactLine" hidden></p>
+  </footer>
+</div>
+
+<nav class="tabs" id="tabs" aria-label="主要分頁">
+  <svg class="edge" viewBox="0 0 400 15" preserveAspectRatio="none" aria-hidden="true">
+    <path class="f" d="M0 15V8Q20 0 44 6T92 6T140 7T190 5T240 7T290 5T340 7T400 6V15z"/>
+    <path class="s" d="M0 8Q20 0 44 6T92 6T140 7T190 5T240 7T290 5T340 7T400 6"/>
+  </svg>
+  <a class="tab" href="#nearby" data-tab="nearby"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M12 21.5s-6.5-5.8-6.5-10.8a6.5 6.5 0 0113 0c0 5-6.5 10.8-6.5 10.8z"/><circle class="ln" cx="12" cy="10.5" r="2.3"/></svg></span>我附近</a>
+  <a class="tab" href="#map" data-tab="map"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M3 6.5l6-2.500 6 2.5 6-2.5v13.500l-6 2.5-6-2.5-6 2.5zM9 4v13.500M15 6.500V20"/></svg></span>地圖</a>
+  <a class="tab" href="#spots" data-tab="spots"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M12 3l4 6h-2l4 6h-5v5h-2v-5H6l4-6H8z"/></svg></span>景點</a>
+  <a class="tab" href="#favs" data-tab="favs"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="M12 3.5l2.6 5.4 5.9.8-4.300 4.100 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.300-4.100 5.9-.8z"/></svg></span>收藏</a>
+</nav>
+
+<div class="notice" id="notice" role="region" aria-label="提示" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shName" tabindex="-1" hidden></div>
+
+<script src="vendor/leaflet/leaflet.js" defer></script>
+<script src="vendor/markercluster/leaflet.markercluster.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

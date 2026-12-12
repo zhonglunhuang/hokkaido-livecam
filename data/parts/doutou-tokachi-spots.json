@@ -1,0 +1,854 @@
+[
+  {
+    "id": "kushiro-nusamai",
+    "name_zh": "釧路 幣舞橋・釧路市區",
+    "name_ja": "幣舞橋・釧路市街",
+    "region": "道東",
+    "area": "釧路",
+    "lat": 42.9821,
+    "lng": 144.3852,
+    "aliases": [
+      "幣舞橋",
+      "弊舞橋",
+      "釧路",
+      "Kushiro",
+      "ぬさまいばし",
+      "釧路夕陽"
+    ],
+    "cameraIds": [
+      "doutou-kushiro-nusamai-bridge",
+      "doutou-kushiro-hbc",
+      "doutou-kushiro-stv",
+      "doutou-kushiro-doshin",
+      "doutou-kushiro-sunset-ana",
+      "doutou-kushiro-maizuru",
+      "doutou-kushiro-river-mouth",
+      "doutou-kushiro-hoshigaura",
+      "doutou-kushiro-saki-lighthouse",
+      "doutou-kushiro-ohashi-road",
+      "doutou-kushiro-otanoshike-road"
+    ],
+    "hasCamera": true,
+    "note": "星が浦、大楽毛、釧路大橋等鏡頭也歸在這裡，離幣舞橋 2–11 公里。"
+  },
+  {
+    "id": "kushiro-moo",
+    "name_zh": "釧路 漁人碼頭 MOO",
+    "name_ja": "釧路フィッシャーマンズワーフMOO",
+    "region": "道東",
+    "area": "釧路",
+    "lat": 42.9818,
+    "lng": 144.3836,
+    "aliases": [
+      "MOO",
+      "漁人碼頭",
+      "フィッシャーマンズワーフ",
+      "釧路港"
+    ],
+    "cameraIds": [
+      "doutou-kushiro-moo-pacific",
+      "doutou-kushiro-moo-estuary"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "kushiro-shitsugen",
+    "name_zh": "釧路濕原（展望台）",
+    "name_ja": "釧路湿原（釧路市湿原展望台・細岡展望台）",
+    "region": "道東",
+    "area": "釧路",
+    "lat": 43.0739,
+    "lng": 144.3206,
+    "aliases": [
+      "釧路濕原",
+      "釧路湿原",
+      "細岡展望台",
+      "濕原展望台"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "環境省的細岡展望台鏡頭已於 2026 年 6 月停止。最近的替代是鶴居丹頂鶴保護區的鏡頭。",
+    "seeAlso": [
+      "tsurui-tancho"
+    ]
+  },
+  {
+    "id": "tsurui-tancho",
+    "name_zh": "鶴居 伊藤丹頂鶴保護區",
+    "name_ja": "鶴居・伊藤タンチョウサンクチュアリ",
+    "region": "道東",
+    "area": "鶴居",
+    "lat": 43.2283,
+    "lng": 144.3325,
+    "aliases": [
+      "丹頂鶴",
+      "鶴居",
+      "鶴居村",
+      "タンチョウ",
+      "伊藤サンクチュアリ"
+    ],
+    "cameraIds": [
+      "doutou-tsurui-sanctuary-feeding",
+      "doutou-tsurui-sanctuary-natural",
+      "doutou-tsurui-env-tancho"
+    ],
+    "hasCamera": true,
+    "note": "鏡頭為冬季限定（約 11–3 月）。"
+  },
+  {
+    "id": "tsurui-tsurumidai-otowabashi",
+    "name_zh": "鶴居 鶴見台・音羽橋",
+    "name_ja": "鶴見台・音羽橋",
+    "region": "道東",
+    "area": "鶴居",
+    "lat": 43.1878,
+    "lng": 144.3341,
+    "aliases": [
+      "鶴見台",
+      "音羽橋",
+      "丹頂鶴"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "替代視角：約 4 公里外的伊藤丹頂鶴保護區鏡頭。",
+    "seeAlso": [
+      "tsurui-tancho"
+    ]
+  },
+  {
+    "id": "akan-crane-center",
+    "name_zh": "阿寒國際鶴中心",
+    "name_ja": "阿寒国際ツルセンター",
+    "region": "道東",
+    "area": "阿寒",
+    "lat": 43.1434,
+    "lng": 144.1491,
+    "aliases": [
+      "阿寒國際鶴中心",
+      "丹頂鶴",
+      "グルス"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "丹頂鶴愛護會有直播頁，但這次沒能確認有畫面，之後值得再回來看看。"
+  },
+  {
+    "id": "akan-lake",
+    "name_zh": "阿寒湖溫泉",
+    "name_ja": "阿寒湖温泉",
+    "region": "道東",
+    "area": "阿寒",
+    "lat": 43.4347,
+    "lng": 144.0872,
+    "aliases": [
+      "阿寒湖",
+      "阿寒湖溫泉",
+      "愛努村",
+      "アイヌコタン",
+      "冰上活動"
+    ],
+    "cameraIds": [
+      "doutou-akan-ski"
+    ],
+    "hasCamera": true,
+    "note": "湖面與溫泉街本身沒有公開攝影機；只有約 1.5 公里外的阿寒湖畔滑雪場鏡頭（外連），可參考當地天氣與積雪。"
+  },
+  {
+    "id": "mashu-lake",
+    "name_zh": "摩周湖 第一展望台",
+    "name_ja": "摩周湖第一展望台",
+    "region": "道東",
+    "area": "弟子屈",
+    "lat": 43.557,
+    "lng": 144.5074,
+    "aliases": [
+      "摩周湖",
+      "摩周",
+      "カムイテラス",
+      "霧之摩周湖"
+    ],
+    "cameraIds": [
+      "doutou-mashu-first-observatory"
+    ],
+    "hasCamera": true,
+    "note": "觀光協會（弟子屈なび）的另一台鏡頭從台灣連線會被擋（403），到日本後才可能看得到；這裡收錄的是振興公社的鏡頭，從台灣看得到。"
+  },
+  {
+    "id": "iozan",
+    "name_zh": "硫磺山（アトサヌプリ）",
+    "name_ja": "硫黄山（アトサヌプリ）",
+    "region": "道東",
+    "area": "弟子屈",
+    "lat": 43.6104,
+    "lng": 144.4386,
+    "aliases": [
+      "硫磺山",
+      "硫黃山",
+      "硫黄山",
+      "アトサヌプリ"
+    ],
+    "cameraIds": [
+      "doutou-iozan-mokmok"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "kussharo-sunayu",
+    "name_zh": "屈斜路湖 砂湯",
+    "name_ja": "屈斜路湖 砂湯",
+    "region": "道東",
+    "area": "弟子屈",
+    "lat": 43.6239,
+    "lng": 144.3596,
+    "aliases": [
+      "屈斜路湖",
+      "砂湯",
+      "天鵝",
+      "白鳥"
+    ],
+    "cameraIds": [
+      "doutou-kussharo-sunayu"
+    ],
+    "hasCamera": true,
+    "note": "唯一的鏡頭在弟子屈なび（masyuko.or.jp），從台灣連線被擋（403），未能確認；到日本後才可能看得到。替代視角：美幌峠望屈斜路湖。"
+  },
+  {
+    "id": "bihoro-pass",
+    "name_zh": "美幌峠（望屈斜路湖）",
+    "name_ja": "美幌峠",
+    "region": "道東",
+    "area": "弟子屈",
+    "lat": 43.649,
+    "lng": 144.25,
+    "aliases": [
+      "美幌峠",
+      "屈斜路湖",
+      "美幌"
+    ],
+    "cameraIds": [
+      "doutou-bihoro-pass"
+    ],
+    "hasCamera": true,
+    "note": "環境省鏡頭每小時一張，只能外連。國道鏡頭屬峠道，未收錄。"
+  },
+  {
+    "id": "kawayu-onsen",
+    "name_zh": "川湯溫泉",
+    "name_ja": "川湯温泉",
+    "region": "道東",
+    "area": "弟子屈",
+    "lat": 43.6376,
+    "lng": 144.4362,
+    "aliases": [
+      "川湯溫泉",
+      "川湯",
+      "弟子屈"
+    ],
+    "cameraIds": [
+      "doutou-kawayu-onsen"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "shiretoko-utoro",
+    "name_zh": "知床 宇登呂",
+    "name_ja": "知床ウトロ",
+    "region": "道東",
+    "area": "知床",
+    "lat": 44.0713,
+    "lng": 144.9936,
+    "aliases": [
+      "知床",
+      "宇登呂",
+      "ウトロ",
+      "斜里",
+      "流冰",
+      "流冰漫步"
+    ],
+    "cameraIds": [
+      "doutou-utoro-hbc",
+      "doutou-utoro-stv",
+      "doutou-utoro-daiichi-hotel",
+      "doutou-utoro-rembrandt"
+    ],
+    "hasCamera": true,
+    "note": "流冰季約 1 月下旬至 3 月。"
+  },
+  {
+    "id": "shiretoko-goko",
+    "name_zh": "知床五湖",
+    "name_ja": "知床五湖",
+    "region": "道東",
+    "area": "知床",
+    "lat": 44.1222,
+    "lng": 145.0806,
+    "aliases": [
+      "知床五湖",
+      "知床"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "自然公園財團的直播冬季停止。替代視角：宇登呂的鏡頭。",
+    "seeAlso": [
+      "shiretoko-utoro"
+    ]
+  },
+  {
+    "id": "shiretoko-rausu",
+    "name_zh": "知床 羅臼",
+    "name_ja": "羅臼",
+    "region": "道東",
+    "area": "知床",
+    "lat": 44.0156,
+    "lng": 145.1864,
+    "aliases": [
+      "羅臼",
+      "知床",
+      "國後島",
+      "流冰",
+      "賞鷲"
+    ],
+    "cameraIds": [
+      "doutou-rausu-kunashiri-tower"
+    ],
+    "hasCamera": true,
+    "note": "知床峠冬季封閉、沒有攝影機。"
+  },
+  {
+    "id": "abashiri-aurora-terminal",
+    "name_zh": "網走 流冰破冰船碼頭（極光號）",
+    "name_ja": "道の駅 流氷街道網走（おーろら乗り場）",
+    "region": "道東",
+    "area": "網走",
+    "lat": 44.0219,
+    "lng": 144.2743,
+    "aliases": [
+      "網走",
+      "流冰",
+      "破冰船",
+      "極光號",
+      "おーろら",
+      "オーロラ",
+      "流氷"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "碼頭與海面沒有位置明確的鏡頭。替代視角：網走市區的鏡頭（南四条東離碼頭數百公尺，但拍的是街道）。流冰季約 1 月下旬至 3 月。",
+    "seeAlso": [
+      "abashiri-city"
+    ]
+  },
+  {
+    "id": "abashiri-city",
+    "name_zh": "網走市區",
+    "name_ja": "網走市街",
+    "region": "道東",
+    "area": "網走",
+    "lat": 44.0206,
+    "lng": 144.2735,
+    "aliases": [
+      "網走",
+      "網走市",
+      "網走湖",
+      "天都山",
+      "網走監獄"
+    ],
+    "cameraIds": [
+      "doutou-abashiri-stv",
+      "doutou-abashiri-minami4",
+      "doutou-abashiri-midorimachi",
+      "doutou-abashiri-yobito"
+    ],
+    "hasCamera": true,
+    "note": "天都山（流冰館）、網走監獄、能取岬都沒有公開攝影機。"
+  },
+  {
+    "id": "koshimizu-genseikaen",
+    "name_zh": "小清水原生花園",
+    "name_ja": "小清水原生花園（道の駅はなやか）",
+    "region": "道東",
+    "area": "小清水",
+    "lat": 43.9338,
+    "lng": 144.4532,
+    "aliases": [
+      "小清水",
+      "原生花園",
+      "流冰",
+      "北濱"
+    ],
+    "cameraIds": [
+      "doutou-koshimizu-hanayaka-sea",
+      "doutou-koshimizu-hanayaka-parking",
+      "doutou-koshimizu-townhall"
+    ],
+    "hasCamera": true,
+    "note": "海側鏡頭在流冰季可看鄂霍次克海。"
+  },
+  {
+    "id": "tofutsu-lake",
+    "name_zh": "濤沸湖（天鵝）",
+    "name_ja": "濤沸湖",
+    "region": "道東",
+    "area": "網走",
+    "lat": 43.9525,
+    "lng": 144.3587,
+    "aliases": [
+      "濤沸湖",
+      "天鵝",
+      "白鳥公園",
+      "北濱"
+    ],
+    "cameraIds": [
+      "doutou-tofutsu-lake"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "monbetsu-garinko",
+    "name_zh": "紋別 Garinko 號碼頭・鄂霍次克塔",
+    "name_ja": "紋別 ガリンコ号乗り場・オホーツクタワー",
+    "region": "道東",
+    "area": "紋別",
+    "lat": 44.3345,
+    "lng": 143.3745,
+    "aliases": [
+      "紋別",
+      "Garinko",
+      "ガリンコ号",
+      "流冰",
+      "破冰船",
+      "鄂霍次克塔",
+      "オホーツクタワー"
+    ],
+    "cameraIds": [
+      "doutou-monbetsu-tokkari"
+    ],
+    "hasCamera": true,
+    "note": "碼頭與海面沒有公開攝影機。只有旁邊海豹中心的鏡頭（拍海豹池）。大山山頂 Sky Tower 的流冰觀測鏡頭只有 http、且 2026-12-09 後沒有更新，未收錄。流冰季約 1 月下旬至 3 月。"
+  },
+  {
+    "id": "monbetsu-city",
+    "name_zh": "紋別市區",
+    "name_ja": "紋別市街",
+    "region": "道東",
+    "area": "紋別",
+    "lat": 44.3564,
+    "lng": 143.3544,
+    "aliases": [
+      "紋別",
+      "紋別市"
+    ],
+    "cameraIds": [
+      "doutou-monbetsu-city"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "saroma-lake",
+    "name_zh": "佐呂間湖",
+    "name_ja": "サロマ湖",
+    "region": "道東",
+    "area": "佐呂間湖",
+    "lat": 44.1259,
+    "lng": 143.9722,
+    "aliases": [
+      "佐呂間湖",
+      "サロマ湖",
+      "常呂",
+      "ワッカ"
+    ],
+    "cameraIds": [
+      "doutou-saroma-tokoro",
+      "doutou-saroma-wakka",
+      "doutou-saroma-lakemouth-lighthouse"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "kitami-city",
+    "name_zh": "北見市區",
+    "name_ja": "北見市街",
+    "region": "道東",
+    "area": "北見",
+    "lat": 43.803,
+    "lng": 143.8958,
+    "aliases": [
+      "北見",
+      "北見市"
+    ],
+    "cameraIds": [
+      "doutou-kitami-tokiwacho"
+    ],
+    "hasCamera": true,
+    "note": "HBC 的北見鏡頭已於 2025-05-26 停止更新。"
+  },
+  {
+    "id": "nemuro-hanasaki",
+    "name_zh": "根室 花咲港",
+    "name_ja": "根室・花咲港",
+    "region": "道東",
+    "area": "根室",
+    "lat": 43.2869,
+    "lng": 145.5851,
+    "aliases": [
+      "根室",
+      "花咲港",
+      "花咲蟹"
+    ],
+    "cameraIds": [
+      "doutou-nemuro-hanasaki-hbc",
+      "doutou-nemuro-stv"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "nosappu-cape",
+    "name_zh": "納沙布岬",
+    "name_ja": "納沙布岬",
+    "region": "道東",
+    "area": "根室",
+    "lat": 43.3852,
+    "lng": 145.8166,
+    "aliases": [
+      "納沙布岬",
+      "根室",
+      "日本最東端"
+    ],
+    "cameraIds": [
+      "doutou-nosappu-lighthouse"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "furen-lake",
+    "name_zh": "風蓮湖",
+    "name_ja": "風蓮湖",
+    "region": "道東",
+    "area": "根室",
+    "lat": 43.2617,
+    "lng": 145.4383,
+    "aliases": [
+      "風蓮湖",
+      "春國岱",
+      "天鵝"
+    ],
+    "cameraIds": [
+      "doutou-furen-lake"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "notsuke",
+    "name_zh": "野付半島",
+    "name_ja": "野付半島",
+    "region": "道東",
+    "area": "別海",
+    "lat": 43.5904,
+    "lng": 145.3349,
+    "aliases": [
+      "野付半島",
+      "トドワラ",
+      "別海",
+      "冰平線"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "別海町有兩台鏡頭，但從日本以外連不上，到日本後才可能看得到（入口在別海町官網首頁 https://betsukai.jp/ ）。"
+  },
+  {
+    "id": "kaiyodai",
+    "name_zh": "中標津 開陽台",
+    "name_ja": "開陽台",
+    "region": "道東",
+    "area": "中標津",
+    "lat": 43.6139,
+    "lng": 144.8702,
+    "aliases": [
+      "開陽台",
+      "中標津"
+    ],
+    "cameraIds": [
+      "doutou-nakashibetsu-kaiyodai"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "nakashibetsu-town",
+    "name_zh": "中標津市區",
+    "name_ja": "中標津市街",
+    "region": "道東",
+    "area": "中標津",
+    "lat": 43.5551,
+    "lng": 144.9715,
+    "aliases": [
+      "中標津",
+      "中標津機場"
+    ],
+    "cameraIds": [
+      "doutou-nakashibetsu-town",
+      "doutou-nakashibetsu-odori",
+      "doutou-nakashibetsu-kunashiri",
+      "doutou-nakashibetsu-musadake"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "akkeshi",
+    "name_zh": "厚岸",
+    "name_ja": "厚岸",
+    "region": "道東",
+    "area": "厚岸",
+    "lat": 43.0579,
+    "lng": 144.8433,
+    "aliases": [
+      "厚岸",
+      "牡蠣",
+      "コンキリエ",
+      "別寒邊牛濕原"
+    ],
+    "cameraIds": [
+      "doutou-akkeshi-conchiglie",
+      "doutou-akkeshi-tokotan",
+      "doutou-akkeshi-waterfowl"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "kiritappu",
+    "name_zh": "霧多布濕原",
+    "name_ja": "霧多布湿原",
+    "region": "道東",
+    "area": "霧多布",
+    "lat": 43.0863,
+    "lng": 145.0577,
+    "aliases": [
+      "霧多布",
+      "霧多布濕原",
+      "浜中",
+      "琵琶瀬"
+    ],
+    "cameraIds": [
+      "doutou-kiritappu-center",
+      "doutou-kiritappu-biwase",
+      "doutou-hamanaka-townhall"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "obihiro-city",
+    "name_zh": "帶廣市區",
+    "name_ja": "帯広市街",
+    "region": "十勝",
+    "area": "帶廣",
+    "lat": 42.9176,
+    "lng": 143.203,
+    "aliases": [
+      "帶廣",
+      "帯広",
+      "帶廣站",
+      "十勝大橋",
+      "豚丼",
+      "北之屋台"
+    ],
+    "cameraIds": [
+      "tokachi-obihiro-station",
+      "tokachi-obihiro-hbc",
+      "tokachi-obihiro-stv",
+      "tokachi-tokachi-ohashi"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "obihiro-airport",
+    "name_zh": "十勝帶廣機場",
+    "name_ja": "とかち帯広空港",
+    "region": "十勝",
+    "area": "帶廣",
+    "lat": 42.732,
+    "lng": 143.216,
+    "aliases": [
+      "帶廣機場",
+      "十勝機場"
+    ],
+    "cameraIds": [
+      "tokachi-obihiro-airport"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "kofuku-station",
+    "name_zh": "幸福車站",
+    "name_ja": "幸福駅",
+    "region": "十勝",
+    "area": "帶廣",
+    "lat": 42.7435,
+    "lng": 143.1613,
+    "aliases": [
+      "幸福車站",
+      "幸福駅",
+      "愛國車站"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "最近的是約 4.5 公里外的十勝帶廣機場鏡頭。",
+    "seeAlso": [
+      "obihiro-airport"
+    ]
+  },
+  {
+    "id": "tokachigawa-onsen",
+    "name_zh": "十勝川溫泉",
+    "name_ja": "十勝川温泉",
+    "region": "十勝",
+    "area": "十勝川溫泉",
+    "lat": 42.9315,
+    "lng": 143.296,
+    "aliases": [
+      "十勝川溫泉",
+      "音更",
+      "十勝川",
+      "彩凜華",
+      "天鵝"
+    ],
+    "cameraIds": [
+      "tokachi-tokachigawa-hakucho-bridge"
+    ],
+    "hasCamera": true,
+    "note": "溫泉街本身沒有鏡頭，只有從第一飯店屋頂拍十勝川白鳥大橋的這一台。"
+  },
+  {
+    "id": "shikaribetsu-lake",
+    "name_zh": "然別湖（冰上村 Kotan）",
+    "name_ja": "然別湖（しかりべつ湖コタン）",
+    "region": "十勝",
+    "area": "鹿追",
+    "lat": 43.274,
+    "lng": 143.104,
+    "aliases": [
+      "然別湖",
+      "然別湖コタン",
+      "冰上村",
+      "鹿追"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "附近只有鹿追町郊外的國道鏡頭（只拍得到道路，沒有收錄）。"
+  },
+  {
+    "id": "nukabira",
+    "name_zh": "糠平溫泉・糠平湖",
+    "name_ja": "ぬかびら源泉郷・糠平湖",
+    "region": "十勝",
+    "area": "上士幌",
+    "lat": 43.3667,
+    "lng": 143.1809,
+    "aliases": [
+      "糠平",
+      "ぬかびら",
+      "糠平湖",
+      "タウシュベツ",
+      "拱橋"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": "糠平滑雪場的鏡頭目前停止中。最近的是 Naitai 高原牧場的鏡頭。",
+    "seeAlso": [
+      "naitai"
+    ]
+  },
+  {
+    "id": "ikeda-wine-castle",
+    "name_zh": "池田葡萄酒城",
+    "name_ja": "池田ワイン城",
+    "region": "十勝",
+    "area": "池田",
+    "lat": 42.9191,
+    "lng": 143.4578,
+    "aliases": [
+      "池田",
+      "葡萄酒城",
+      "ワイン城",
+      "十勝葡萄酒"
+    ],
+    "cameraIds": [],
+    "hasCamera": false,
+    "note": ""
+  },
+  {
+    "id": "sahoro",
+    "name_zh": "十勝佐幌度假村（雪場）",
+    "name_ja": "十勝サホロリゾート",
+    "region": "十勝",
+    "area": "新得",
+    "lat": 43.168,
+    "lng": 142.79,
+    "aliases": [
+      "佐幌",
+      "サホロ",
+      "Sahoro",
+      "新得",
+      "雪場"
+    ],
+    "cameraIds": [
+      "tokachi-sahoro-ski"
+    ],
+    "hasCamera": true,
+    "note": "官方鏡頭每小時一張，只能外連。"
+  },
+  {
+    "id": "hiroo",
+    "name_zh": "廣尾（十勝港・聖誕老人之鄉）",
+    "name_ja": "広尾",
+    "region": "十勝",
+    "area": "廣尾",
+    "lat": 42.2858,
+    "lng": 143.3182,
+    "aliases": [
+      "廣尾",
+      "広尾",
+      "十勝港",
+      "聖誕老人"
+    ],
+    "cameraIds": [
+      "tokachi-hiroo-hbc",
+      "tokachi-hiroo-bridge-road"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "shihoro",
+    "name_zh": "士幌町",
+    "name_ja": "士幌町",
+    "region": "十勝",
+    "area": "士幌",
+    "lat": 43.1681,
+    "lng": 143.2411,
+    "aliases": [
+      "士幌"
+    ],
+    "cameraIds": [
+      "tokachi-shihoro-town"
+    ],
+    "hasCamera": true
+  },
+  {
+    "id": "naitai",
+    "name_zh": "Naitai 高原牧場",
+    "name_ja": "ナイタイ高原牧場",
+    "region": "十勝",
+    "area": "上士幌",
+    "lat": 43.2864,
+    "lng": 143.1854,
+    "aliases": [
+      "ナイタイ",
+      "Naitai",
+      "上士幌",
+      "牧場"
+    ],
+    "cameraIds": [
+      "tokachi-naitai-highland"
+    ],
+    "hasCamera": true,
+    "note": "牧場道路冬季封閉，鏡頭仍在線。"
+  }
+]

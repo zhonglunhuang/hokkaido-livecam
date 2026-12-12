@@ -1,0 +1,33 @@
+# macOS／Windows
+.DS_Store
+Thumbs.db
+
+# 編輯器與暫存
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Node（本專案沒有相依套件；以防萬一）
+node_modules/
+
+# 原始字型（9.4 MB，scripts/subset-font.py 會自動下載到這裡；只有子集進版控）
+fonts/src/
+
+# 連結檢查的完整報告（health.json 要進版控，報告不用）
+data/check-report.json
+
+# 個人的 Claude 設定
+.claude/settings.local.json
+
+# 工作筆記與提案稿（不公開）
+PLAN.md
+research/
+demos/

@@ -1,0 +1,2492 @@
+[
+  {
+    "id": "doutou-kushiro-nusamai-bridge",
+    "name": {
+      "zh": "釧路 幣舞橋（從漁人碼頭 MOO 拍）",
+      "ja": "幣舞橋（ぬさまいばし）北海道釧路市"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.9818,
+    "lng": 144.3836,
+    "locationPrecision": "approx",
+    "operator": "サンエス電気通信株式会社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "夜景",
+      "夕陽"
+    ],
+    "viewTarget": "幣舞橋",
+    "notes": "攝影機設於フィッシャーマンズワーフ MOO（HBC 頁面說明），座標取 MOO 建物。",
+    "type": "youtube",
+    "videoId": "QV7ULZ4tbfM",
+    "channelId": "UCyOcmwwnMTzupEakS2_CRig",
+    "sourceUrl": "https://www.youtube.com/watch?v=QV7ULZ4tbfM",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "幣舞橋",
+    "scene": "運河港口",
+    "aliases": [
+      "幣舞橋",
+      "弊舞橋",
+      "ぬさまいばし",
+      "Nusamai",
+      "釧路"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-moo-pacific",
+    "name": {
+      "zh": "釧路 漁人碼頭 MOO 望太平洋（4K）",
+      "ja": "【4K】北海道釧路市\"フィッシャーマンズワーフMOO\"から太平洋を望む"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-moo",
+    "lat": 42.982,
+    "lng": 144.3832,
+    "locationPrecision": "approx",
+    "operator": "サンエス電気通信株式会社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "海景",
+      "夕陽",
+      "港口"
+    ],
+    "type": "youtube",
+    "videoId": "fd-61wNrxIo",
+    "channelId": "UCyOcmwwnMTzupEakS2_CRig",
+    "sourceUrl": "https://www.youtube.com/watch?v=fd-61wNrxIo",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "MOO望海",
+    "scene": "運河港口",
+    "aliases": [
+      "漁人碼頭",
+      "MOO",
+      "フィッシャーマンズワーフ",
+      "釧路港",
+      "太平洋"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-moo-estuary",
+    "name": {
+      "zh": "釧路川河口方向（從漁人碼頭 MOO 拍）",
+      "ja": "釧路川河畔（河口方向）"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-moo",
+    "lat": 42.9816,
+    "lng": 144.3839,
+    "locationPrecision": "approx",
+    "operator": "サンエス電気通信株式会社（HBC 刊登）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "港口",
+      "夕陽"
+    ],
+    "notes": "更新間隔頁面未寫，實測 Last-Modified 在 1 分鐘內；refreshSec 為保守估計。帶 hbc.co.jp Referer 時反而被導到 HTML 頁（實測），不帶或帶第三方 Referer 正常。",
+    "type": "image",
+    "imageUrl": "https://akkeshi.marimo.jp/moo-west000M.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://www.hbc.co.jp/info-cam/kushiro_estuary.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "釧路川河口",
+    "scene": "運河港口",
+    "aliases": [
+      "釧路川",
+      "漁人碼頭",
+      "MOO",
+      "釧路港",
+      "くしろがわ"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-hbc",
+    "name": {
+      "zh": "釧路市街・幣舞橋一帶（HBC）",
+      "ja": "HBC情報カメラ・いまの釧路"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.978,
+    "lng": 144.3861,
+    "locationPrecision": "exact",
+    "operator": "HBC 北海道放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "設於「まなぼっと幣舞」屋頂；座標取自 HBC 頁面內嵌地圖。",
+    "type": "image",
+    "imageUrl": "https://www.hbc.co.jp/info-cam/media/kushirohd_720.jpg",
+    "refreshSec": 180,
+    "sourceUrl": "https://www.hbc.co.jp/info-cam/kushiro.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "釧路HBC",
+    "scene": "市街",
+    "aliases": [
+      "釧路",
+      "幣舞橋",
+      "くしろ",
+      "Kushiro",
+      "HBC"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-stv",
+    "name": {
+      "zh": "釧路市街（STV）",
+      "ja": "ライブカメラ - 釧路（STV）"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.9775,
+    "lng": 144.3876,
+    "locationPrecision": "approx",
+    "operator": "STV 札幌テレビ放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "來源頁寫設於釧路市幣舞町「特別養護老人ホームぬさまい」，座標為幣舞町估計值。",
+    "type": "link",
+    "sourceUrl": "https://www.stv.jp/webcam/kushiro/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片有防盜連（不帶 Referer 或帶第三方 Referer 回 403，只有帶 stv.jp 才 200，2026-12-12 實測），來源頁註明禁止擅自轉載 → 只能外連。",
+    "nameShort": "釧路STV",
+    "scene": "市街",
+    "aliases": [
+      "釧路",
+      "くしろ",
+      "Kushiro",
+      "STV"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-doshin",
+    "name": {
+      "zh": "釧路市區（北海道新聞）",
+      "ja": "【LIVE】ライブカメラ 釧路市（北海道新聞）"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.985,
+    "lng": 144.382,
+    "locationPrecision": "approx",
+    "operator": "北海道新聞社",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "直播與嵌入已實測通過；但鏡頭確切位置不明，座標只是釧路市中心估計值，因此標為未確認。",
+    "visitorNote": "拍攝位置沒有公開，地圖上的位置只是大概。",
+    "type": "youtube",
+    "videoId": "4bus7bosciE",
+    "channelId": "UChw5QYzGsbEyepv_tji2ZFg",
+    "sourceUrl": "https://www.youtube.com/watch?v=4bus7bosciE",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "釧路市區",
+    "scene": "市街",
+    "aliases": [
+      "釧路",
+      "くしろ",
+      "Kushiro",
+      "北海道新聞",
+      "道新"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-sunset-ana",
+    "name": {
+      "zh": "釧路港夕陽（ANA 皇冠假日酒店）",
+      "ja": "【24ｈ】釧路夕焼け倶楽部＆ANAクラウンプラザホテル釧路【LIVE】"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.9824,
+    "lng": 144.3821,
+    "locationPrecision": "approx",
+    "operator": "釧路夕焼け倶楽部／ANAクラウンプラザホテル釧路",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "夕陽",
+      "港口",
+      "夜景"
+    ],
+    "notes": "座標為飯店位置（Nominatim）。",
+    "type": "youtube",
+    "videoId": "CxkoZ5Qkjjs",
+    "channelId": "UCt8zKygoc-CuEykO34r540g",
+    "sourceUrl": "https://www.youtube.com/watch?v=CxkoZ5Qkjjs",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "釧路港夕陽",
+    "scene": "運河港口",
+    "aliases": [
+      "釧路夕陽",
+      "夕焼け",
+      "ANA",
+      "皇冠假日",
+      "釧路港"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-maizuru",
+    "name": {
+      "zh": "釧路港（展望餐廳まいづる）",
+      "ja": "【Live-Japan】レストランまいづるライブカメラ・Kushiro - Hokkaido"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.983,
+    "lng": 144.381,
+    "locationPrecision": "approx",
+    "operator": "釧路夕焼け倶楽部",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "港口",
+      "夕陽"
+    ],
+    "notes": "直播與嵌入已實測通過；餐廳所在建物未查到，座標是釧路港邊的估計值，因此標為未確認。",
+    "visitorNote": "拍攝位置沒有公開，地圖上的位置只是大概。",
+    "type": "youtube",
+    "videoId": "F3WksxpPmsk",
+    "channelId": "UC_GOEAkyMWPTrF8LF_HunRA",
+    "sourceUrl": "https://www.youtube.com/watch?v=F3WksxpPmsk",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "釧路港餐廳",
+    "scene": "運河港口",
+    "aliases": [
+      "まいづる",
+      "釧路港",
+      "釧路夕陽",
+      "Maizuru"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-river-mouth",
+    "name": {
+      "zh": "釧路川河口・大川町街景",
+      "ja": "北海道釧路市大川町釧路川河口ライブカメラ"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.9814,
+    "lng": 144.3909,
+    "locationPrecision": "approx",
+    "operator": "不明（個人頻道）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "港口"
+    ],
+    "channelSingleStream": true,
+    "notes": "影片 ID 約每 12 小時輪替；頻道同時只有一個直播（/channel/…/live 與 embed/live_stream?channel= 於 2026-12-12 實測皆解析到同一支），請以 channelId 解析目前的影片。座標為大川町中心估計值。",
+    "type": "youtube",
+    "videoId": "WlkMwB-Qbrk",
+    "channelId": "UCM01DB_H-5lPubIgNtzNmXw",
+    "sourceUrl": "https://www.youtube.com/watch?v=WlkMwB-Qbrk",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "大川町街景",
+    "scene": "市街",
+    "aliases": [
+      "釧路川河口",
+      "大川町",
+      "おおかわちょう",
+      "釧路"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-hoshigaura",
+    "name": {
+      "zh": "釧路星が浦 遠望雌阿寒岳",
+      "ja": "サンエス電気通信釧路本社ビル屋上カメラ"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 43.0166,
+    "lng": 144.3247,
+    "locationPrecision": "exact",
+    "operator": "サンエス電気通信株式会社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "山景"
+    ],
+    "viewTarget": "雌阿寒岳",
+    "notes": "設於サンエス本社屋頂（星が浦大通），座標取自 HBC 頁面內嵌地圖。離幣舞橋約 6 公里，白天望雌阿寒岳、夜間拍國道 38 號。",
+    "visitorNote": "離幣舞橋約 6 公里；白天遠望雌阿寒岳，晚上拍的是國道 38 號。",
+    "type": "youtube",
+    "videoId": "ACIoHP6DW-0",
+    "channelId": "UCyOcmwwnMTzupEakS2_CRig",
+    "sourceUrl": "https://www.youtube.com/watch?v=ACIoHP6DW-0",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "星が浦",
+    "scene": "市街",
+    "aliases": [
+      "星が浦",
+      "ほしがうら",
+      "雌阿寒岳",
+      "釧路",
+      "サンエス"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-saki-lighthouse",
+    "name": {
+      "zh": "釧路埼燈塔 望釧路外海",
+      "ja": "【ライブカメラ】釧路埼灯台"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.9712,
+    "lng": 144.3725,
+    "locationPrecision": "approx",
+    "operator": "海上保安庁（海の安全情報）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "海景",
+      "燈塔"
+    ],
+    "termsUrl": "https://www1.kaiho.mlit.go.jp/KAN1/drift_ice/zatta/toriatukai_jp.html",
+    "notes": "座標為知人岬燈塔的估計值。imageUrl 是縮圖（夜間約 10 KB）；完整影像在來源頁，有連線時間上限。",
+    "type": "image",
+    "imageUrl": "https://camera.mics.kaiho.mlit.go.jp/thumbnail/kushirosaki_lt.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://www6.kaiho.mlit.go.jp/01kanku/kushiro/kushirosaki_lt/livecamera/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "縮圖技術上可直接取得（2026-12-12 實測），但海上保安廳條款規定內容不得擅自轉載、連結後需通知並標示出處 → 只外連。影片頁 X-Frame-Options: DENY，不可放 iframe。",
+    "nameShort": "釧路埼燈塔",
+    "scene": "運河港口",
+    "aliases": [
+      "釧路埼灯台",
+      "くしろさき",
+      "知人岬",
+      "燈塔",
+      "釧路外海"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-ohashi-road",
+    "name": {
+      "zh": "釧路市區 國道 38 號釧路大橋",
+      "ja": "国道38号 釧路市釧路大橋"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 42.99864,
+    "lng": 144.36154,
+    "locationPrecision": "exact",
+    "operator": "国土交通省 北海道開発局",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "道路",
+      "市街"
+    ],
+    "termsUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/pcWhenUsing_00_0.html",
+    "notes": "鏡頭名稱「釧路市釧路大橋」（国道38号）；畫面有市區建物（2026-12-12 看過 12:00 的畫面）。座標為官方 gis_point。 來源網址 /roadinfo/ 會轉到 /roadinfo/pc/，2026-12-12 已更新。",
+    "type": "link",
+    "sourceUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/",
+    "embedPolicy": "link-only",
+    "permissionNote": "國土交通省「道路情報提供システム」條款：連結只限首頁、請勿直接連結各圖片、不可用框架嵌入（2026-12-12 讀條款頁）。依規定 sourceUrl 連首頁，進站後選「北海道 → 道路画像」再找此鏡頭。",
+    "nameShort": "釧路大橋",
+    "scene": "市街",
+    "aliases": [
+      "釧路大橋",
+      "國道38號",
+      "国道38号",
+      "釧路路況"
+    ]
+  },
+  {
+    "id": "doutou-kushiro-otanoshike-road",
+    "name": {
+      "zh": "釧路市大楽毛 國道 38 號跨線橋",
+      "ja": "国道38号 釧路市大楽毛跨線橋"
+    },
+    "region": "道東",
+    "area": "釧路",
+    "spot": "kushiro-nusamai",
+    "lat": 43.00531,
+    "lng": 144.25433,
+    "locationPrecision": "exact",
+    "operator": "国土交通省 北海道開発局",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "道路",
+      "市街"
+    ],
+    "termsUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/pcWhenUsing_00_0.html",
+    "notes": "鏡頭名稱「釧路市大楽毛跨線橋」（国道38号）；釧路市西郊住宅區，畫面遠處有房屋（2026-12-12 看過）。離幣舞橋約 11 公里，往釧路機場方向。座標為官方 gis_point。 來源網址 /roadinfo/ 會轉到 /roadinfo/pc/，2026-12-12 已更新。",
+    "visitorNote": "在釧路市西郊，離幣舞橋約 11 公里，往釧路機場的方向。",
+    "type": "link",
+    "sourceUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/",
+    "embedPolicy": "link-only",
+    "permissionNote": "國土交通省「道路情報提供システム」條款：連結只限首頁、請勿直接連結各圖片、不可用框架嵌入（2026-12-12 讀條款頁）。依規定 sourceUrl 連首頁，進站後選「北海道 → 道路画像」再找此鏡頭。",
+    "nameShort": "大楽毛",
+    "scene": "市街",
+    "aliases": [
+      "大楽毛",
+      "おたのしけ",
+      "國道38號",
+      "国道38号",
+      "釧路路況"
+    ]
+  },
+  {
+    "id": "doutou-tsurui-sanctuary-feeding",
+    "name": {
+      "zh": "鶴居・伊藤丹頂鶴保護區 餵食場",
+      "ja": "鶴居・伊藤タンチョウサンクチュアリ 給餌場ライブカメラ"
+    },
+    "region": "道東",
+    "area": "鶴居",
+    "spot": "tsurui-tancho",
+    "lat": 43.2283,
+    "lng": 144.3325,
+    "locationPrecision": "approx",
+    "operator": "公益財団法人 日本野鳥の会",
+    "status": "seasonal",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "丹頂鶴",
+      "野生動物"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "notes": "冬季限定（夏季停止）。2026-12-12 圖片在 1 分鐘內更新；來源頁橫幅仍殘留「夏季停止中」字樣。",
+    "visitorNote": "冬季限定（約 11–3 月），夏天停止。",
+    "type": "image",
+    "imageUrl": "https://www.marimo.jp/tsurui/t-sanc_fg000M.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://tancho.marimo.jp/sizensaisyokuti.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "丹頂鶴餵食場",
+    "scene": "雪原",
+    "aliases": [
+      "丹頂鶴",
+      "鶴居",
+      "タンチョウ",
+      "つるい",
+      "伊藤サンクチュアリ",
+      "Tancho"
+    ]
+  },
+  {
+    "id": "doutou-tsurui-sanctuary-natural",
+    "name": {
+      "zh": "鶴居・伊藤丹頂鶴保護區 自然採食地",
+      "ja": "自然採食地 ライブカメラ"
+    },
+    "region": "道東",
+    "area": "鶴居",
+    "spot": "tsurui-tancho",
+    "lat": 43.2279,
+    "lng": 144.3331,
+    "locationPrecision": "approx",
+    "operator": "公益財団法人 日本野鳥の会",
+    "status": "seasonal",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "丹頂鶴",
+      "野生動物"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "notes": "冬季為主；頁面寫約 10 分鐘更新，2026-12-12 實測 9 分鐘前更新。與餵食場鏡頭同一設施，座標略為錯開。",
+    "visitorNote": "以冬季為主，約 10 分鐘更新一次。",
+    "type": "image",
+    "imageUrl": "https://www.marimo.jp/tsurui/t-sanc_nfg000M.jpg",
+    "refreshSec": 600,
+    "sourceUrl": "https://tancho.marimo.jp/sizensaisyokuti.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "丹頂鶴採食地",
+    "scene": "雪原",
+    "aliases": [
+      "丹頂鶴",
+      "鶴居",
+      "タンチョウ",
+      "つるい",
+      "自然採食地"
+    ]
+  },
+  {
+    "id": "doutou-tsurui-env-tancho",
+    "name": {
+      "zh": "鶴居 釧路濕原的丹頂鶴（環境省）",
+      "ja": "釧路湿原のタンチョウ（インターネット自然研究所）"
+    },
+    "region": "道東",
+    "area": "鶴居",
+    "spot": "tsurui-tancho",
+    "lat": 43.2287,
+    "lng": 144.3319,
+    "locationPrecision": "approx",
+    "operator": "環境省 生物多様性センター",
+    "status": "seasonal",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "丹頂鶴",
+      "野生動物"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "termsUrl": "https://www.biodic.go.jp/copyright/terms_of_service.html",
+    "notes": "2026-12-12 頁面顯示「画像取得日時 2026/12/12-16:00」。頁面地址為鶴居村中雪裡南，座標取伊藤保護區附近估計值。丹頂鶴畫面以冬季為主。",
+    "visitorNote": "約每小時一張；丹頂鶴以冬季為主。",
+    "type": "link",
+    "sourceUrl": "https://www.sizenken.biodic.go.jp/view_new.php?no=73",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片檔名含時間戳、沒有固定網址，來源頁 X-Frame-Options: SAMEORIGIN → 只能外連。",
+    "nameShort": "丹頂鶴環境省",
+    "scene": "雪原",
+    "aliases": [
+      "丹頂鶴",
+      "鶴居",
+      "釧路濕原",
+      "タンチョウ",
+      "環境省"
+    ]
+  },
+  {
+    "id": "doutou-akan-ski",
+    "name": {
+      "zh": "阿寒湖畔滑雪場（Weathernews）",
+      "ja": "阿寒湖畔スキー場のライブカメラ"
+    },
+    "region": "道東",
+    "area": "阿寒",
+    "spot": "akan-lake",
+    "lat": 43.4206,
+    "lng": 144.0817,
+    "locationPrecision": "approx",
+    "operator": "Weathernews",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "雪場"
+    ],
+    "notes": "拍的是滑雪場雪道，不是湖面或溫泉街（阿寒湖本身沒有公開鏡頭）。2026-12-12 實測有 16:44 JST 的新畫面，確認在更新。座標為國設阿寒湖畔滑雪場（Nominatim），離溫泉街約 1.5 公里。",
+    "visitorNote": "拍的是滑雪場雪道，不是湖面或溫泉街；離溫泉街約 1.5 公里。",
+    "type": "link",
+    "sourceUrl": "https://weathernews.jp/onebox/livecam/hokkaido/doutou/7CDDE9085DED/",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片網址帶時間戳、每次不同，且未查到允許直連的條款 → 只能外連。",
+    "nameShort": "阿寒湖雪場",
+    "scene": "雪場",
+    "aliases": [
+      "阿寒湖",
+      "あかんこ",
+      "Akan",
+      "阿寒湖畔スキー場",
+      "阿寒湖溫泉"
+    ]
+  },
+  {
+    "id": "doutou-mashu-first-observatory",
+    "name": {
+      "zh": "摩周湖第一展望台（カムイテラス）",
+      "ja": "摩周湖カムイテラス 第一展望台"
+    },
+    "region": "道東",
+    "area": "弟子屈",
+    "spot": "mashu-lake",
+    "lat": 43.557,
+    "lng": 144.5074,
+    "locationPrecision": "approx",
+    "operator": "弟子屈町振興公社（楽しむ摩周湖＆硫黄山）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "展望台"
+    ],
+    "notes": "從台灣可正常取得。原圖約 1 MB，很耗流量。約 1 分鐘更新（實測 Last-Modified 在 1 分鐘內）；夜間全黑。",
+    "visitorNote": "原圖約 1 MB，比較耗流量；晚上全黑。",
+    "type": "image",
+    "imageUrl": "https://mashuko-iozan.jp/cam/mashuko-cam-01.jpg",
+    "refreshSec": 60,
+    "sourceUrl": "https://mashuko-iozan.jp/",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "摩周湖",
+    "scene": "湖",
+    "aliases": [
+      "摩周湖",
+      "ましゅうこ",
+      "Mashu",
+      "第一展望台",
+      "カムイテラス"
+    ]
+  },
+  {
+    "id": "doutou-iozan-mokmok",
+    "name": {
+      "zh": "硫磺山（MOKMOK Base）",
+      "ja": "硫黄山MOKMOKベース"
+    },
+    "region": "道東",
+    "area": "弟子屈",
+    "spot": "iozan",
+    "lat": 43.6179,
+    "lng": 144.4433,
+    "locationPrecision": "approx",
+    "operator": "弟子屈町振興公社（楽しむ摩周湖＆硫黄山）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "火山",
+      "山景"
+    ],
+    "notes": "從台灣可正常取得；約 1 分鐘更新（實測）。",
+    "type": "image",
+    "imageUrl": "https://mashuko-iozan.jp/cam/mokumoku-cam-01.jpg",
+    "refreshSec": 60,
+    "sourceUrl": "https://mashuko-iozan.jp/",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "硫磺山",
+    "scene": "雪原",
+    "aliases": [
+      "硫磺山",
+      "硫黃山",
+      "硫黄山",
+      "いおうざん",
+      "アトサヌプリ",
+      "MOKMOK"
+    ]
+  },
+  {
+    "id": "doutou-kawayu-onsen",
+    "name": {
+      "zh": "川湯溫泉街（欣喜湯）",
+      "ja": "川湯温泉ライブカメラ"
+    },
+    "region": "道東",
+    "area": "弟子屈",
+    "spot": "kawayu-onsen",
+    "lat": 43.6376,
+    "lng": 144.4362,
+    "locationPrecision": "approx",
+    "operator": "お宿欣喜湯＆別邸忍冬",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "溫泉街"
+    ],
+    "notes": "座標為旅館位置（Nominatim）。",
+    "type": "youtube",
+    "videoId": "9KVUU0LOYmY",
+    "channelId": "UCi7Mc9-mVGBKIYXXBtm3iGQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=9KVUU0LOYmY",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "川湯溫泉",
+    "scene": "溫泉",
+    "aliases": [
+      "川湯溫泉",
+      "川湯温泉",
+      "かわゆ",
+      "Kawayu",
+      "欣喜湯"
+    ]
+  },
+  {
+    "id": "doutou-kussharo-sunayu",
+    "name": {
+      "zh": "屈斜路湖 砂湯（天鵝）",
+      "ja": "屈斜路湖畔 砂湯キャンプ場からの映像"
+    },
+    "region": "道東",
+    "area": "弟子屈",
+    "spot": "kussharo-sunayu",
+    "lat": 43.6239,
+    "lng": 144.3596,
+    "locationPrecision": "approx",
+    "operator": "摩周湖観光協会（弟子屈なび）",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "天鵝"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "notes": "從台灣可能看不到，到日本後才可能看得到：2026-12-12 兩次從台灣連線，來源頁與圖片都回 403（被擋，未能驗證是否運作）。天鵝約 12–3 月。",
+    "visitorNote": "從日本以外連線可能看不到，到日本後再試。天鵝約 12–3 月。",
+    "type": "link",
+    "sourceUrl": "https://www.masyuko.or.jp/useful-info/live-camera/",
+    "embedPolicy": "link-only",
+    "permissionNote": "來源站對台灣的連線一律回 403，無法讀到條款與畫面 → 只外連。",
+    "nameShort": "屈斜路砂湯",
+    "scene": "湖",
+    "aliases": [
+      "屈斜路湖",
+      "砂湯",
+      "くっしゃろこ",
+      "すなゆ",
+      "Kussharo",
+      "天鵝"
+    ]
+  },
+  {
+    "id": "doutou-bihoro-pass",
+    "name": {
+      "zh": "美幌峠 望屈斜路湖（環境省）",
+      "ja": "美幌峠からみた屈斜路湖"
+    },
+    "region": "道東",
+    "area": "弟子屈",
+    "spot": "bihoro-pass",
+    "lat": 43.649,
+    "lng": 144.25,
+    "locationPrecision": "approx",
+    "operator": "環境省 生物多様性センター",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "展望台"
+    ],
+    "termsUrl": "https://www.biodic.go.jp/copyright/terms_of_service.html",
+    "viewTarget": "屈斜路湖",
+    "notes": "設於道の駅ぐるっとパノラマ美幌峠（頁面地址）。2026-12-12 頁面顯示「画像取得日時 2026/12/12-16:00」。夜間只看得到路燈。",
+    "visitorNote": "約每小時一張；晚上只看得到路燈。",
+    "type": "link",
+    "sourceUrl": "https://www.sizenken.biodic.go.jp/view_new.php?no=118",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片檔名含時間戳、沒有固定網址，來源頁 X-Frame-Options: SAMEORIGIN → 只能外連。",
+    "nameShort": "美幌峠",
+    "scene": "湖",
+    "aliases": [
+      "美幌峠",
+      "びほろとうげ",
+      "Bihoro",
+      "屈斜路湖"
+    ]
+  },
+  {
+    "id": "doutou-utoro-hbc",
+    "name": {
+      "zh": "知床宇登呂港與鄂霍次克海（HBC）",
+      "ja": "HBC情報カメラ・いまの斜里町ウトロ"
+    },
+    "region": "道東",
+    "area": "知床",
+    "spot": "shiretoko-utoro",
+    "lat": 44.07181,
+    "lng": 145.0005,
+    "locationPrecision": "exact",
+    "operator": "HBC 北海道放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "流冰",
+      "港口",
+      "海景"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      1,
+      2,
+      3
+    ],
+    "notes": "流冰季約 1 月下旬至 3 月；其餘時間（含 12 月）只看得到一般海面。設於「KIKI知床 ナチュラルリゾート」屋頂，座標取自 HBC 頁面內嵌地圖。鏡頭全年運作。",
+    "visitorNote": "流冰季約 1 月下旬到 3 月，其他時間只看得到一般海面。",
+    "type": "image",
+    "imageUrl": "https://www.hbc.co.jp/info-cam/media/utorohd_720.jpg",
+    "refreshSec": 180,
+    "sourceUrl": "https://www.hbc.co.jp/info-cam/utoro.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "宇登呂港",
+    "scene": "流冰",
+    "aliases": [
+      "知床",
+      "宇登呂",
+      "ウトロ",
+      "Utoro",
+      "しれとこ",
+      "流冰",
+      "流氷"
+    ]
+  },
+  {
+    "id": "doutou-utoro-stv",
+    "name": {
+      "zh": "知床宇登呂港（STV）",
+      "ja": "ライブカメラ - 知床（STV）"
+    },
+    "region": "道東",
+    "area": "知床",
+    "spot": "shiretoko-utoro",
+    "lat": 44.0719,
+    "lng": 144.9956,
+    "locationPrecision": "approx",
+    "operator": "STV 札幌テレビ放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "流冰",
+      "港口",
+      "海景"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      1,
+      2,
+      3
+    ],
+    "notes": "流冰季約 1 月下旬至 3 月；其餘時間（含 12 月）只看得到一般海面。來源頁寫設於「北こぶし知床 ホテル＆リゾート」，座標為該飯店（Nominatim）。鏡頭全年運作。",
+    "visitorNote": "流冰季約 1 月下旬到 3 月，其他時間只看得到一般海面。",
+    "type": "link",
+    "sourceUrl": "https://www.stv.jp/webcam/shiretoko/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片有防盜連（不帶 Referer 或帶第三方 Referer 回 403，只有帶 stv.jp 才 200，2026-12-12 實測），來源頁註明禁止擅自轉載 → 只能外連。",
+    "nameShort": "宇登呂STV",
+    "scene": "流冰",
+    "aliases": [
+      "知床",
+      "宇登呂",
+      "ウトロ",
+      "Utoro",
+      "北こぶし",
+      "流冰"
+    ]
+  },
+  {
+    "id": "doutou-utoro-daiichi-hotel",
+    "name": {
+      "zh": "知床宇登呂高台（知床第一飯店）",
+      "ja": "YouTube 24/7 Q1798-LE（知床第一ホテル【公式】）"
+    },
+    "region": "道東",
+    "area": "知床",
+    "spot": "shiretoko-utoro",
+    "lat": 44.0706,
+    "lng": 145.0042,
+    "locationPrecision": "approx",
+    "operator": "知床第一ホテル",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "海景"
+    ],
+    "notes": "座標為飯店位置（Nominatim）。直播與嵌入已實測；鏡頭朝向沒有親眼看過畫面，名稱中的視角為推定。",
+    "type": "youtube",
+    "videoId": "q33SxxRqHbQ",
+    "channelId": "UCYbNdButXB_r2I9dmiLYHxQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=q33SxxRqHbQ",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "宇登呂高台",
+    "scene": "流冰",
+    "aliases": [
+      "知床",
+      "宇登呂",
+      "ウトロ",
+      "知床第一飯店",
+      "知床第一ホテル"
+    ]
+  },
+  {
+    "id": "doutou-utoro-rembrandt",
+    "name": {
+      "zh": "知床宇登呂（Rembrandt Resort 知床）",
+      "ja": "レンブラントリゾート知床 ライブカメラ"
+    },
+    "region": "道東",
+    "area": "知床",
+    "spot": "shiretoko-utoro",
+    "lat": 44.0713,
+    "lng": 144.9936,
+    "locationPrecision": "approx",
+    "operator": "レンブラントリゾート知床",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "海景"
+    ],
+    "notes": "頻道 /live 於 2026-12-12 確認正在直播（當時影片 rP0ngnvdIzo）。飯店確切位置未查到，座標是宇登呂市街的估計值，因此標為未確認。",
+    "type": "link",
+    "sourceUrl": "https://www.youtube.com/channel/UClrYdv2AEIuAGJ4p1-rFc-A/live",
+    "embedPolicy": "link-only",
+    "permissionNote": "擁有者關閉嵌入：oEmbed 401、嵌入頁 UNPLAYABLE、playableInEmbed:false（2026-12-12 實測）→ 只能外連到 YouTube。",
+    "nameShort": "宇登呂飯店",
+    "scene": "流冰",
+    "aliases": [
+      "知床",
+      "宇登呂",
+      "ウトロ",
+      "レンブラント",
+      "Rembrandt"
+    ]
+  },
+  {
+    "id": "doutou-rausu-kunashiri-tower",
+    "name": {
+      "zh": "羅臼國後展望塔 望羅臼港與國後島",
+      "ja": "羅臼国後展望塔ライブカメラ（北方領土ライブカメラ配信）"
+    },
+    "region": "道東",
+    "area": "知床",
+    "spot": "shiretoko-rausu",
+    "lat": 44.0156,
+    "lng": 145.1864,
+    "locationPrecision": "approx",
+    "operator": "羅臼町",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "流冰",
+      "港口",
+      "海景"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      1,
+      2,
+      3
+    ],
+    "viewTarget": "根室海峽、國後島",
+    "notes": "流冰季約 1 月下旬至 3 月；其餘時間（含 12 月）只看得到一般海面。2026-12-12 嵌入頁實測為直播中（status OK、時長 0）。來源頁 https://www.rausu-town.jp/pages/view/272 。同頻道另有一支排程中的直播（oaT8Xz9CbVM），頻道模式嵌入會失敗，請只用 videoId。座標為展望塔（Nominatim）。",
+    "visitorNote": "流冰季約 1 月下旬到 3 月，其他時間只看得到一般海面。",
+    "type": "youtube",
+    "videoId": "Ee5EyFni3Pc",
+    "channelId": "UCycrOx8YSotbe279m9LtuVg",
+    "sourceUrl": "https://www.youtube.com/watch?v=Ee5EyFni3Pc",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "羅臼展望塔",
+    "scene": "流冰",
+    "aliases": [
+      "羅臼",
+      "らうす",
+      "Rausu",
+      "國後島",
+      "国後展望塔",
+      "知床",
+      "流冰"
+    ]
+  },
+  {
+    "id": "doutou-abashiri-stv",
+    "name": {
+      "zh": "網走市街（STV）",
+      "ja": "ライブカメラ - 網走（STV）"
+    },
+    "region": "道東",
+    "area": "網走",
+    "spot": "abashiri-city",
+    "lat": 44.0256,
+    "lng": 144.2632,
+    "locationPrecision": "approx",
+    "operator": "STV 札幌テレビ放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "來源頁寫設於網走厚生病院，座標為該院（Nominatim）。",
+    "type": "link",
+    "sourceUrl": "https://www.stv.jp/webcam/abashiri/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片有防盜連（不帶 Referer 或帶第三方 Referer 回 403，只有帶 stv.jp 才 200，2026-12-12 實測），來源頁註明禁止擅自轉載 → 只能外連。",
+    "nameShort": "網走STV",
+    "scene": "市街",
+    "aliases": [
+      "網走",
+      "あばしり",
+      "Abashiri",
+      "STV"
+    ]
+  },
+  {
+    "id": "doutou-abashiri-minami4",
+    "name": {
+      "zh": "網走市區 南四条東街景",
+      "ja": "北海道網走市南四条東ライブカメラ"
+    },
+    "region": "道東",
+    "area": "網走",
+    "spot": "abashiri-city",
+    "lat": 44.0212,
+    "lng": 144.2722,
+    "locationPrecision": "approx",
+    "operator": "不明（個人頻道）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "channelSingleStream": true,
+    "notes": "影片 ID 約每 12 小時輪替；頻道同時只有一個直播（/channel/…/live 與 embed/live_stream?channel= 於 2026-12-12 實測皆解析到同一支），請以 channelId 解析目前的影片。座標為南4条東一帶估計值；離破冰船碼頭（道の駅 流氷街道網走）約數百公尺。",
+    "visitorNote": "離流冰破冰船碼頭約數百公尺，但拍的是街道。",
+    "type": "youtube",
+    "videoId": "wEJpFOl-lwY",
+    "channelId": "UCoAsABBSqFNjJyT2_TUGaLA",
+    "sourceUrl": "https://www.youtube.com/watch?v=wEJpFOl-lwY",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "網走南四条",
+    "scene": "市街",
+    "aliases": [
+      "網走",
+      "あばしり",
+      "Abashiri",
+      "南四条東",
+      "流冰街道"
+    ]
+  },
+  {
+    "id": "doutou-abashiri-midorimachi",
+    "name": {
+      "zh": "網走市區 緑町街景",
+      "ja": "北海道網走市緑町ライブカメラ"
+    },
+    "region": "道東",
+    "area": "網走",
+    "spot": "abashiri-city",
+    "lat": 44.0239,
+    "lng": 144.2518,
+    "locationPrecision": "approx",
+    "operator": "不明（個人頻道）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "channelSingleStream": true,
+    "notes": "影片 ID 約每 12 小時輪替；頻道同時只有一個直播（/channel/…/live 與 embed/live_stream?channel= 於 2026-12-12 實測皆解析到同一支），請以 channelId 解析目前的影片。座標為緑町中心（Nominatim）。",
+    "type": "youtube",
+    "videoId": "pBNQbKQsVWc",
+    "channelId": "UCDPcL7hccR_-xbagQ60kL7w",
+    "sourceUrl": "https://www.youtube.com/watch?v=pBNQbKQsVWc",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "網走緑町",
+    "scene": "市街",
+    "aliases": [
+      "網走",
+      "あばしり",
+      "Abashiri",
+      "緑町"
+    ]
+  },
+  {
+    "id": "doutou-abashiri-yobito",
+    "name": {
+      "zh": "網走湖畔 呼人街景",
+      "ja": "北海道網走市呼人ライブカメラ"
+    },
+    "region": "道東",
+    "area": "網走",
+    "spot": "abashiri-city",
+    "lat": 43.976,
+    "lng": 144.201,
+    "locationPrecision": "approx",
+    "operator": "不明（個人頻道）",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "頻道 /live 於 2026-12-12 確認正在直播（當時影片 2uKWu9JyLMw）。座標為呼人地區的粗估值，因此標為未確認。離網走市中心約 7 公里。",
+    "visitorNote": "離網走市中心約 7 公里。",
+    "type": "link",
+    "sourceUrl": "https://www.youtube.com/channel/UCAPtWZMY_yvy64Kv0y9x7pg/live",
+    "embedPolicy": "link-only",
+    "permissionNote": "擁有者關閉嵌入：oEmbed 401、嵌入頁 UNPLAYABLE、playableInEmbed:false（2026-12-12 實測）→ 只能外連到 YouTube。",
+    "nameShort": "網走呼人",
+    "scene": "市街",
+    "aliases": [
+      "網走",
+      "呼人",
+      "よびと",
+      "網走湖"
+    ]
+  },
+  {
+    "id": "doutou-koshimizu-hanayaka-sea",
+    "name": {
+      "zh": "小清水原生花園 道の駅はなやか 海側（鄂霍次克海）",
+      "ja": "道の駅はなやか 海側"
+    },
+    "region": "道東",
+    "area": "小清水",
+    "spot": "koshimizu-genseikaen",
+    "lat": 43.93379,
+    "lng": 144.45318,
+    "locationPrecision": "exact",
+    "operator": "小清水町（総務課）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "流冰",
+      "海景"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      1,
+      2,
+      3
+    ],
+    "notes": "流冰季約 1 月下旬至 3 月；其餘時間（含 12 月）只看得到一般海面。座標取自町公所來源頁 https://www.town.koshimizu.hokkaido.jp/hotnews/detail/00009870.html 的地圖資料。同頻道同時有多個直播，請只用 videoId。",
+    "visitorNote": "流冰季約 1 月下旬到 3 月，其他時間只看得到一般海面。",
+    "type": "youtube",
+    "videoId": "MDL-KnbBKyc",
+    "channelId": "UCosghz8j35-5OCT5OR5_keQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=MDL-KnbBKyc",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "小清水海側",
+    "scene": "流冰",
+    "aliases": [
+      "小清水",
+      "原生花園",
+      "こしみず",
+      "はなやか",
+      "流冰",
+      "鄂霍次克海"
+    ]
+  },
+  {
+    "id": "doutou-koshimizu-hanayaka-parking",
+    "name": {
+      "zh": "小清水原生花園 道の駅はなやか 停車場側",
+      "ja": "道の駅はなやか 駐車場側"
+    },
+    "region": "道東",
+    "area": "小清水",
+    "spot": "koshimizu-genseikaen",
+    "lat": 43.9339,
+    "lng": 144.4529,
+    "locationPrecision": "approx",
+    "operator": "小清水町（総務課）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "道路",
+      "停車場"
+    ],
+    "notes": "與海側鏡頭同址，座標略為錯開。同頻道多個直播，請只用 videoId。",
+    "type": "youtube",
+    "videoId": "YodyWQUs24I",
+    "channelId": "UCosghz8j35-5OCT5OR5_keQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=YodyWQUs24I",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "小清水停車場",
+    "scene": "雪原",
+    "aliases": [
+      "小清水",
+      "原生花園",
+      "こしみず",
+      "はなやか",
+      "道の駅"
+    ]
+  },
+  {
+    "id": "doutou-koshimizu-townhall",
+    "name": {
+      "zh": "小清水町市街（町公所屋頂）",
+      "ja": "小清水町役場屋上カメラ"
+    },
+    "region": "道東",
+    "area": "小清水",
+    "spot": "koshimizu-genseikaen",
+    "lat": 43.85697,
+    "lng": 144.46268,
+    "locationPrecision": "exact",
+    "operator": "小清水町（総務課）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "離原生花園約 9 公里，是小清水市街。座標取自町公所來源頁地圖資料。",
+    "visitorNote": "這裡是小清水市街，離原生花園約 9 公里。",
+    "type": "youtube",
+    "videoId": "XyMRbMYO7vA",
+    "channelId": "UCosghz8j35-5OCT5OR5_keQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=XyMRbMYO7vA",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "小清水市街",
+    "scene": "市街",
+    "aliases": [
+      "小清水",
+      "こしみず",
+      "Koshimizu",
+      "役場"
+    ]
+  },
+  {
+    "id": "doutou-tofutsu-lake",
+    "name": {
+      "zh": "濤沸湖與斜里岳（環境省）",
+      "ja": "濤沸湖と斜里岳"
+    },
+    "region": "道東",
+    "area": "網走",
+    "spot": "tofutsu-lake",
+    "lat": 43.9525,
+    "lng": 144.3587,
+    "locationPrecision": "approx",
+    "operator": "環境省 生物多様性センター",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "天鵝",
+      "山景"
+    ],
+    "termsUrl": "https://www.biodic.go.jp/copyright/terms_of_service.html",
+    "viewTarget": "濤沸湖、斜里岳",
+    "notes": "設於濤沸湖水鳥・湿地センター（座標取 Nominatim）。2026-12-12 16:45 JST 時頁面顯示的最新影像是 13:00，比其他環境省鏡頭慢約 3 小時。",
+    "visitorNote": "約每小時一張，有時會慢幾個小時。",
+    "type": "link",
+    "sourceUrl": "https://www.sizenken.biodic.go.jp/view_new.php?no=113",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片檔名含時間戳、沒有固定網址，來源頁 X-Frame-Options: SAMEORIGIN → 只能外連。",
+    "nameShort": "濤沸湖",
+    "scene": "湖",
+    "aliases": [
+      "濤沸湖",
+      "とうふつこ",
+      "Tofutsu",
+      "天鵝",
+      "斜里岳"
+    ]
+  },
+  {
+    "id": "doutou-monbetsu-tokkari",
+    "name": {
+      "zh": "紋別 海豹中心（とっかりセンター，Garinko 號碼頭旁）",
+      "ja": "オホーツクとっかりセンター ライブ配信"
+    },
+    "region": "道東",
+    "area": "紋別",
+    "spot": "monbetsu-garinko",
+    "lat": 44.3339,
+    "lng": 143.3732,
+    "locationPrecision": "approx",
+    "operator": "オホーツクとっかりセンター（紋別アザラシシーパラダイス）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "野生動物",
+      "海豹"
+    ],
+    "notes": "拍的是海豹池，不是海面或流冰。座標為とっかりセンター（Nominatim），離 Garinko 號碼頭約 500 公尺。",
+    "visitorNote": "拍的是海豹池，不是海面或流冰；離 Garinko 號碼頭約 500 公尺。",
+    "type": "youtube",
+    "videoId": "EmtsXnYXyVM",
+    "channelId": "UCtrzqc4p9H6EsmK8sqpho6A",
+    "sourceUrl": "https://www.youtube.com/watch?v=EmtsXnYXyVM",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "紋別海豹",
+    "scene": "動物園",
+    "aliases": [
+      "紋別",
+      "もんべつ",
+      "Monbetsu",
+      "海豹",
+      "とっかりセンター",
+      "Garinko",
+      "ガリンコ"
+    ]
+  },
+  {
+    "id": "doutou-monbetsu-city",
+    "name": {
+      "zh": "紋別市街（尾崎建機）",
+      "ja": "紋別市（北海道） ライブカメラ"
+    },
+    "region": "道東",
+    "area": "紋別",
+    "spot": "monbetsu-city",
+    "lat": 44.37,
+    "lng": 143.32,
+    "locationPrecision": "approx",
+    "operator": "株式会社 尾崎建機",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "直播與嵌入已實測通過；鏡頭位置未核對（另一份線索寫「渚滑」），座標為粗估，因此標為未確認。",
+    "type": "youtube",
+    "videoId": "U4N4W55pMAc",
+    "channelId": "UCQtUwAZrxkuWMcdVzE3JU8A",
+    "sourceUrl": "https://www.youtube.com/watch?v=U4N4W55pMAc",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "紋別市街",
+    "scene": "市街",
+    "aliases": [
+      "紋別",
+      "もんべつ",
+      "Monbetsu",
+      "尾崎建機"
+    ]
+  },
+  {
+    "id": "doutou-saroma-tokoro",
+    "name": {
+      "zh": "佐呂間湖（北見市常呂町）",
+      "ja": "[LIVE]【サロマ湖ライブカメラ】(夕日、アオサギ、白鳥、アザラシ、漁船) 北海道北見市常呂町より"
+    },
+    "region": "道東",
+    "area": "佐呂間湖",
+    "spot": "saroma-lake",
+    "lat": 44.1259,
+    "lng": 143.9722,
+    "locationPrecision": "approx",
+    "operator": "藤吉電子設計",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "夕陽",
+      "天鵝"
+    ],
+    "notes": "直播與嵌入已實測通過；鏡頭確切位置不明，座標取常呂町栄浦（Nominatim）作估計，因此標為未確認。同頻道同時有多個直播（其餘為天空鏡頭，未收錄），請只用 videoId。",
+    "type": "youtube",
+    "videoId": "FaklI44r3BI",
+    "channelId": "UCxuCMqKKTWjzNbZiw661kAQ",
+    "sourceUrl": "https://www.youtube.com/watch?v=FaklI44r3BI",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "佐呂間湖",
+    "scene": "湖",
+    "aliases": [
+      "佐呂間湖",
+      "サロマ湖",
+      "さろまこ",
+      "Saroma",
+      "常呂"
+    ]
+  },
+  {
+    "id": "doutou-saroma-wakka",
+    "name": {
+      "zh": "佐呂間湖 ワッカ原生花園",
+      "ja": "【LIVE】癒しのサロマ湖｜美しい夕陽と四季の風景をLIVE配信"
+    },
+    "region": "道東",
+    "area": "佐呂間湖",
+    "spot": "saroma-lake",
+    "lat": 44.1378,
+    "lng": 143.9633,
+    "locationPrecision": "approx",
+    "operator": "一般社団法人 北見市観光協会 常呂支部",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "夕陽"
+    ],
+    "notes": "頻道 /live 於 2026-12-12 確認正在直播（當時影片 PTJDoZIqh-0）。座標為ワッカ原生花園（Nominatim）。",
+    "type": "link",
+    "sourceUrl": "https://www.youtube.com/channel/UCU8I0l7Aw_R6DsHpu9M6Ong/live",
+    "embedPolicy": "link-only",
+    "permissionNote": "擁有者關閉嵌入：oEmbed 401、嵌入頁 UNPLAYABLE、playableInEmbed:false（2026-12-12 實測）→ 只能外連到 YouTube。",
+    "nameShort": "佐呂間ワッカ",
+    "scene": "湖",
+    "aliases": [
+      "佐呂間湖",
+      "サロマ湖",
+      "ワッカ原生花園",
+      "Wakka",
+      "常呂"
+    ]
+  },
+  {
+    "id": "doutou-saroma-lakemouth-lighthouse",
+    "name": {
+      "zh": "佐呂間湖口燈塔 望鄂霍次克海",
+      "ja": "【ライブカメラ】サロマ湖口灯台"
+    },
+    "region": "道東",
+    "area": "佐呂間湖",
+    "spot": "saroma-lake",
+    "lat": 44.187,
+    "lng": 143.795,
+    "locationPrecision": "approx",
+    "operator": "海上保安庁（海の安全情報）",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "流冰",
+      "海景",
+      "燈塔"
+    ],
+    "termsUrl": "https://www1.kaiho.mlit.go.jp/KAN1/drift_ice/zatta/toriatukai_jp.html",
+    "seasonal": "winter",
+    "seasonMonths": [
+      1,
+      2,
+      3
+    ],
+    "notes": "流冰季約 1 月下旬至 3 月；其餘時間（含 12 月）只看得到一般海面。圖片與來源頁已實測（4 分鐘前更新，夜間縮圖僅約 2 KB）；但燈塔座標是粗估、誤差可能數公里，因此標為未確認。",
+    "visitorNote": "流冰季約 1 月下旬到 3 月，其他時間只看得到一般海面。",
+    "type": "image",
+    "imageUrl": "https://camera.mics.kaiho.mlit.go.jp/thumbnail/saromako_entrance_lt.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://www6.kaiho.mlit.go.jp/01kanku/monbetsu/saromako_entrance_lt/livecamera/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "縮圖技術上可直接取得（2026-12-12 實測），但海上保安廳條款規定內容不得擅自轉載、連結後需通知並標示出處 → 只外連。影片頁 X-Frame-Options: DENY，不可放 iframe。",
+    "nameShort": "佐呂間湖口",
+    "scene": "流冰",
+    "aliases": [
+      "佐呂間湖",
+      "サロマ湖口灯台",
+      "燈塔",
+      "流冰",
+      "鄂霍次克海"
+    ]
+  },
+  {
+    "id": "doutou-kitami-tokiwacho",
+    "name": {
+      "zh": "北見市區 常盤町街景",
+      "ja": "北海道北見市常盤町ライブカメラ"
+    },
+    "region": "道東",
+    "area": "北見",
+    "spot": "kitami-city",
+    "lat": 43.7959,
+    "lng": 143.8885,
+    "locationPrecision": "approx",
+    "operator": "不明（個人頻道）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "channelSingleStream": true,
+    "notes": "影片 ID 約每 12 小時輪替；頻道同時只有一個直播（/channel/…/live 與 embed/live_stream?channel= 於 2026-12-12 實測皆解析到同一支），請以 channelId 解析目前的影片。座標為常盤町中心（Nominatim）。",
+    "type": "youtube",
+    "videoId": "k4A4fQl9dSg",
+    "channelId": "UC5-aLDNwlgvdBHqCa0aU0Kw",
+    "sourceUrl": "https://www.youtube.com/watch?v=k4A4fQl9dSg",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "北見市區",
+    "scene": "市街",
+    "aliases": [
+      "北見",
+      "きたみ",
+      "Kitami",
+      "常盤町"
+    ]
+  },
+  {
+    "id": "doutou-nosappu-lighthouse",
+    "name": {
+      "zh": "納沙布岬燈塔",
+      "ja": "【ライブカメラ】納沙布岬灯台からの映像"
+    },
+    "region": "道東",
+    "area": "根室",
+    "spot": "nosappu-cape",
+    "lat": 43.3852,
+    "lng": 145.8166,
+    "locationPrecision": "approx",
+    "operator": "海上保安庁（海の安全情報）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "流冰",
+      "海景",
+      "燈塔"
+    ],
+    "termsUrl": "https://www1.kaiho.mlit.go.jp/KAN1/drift_ice/zatta/toriatukai_jp.html",
+    "seasonal": "winter",
+    "seasonMonths": [
+      1,
+      2,
+      3
+    ],
+    "notes": "流冰季約 1 月下旬至 3 月；其餘時間（含 12 月）只看得到一般海面。鏡頭全年運作。座標為燈塔（Nominatim）。來源頁上另一張 /gazou/ 的圖是 2024 年舊圖，不要用。",
+    "visitorNote": "流冰季約 1 月下旬到 3 月，其他時間只看得到一般海面。",
+    "type": "image",
+    "imageUrl": "https://camera.mics.kaiho.mlit.go.jp/thumbnail/nosappumisaki_lt.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://www6.kaiho.mlit.go.jp/01kanku/nemuro/nosappumisaki_lt/livecamera/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "縮圖技術上可直接取得（2026-12-12 實測），但海上保安廳條款規定內容不得擅自轉載、連結後需通知並標示出處 → 只外連。影片頁 X-Frame-Options: DENY，不可放 iframe。",
+    "nameShort": "納沙布岬",
+    "scene": "流冰",
+    "aliases": [
+      "納沙布岬",
+      "のさっぷ",
+      "Nosappu",
+      "根室",
+      "日本最東端",
+      "燈塔"
+    ]
+  },
+  {
+    "id": "doutou-nemuro-hanasaki-hbc",
+    "name": {
+      "zh": "根室 花咲港（HBC）",
+      "ja": "HBC情報カメラ・いまの根室花咲港"
+    },
+    "region": "道東",
+    "area": "根室",
+    "spot": "nemuro-hanasaki",
+    "lat": 43.28686,
+    "lng": 145.58514,
+    "locationPrecision": "exact",
+    "operator": "HBC 北海道放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "港口"
+    ],
+    "notes": "座標取自 HBC 頁面內嵌地圖。",
+    "type": "image",
+    "imageUrl": "https://www.hbc.co.jp/info-cam/media/nemurohd_720.jpg",
+    "refreshSec": 180,
+    "sourceUrl": "https://www.hbc.co.jp/info-cam/nemuro.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "花咲港HBC",
+    "scene": "運河港口",
+    "aliases": [
+      "根室",
+      "花咲港",
+      "ねむろ",
+      "はなさき",
+      "Nemuro",
+      "HBC"
+    ]
+  },
+  {
+    "id": "doutou-nemuro-stv",
+    "name": {
+      "zh": "根室 花咲港（STV）",
+      "ja": "ライブカメラ - 根室（STV）"
+    },
+    "region": "道東",
+    "area": "根室",
+    "spot": "nemuro-hanasaki",
+    "lat": 43.2855,
+    "lng": 145.585,
+    "locationPrecision": "approx",
+    "operator": "STV 札幌テレビ放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "港口"
+    ],
+    "notes": "來源頁寫設於根室市花咲港，座標為估計值。",
+    "type": "link",
+    "sourceUrl": "https://www.stv.jp/webcam/nemuro/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片有防盜連（不帶 Referer 或帶第三方 Referer 回 403，只有帶 stv.jp 才 200，2026-12-12 實測），來源頁註明禁止擅自轉載 → 只能外連。",
+    "nameShort": "花咲港STV",
+    "scene": "運河港口",
+    "aliases": [
+      "根室",
+      "花咲港",
+      "ねむろ",
+      "はなさき",
+      "Nemuro",
+      "STV"
+    ]
+  },
+  {
+    "id": "doutou-furen-lake",
+    "name": {
+      "zh": "風蓮湖（Lake Sunset）",
+      "ja": "【🔴ライブカメラ】野鳥の宝庫『風蓮湖』"
+    },
+    "region": "道東",
+    "area": "根室",
+    "spot": "furen-lake",
+    "lat": 43.261,
+    "lng": 145.437,
+    "locationPrecision": "approx",
+    "operator": "レイクサンセット Lake Sunset",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "湖景",
+      "天鵝",
+      "野生動物",
+      "夕陽"
+    ],
+    "notes": "直播與嵌入已實測通過；鏡頭位置未查到，座標是風蓮湖畔國道 44 號（道の駅スワン44 附近）的估計值，因此標為未確認。",
+    "type": "youtube",
+    "videoId": "V03wdp4f23M",
+    "channelId": "UCssUxrNQIk2GoOaml9-mS5A",
+    "sourceUrl": "https://www.youtube.com/watch?v=V03wdp4f23M",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "風蓮湖",
+    "scene": "湖",
+    "aliases": [
+      "風蓮湖",
+      "ふうれんこ",
+      "Furen",
+      "根室",
+      "天鵝",
+      "春國岱"
+    ]
+  },
+  {
+    "id": "doutou-nakashibetsu-kaiyodai",
+    "name": {
+      "zh": "中標津 開陽台",
+      "ja": "中標津町ライブカメラ １．開陽台"
+    },
+    "region": "道東",
+    "area": "中標津",
+    "spot": "kaiyodai",
+    "lat": 43.6139,
+    "lng": 144.8702,
+    "locationPrecision": "approx",
+    "operator": "中標津町（経済振興課）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "展望台",
+      "山景"
+    ],
+    "notes": "來源頁連結的 /image/contents/25/13917/webkaiyou.jpg 會 301 轉到這個網址（2026-12-12 實測，圖在 3 分鐘內更新）。更新間隔頁面未寫。座標為開陽台展望台（Nominatim）。",
+    "type": "image",
+    "imageUrl": "https://www.nakashibetsu.jp/image/kaiyoudai/webkaiyou.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://www.nakashibetsu.jp/livecam/",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "開陽台",
+    "scene": "雪原",
+    "aliases": [
+      "開陽台",
+      "かいようだい",
+      "Kaiyodai",
+      "中標津"
+    ]
+  },
+  {
+    "id": "doutou-nakashibetsu-town",
+    "name": {
+      "zh": "中標津市街與武佐岳",
+      "ja": "中標津町ライブカメラ ２．市街地"
+    },
+    "region": "道東",
+    "area": "中標津",
+    "spot": "nakashibetsu-town",
+    "lat": 43.5551,
+    "lng": 144.9715,
+    "locationPrecision": "approx",
+    "operator": "中標津町（経済振興課）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "山景"
+    ],
+    "notes": "來源頁連結的 /image/contents/25/13919/webcm.jpg 會 301 轉到這個網址（2026-12-12 實測）。鏡頭位置頁面未寫，座標取町公所（Nominatim）。",
+    "type": "image",
+    "imageUrl": "https://www.nakashibetsu.jp/image/webcm/webcm.jpg",
+    "refreshSec": 300,
+    "sourceUrl": "https://www.nakashibetsu.jp/livecam/",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "中標津市街",
+    "scene": "市街",
+    "aliases": [
+      "中標津",
+      "なかしべつ",
+      "Nakashibetsu",
+      "武佐岳"
+    ]
+  },
+  {
+    "id": "doutou-nakashibetsu-odori",
+    "name": {
+      "zh": "中標津市區 大通北 2 丁目路口（機場線）",
+      "ja": "【LIVE】中標津空港線（大通北2丁目交差点）"
+    },
+    "region": "道東",
+    "area": "中標津",
+    "spot": "nakashibetsu-town",
+    "lat": 43.5491,
+    "lng": 144.9717,
+    "locationPrecision": "approx",
+    "operator": "Sys-T Network",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "道路"
+    ],
+    "notes": "影片 ID 每天輪替，且同頻道同時有 3 個直播（不能用頻道模式）；要到 https://www.youtube.com/channel/UCfj8hLzV7BSN9PJbkFxdvgg/streams 依標題找當天的 ID。座標為大通北二丁目（Nominatim）。",
+    "type": "youtube",
+    "videoId": "vr8Rm8RbTnU",
+    "channelId": "UCfj8hLzV7BSN9PJbkFxdvgg",
+    "sourceUrl": "https://www.youtube.com/watch?v=vr8Rm8RbTnU",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "中標津路口",
+    "scene": "市街",
+    "aliases": [
+      "中標津",
+      "なかしべつ",
+      "大通",
+      "空港線",
+      "機場線"
+    ]
+  },
+  {
+    "id": "doutou-nakashibetsu-kunashiri",
+    "name": {
+      "zh": "中標津 遠望國後島",
+      "ja": "北海道の道東、中標津町から見える、国後島 ～LIVE映像～"
+    },
+    "region": "道東",
+    "area": "中標津",
+    "spot": "nakashibetsu-town",
+    "lat": 43.5495,
+    "lng": 144.9722,
+    "locationPrecision": "approx",
+    "operator": "Sys-T Network",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "遠景"
+    ],
+    "viewTarget": "國後島",
+    "notes": "影片 ID 每天輪替，且同頻道同時有 3 個直播（不能用頻道模式）；要到 https://www.youtube.com/channel/UCfj8hLzV7BSN9PJbkFxdvgg/streams 依標題找當天的 ID。鏡頭位置不明，座標為中標津市區估計值，因此標為未確認。",
+    "type": "youtube",
+    "videoId": "efl-TesGxw8",
+    "channelId": "UCfj8hLzV7BSN9PJbkFxdvgg",
+    "sourceUrl": "https://www.youtube.com/watch?v=efl-TesGxw8",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "中標津望國後",
+    "scene": "雪原",
+    "aliases": [
+      "中標津",
+      "國後島",
+      "国後島",
+      "くなしり"
+    ]
+  },
+  {
+    "id": "doutou-nakashibetsu-musadake",
+    "name": {
+      "zh": "中標津 遠望武佐岳",
+      "ja": "北海道中標津町の武佐岳 ～ LIVE配信映像"
+    },
+    "region": "道東",
+    "area": "中標津",
+    "spot": "nakashibetsu-town",
+    "lat": 43.5487,
+    "lng": 144.9712,
+    "locationPrecision": "approx",
+    "operator": "Sys-T Network",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "山景"
+    ],
+    "viewTarget": "武佐岳",
+    "notes": "影片 ID 每天輪替，且同頻道同時有 3 個直播（不能用頻道模式）；要到 https://www.youtube.com/channel/UCfj8hLzV7BSN9PJbkFxdvgg/streams 依標題找當天的 ID。鏡頭位置不明，座標為中標津市區估計值，因此標為未確認。",
+    "type": "youtube",
+    "videoId": "zvoPXIrwC7A",
+    "channelId": "UCfj8hLzV7BSN9PJbkFxdvgg",
+    "sourceUrl": "https://www.youtube.com/watch?v=zvoPXIrwC7A",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "武佐岳",
+    "scene": "雪原",
+    "aliases": [
+      "中標津",
+      "武佐岳",
+      "むさだけ"
+    ]
+  },
+  {
+    "id": "doutou-akkeshi-conchiglie",
+    "name": {
+      "zh": "厚岸 道の駅コンキリエ（厚岸美食公園）",
+      "ja": "厚岸町コンキリエライブカメラ"
+    },
+    "region": "道東",
+    "area": "厚岸",
+    "spot": "akkeshi",
+    "lat": 43.05792,
+    "lng": 144.84334,
+    "locationPrecision": "exact",
+    "operator": "厚岸町",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "海景",
+      "市街"
+    ],
+    "notes": "座標取自 HBC 頁面內嵌地圖。",
+    "type": "youtube",
+    "videoId": "ALd8-N9raFw",
+    "channelId": "UCD8YfOfDW0KQJGVN0PVcjFA",
+    "sourceUrl": "https://www.youtube.com/watch?v=ALd8-N9raFw",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "厚岸",
+    "scene": "運河港口",
+    "aliases": [
+      "厚岸",
+      "あっけし",
+      "Akkeshi",
+      "コンキリエ",
+      "牡蠣",
+      "道の駅"
+    ]
+  },
+  {
+    "id": "doutou-akkeshi-tokotan",
+    "name": {
+      "zh": "厚岸 床潭漁港",
+      "ja": "厚岸町床潭漁港ライブカメラ"
+    },
+    "region": "道東",
+    "area": "厚岸",
+    "spot": "akkeshi",
+    "lat": 42.99371,
+    "lng": 144.87404,
+    "locationPrecision": "exact",
+    "operator": "厚岸町",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "港口"
+    ],
+    "notes": "座標取自 HBC 頁面內嵌地圖。離厚岸市街約 8 公里。",
+    "visitorNote": "離厚岸市街約 8 公里。",
+    "type": "youtube",
+    "videoId": "SzIvHPoVMwQ",
+    "channelId": "UCveiFh0l5eGEVwv4KgMhBfA",
+    "sourceUrl": "https://www.youtube.com/watch?v=SzIvHPoVMwQ",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "床潭漁港",
+    "scene": "運河港口",
+    "aliases": [
+      "厚岸",
+      "床潭",
+      "とこたん",
+      "漁港"
+    ]
+  },
+  {
+    "id": "doutou-akkeshi-waterfowl",
+    "name": {
+      "zh": "厚岸 別寒邊牛濕原（水鳥觀察館）",
+      "ja": "野外観察カメラのライブ配信（厚岸水鳥観察館）"
+    },
+    "region": "道東",
+    "area": "厚岸",
+    "spot": "akkeshi",
+    "lat": 43.0967,
+    "lng": 144.8628,
+    "locationPrecision": "approx",
+    "operator": "厚岸水鳥観察館",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "濕原",
+      "野生動物",
+      "天鵝",
+      "id-rotates"
+    ],
+    "notes": "座標為觀察館（Nominatim）。 2026-12-12 18 時檢查：直播 m70Gpwc1lN0 已結束（變成錄影），頻道 /live 與 /streams 當時都沒有新的直播，找不到替代 ID → 降為 unverified；直播恢復後更新 videoId 並改回 confirmed。",
+    "visitorNote": "直播有時會中斷；如果看到的是錄影，請晚一點再試。",
+    "type": "youtube",
+    "videoId": "m70Gpwc1lN0",
+    "channelId": "UCGQZx8NjiNpLv3iYFPdTdUA",
+    "sourceUrl": "https://www.youtube.com/watch?v=m70Gpwc1lN0",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "厚岸濕原",
+    "scene": "雪原",
+    "aliases": [
+      "厚岸",
+      "別寒邊牛濕原",
+      "別寒辺牛",
+      "水鳥観察館",
+      "天鵝"
+    ]
+  },
+  {
+    "id": "doutou-kiritappu-center",
+    "name": {
+      "zh": "霧多布濕原中心 MG Road",
+      "ja": "浜中町霧多布湿原センターからのMGロード"
+    },
+    "region": "道東",
+    "area": "霧多布",
+    "spot": "kiritappu",
+    "lat": 43.08631,
+    "lng": 145.05768,
+    "locationPrecision": "exact",
+    "operator": "浜中町",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "濕原"
+    ],
+    "notes": "座標取自 HBC 頁面內嵌地圖。同頻道有 2 個直播，請只用 videoId。",
+    "type": "youtube",
+    "videoId": "E7wTZ6vmkFI",
+    "channelId": "UCeb8nozSSdpVcYqm8yruuWA",
+    "sourceUrl": "https://www.youtube.com/watch?v=E7wTZ6vmkFI",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "霧多布濕原",
+    "scene": "雪原",
+    "aliases": [
+      "霧多布",
+      "きりたっぷ",
+      "Kiritappu",
+      "濕原中心",
+      "浜中"
+    ]
+  },
+  {
+    "id": "doutou-kiritappu-biwase",
+    "name": {
+      "zh": "霧多布濕原 琵琶瀬",
+      "ja": "霧多布湿原ライブ"
+    },
+    "region": "道東",
+    "area": "霧多布",
+    "spot": "kiritappu",
+    "lat": 43.06497,
+    "lng": 145.08518,
+    "locationPrecision": "approx",
+    "operator": "NPO法人 霧多布湿原ナショナルトラスト",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "濕原",
+      "野生動物"
+    ],
+    "notes": "座標取 HBC「浜中町・琵琶瀬」頁面地圖上同一營運者的鏡頭位置；兩者是否同一台未直接核對。",
+    "type": "youtube",
+    "videoId": "LzE0IA_-JXI",
+    "channelId": "UCNn6qwwqXOSTl8KOO9c_b1g",
+    "sourceUrl": "https://www.youtube.com/watch?v=LzE0IA_-JXI",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "琵琶瀬",
+    "scene": "雪原",
+    "aliases": [
+      "霧多布",
+      "琵琶瀬",
+      "びわせ",
+      "濕原",
+      "浜中"
+    ]
+  },
+  {
+    "id": "doutou-hamanaka-townhall",
+    "name": {
+      "zh": "霧多布市街（浜中町公所屋頂）",
+      "ja": "浜中町役場屋上"
+    },
+    "region": "道東",
+    "area": "霧多布",
+    "spot": "kiritappu",
+    "lat": 43.077,
+    "lng": 145.13,
+    "locationPrecision": "approx",
+    "operator": "浜中町",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "海景"
+    ],
+    "notes": "座標為霧多布的町公所估計值。同頻道有 2 個直播，請只用 videoId。",
+    "type": "youtube",
+    "videoId": "eUpllpukDn4",
+    "channelId": "UCeb8nozSSdpVcYqm8yruuWA",
+    "sourceUrl": "https://www.youtube.com/watch?v=eUpllpukDn4",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "霧多布市街",
+    "scene": "市街",
+    "aliases": [
+      "霧多布",
+      "浜中",
+      "はまなか",
+      "Hamanaka",
+      "役場"
+    ]
+  },
+  {
+    "id": "tokachi-obihiro-station",
+    "name": {
+      "zh": "JR 帶廣站前",
+      "ja": "JR帯広駅ライブカメラ"
+    },
+    "region": "十勝",
+    "area": "帶廣",
+    "spot": "obihiro-city",
+    "lat": 42.9176,
+    "lng": 143.203,
+    "locationPrecision": "approx",
+    "operator": "十勝毎日新聞社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "車站"
+    ],
+    "notes": "同頻道同時有 4 個直播，請只用 videoId。四機總覽頁 https://kachimai.jp/livecamera/ 。座標為帶廣站估計值。",
+    "type": "youtube",
+    "videoId": "nvtohNsjbY4",
+    "channelId": "UCT-PZ211r3_9mFdF0zC1HHg",
+    "sourceUrl": "https://www.youtube.com/watch?v=nvtohNsjbY4",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "帶廣站",
+    "scene": "市街",
+    "aliases": [
+      "帶廣",
+      "帯広",
+      "おびひろ",
+      "Obihiro",
+      "帶廣車站",
+      "帯広駅"
+    ]
+  },
+  {
+    "id": "tokachi-obihiro-hbc",
+    "name": {
+      "zh": "帶廣站北口・站前廣場（HBC）",
+      "ja": "HBC情報カメラ・いまの帯広"
+    },
+    "region": "十勝",
+    "area": "帶廣",
+    "spot": "obihiro-city",
+    "lat": 42.91972,
+    "lng": 143.20425,
+    "locationPrecision": "exact",
+    "operator": "HBC 北海道放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "車站"
+    ],
+    "notes": "設於「プレミアホテル-CABIN-帯広」屋頂，座標取自 HBC 頁面內嵌地圖。",
+    "type": "image",
+    "imageUrl": "https://www.hbc.co.jp/info-cam/media/obihirohd_720.jpg",
+    "refreshSec": 180,
+    "sourceUrl": "https://www.hbc.co.jp/info-cam/obihiro.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "帶廣站北口",
+    "scene": "市街",
+    "aliases": [
+      "帶廣",
+      "帯広",
+      "おびひろ",
+      "Obihiro",
+      "HBC"
+    ]
+  },
+  {
+    "id": "tokachi-obihiro-stv",
+    "name": {
+      "zh": "帶廣市街（STV）",
+      "ja": "ライブカメラ - 帯広（STV）"
+    },
+    "region": "十勝",
+    "area": "帶廣",
+    "spot": "obihiro-city",
+    "lat": 42.927,
+    "lng": 143.208,
+    "locationPrecision": "approx",
+    "operator": "STV 札幌テレビ放送",
+    "status": "unverified",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "來源頁與圖片已實測可用；設置地址（研究紀錄為帯広市東1条北2丁目）未核對，座標為粗估，因此標為未確認。",
+    "type": "link",
+    "sourceUrl": "https://www.stv.jp/webcam/obihiro/index.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片有防盜連（不帶 Referer 或帶第三方 Referer 回 403，只有帶 stv.jp 才 200，2026-12-12 實測），來源頁註明禁止擅自轉載 → 只能外連。",
+    "nameShort": "帶廣STV",
+    "scene": "市街",
+    "aliases": [
+      "帶廣",
+      "帯広",
+      "おびひろ",
+      "Obihiro",
+      "STV"
+    ]
+  },
+  {
+    "id": "tokachi-tokachi-ohashi",
+    "name": {
+      "zh": "帶廣 十勝大橋（十勝川）",
+      "ja": "十勝大橋ライブカメラ"
+    },
+    "region": "十勝",
+    "area": "帶廣",
+    "spot": "obihiro-city",
+    "lat": 42.9371,
+    "lng": 143.202,
+    "locationPrecision": "approx",
+    "operator": "十勝毎日新聞社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街",
+      "河川",
+      "道路"
+    ],
+    "viewTarget": "十勝大橋",
+    "notes": "同頻道同時有 4 個直播，請只用 videoId。四機總覽頁 https://kachimai.jp/livecamera/ 。鏡頭位置未公開，座標取十勝大橋（Nominatim）。",
+    "type": "youtube",
+    "videoId": "hfs857Tsfcg",
+    "channelId": "UCT-PZ211r3_9mFdF0zC1HHg",
+    "sourceUrl": "https://www.youtube.com/watch?v=hfs857Tsfcg",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "十勝大橋",
+    "scene": "市街",
+    "aliases": [
+      "十勝大橋",
+      "とかちおおはし",
+      "十勝川",
+      "帶廣",
+      "音更"
+    ]
+  },
+  {
+    "id": "tokachi-obihiro-airport",
+    "name": {
+      "zh": "十勝帶廣機場",
+      "ja": "とかち帯広空港ライブカメラ"
+    },
+    "region": "十勝",
+    "area": "帶廣",
+    "spot": "obihiro-airport",
+    "lat": 42.732,
+    "lng": 143.216,
+    "locationPrecision": "approx",
+    "operator": "十勝毎日新聞社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "機場"
+    ],
+    "notes": "同頻道同時有 4 個直播，請只用 videoId。四機總覽頁 https://kachimai.jp/livecamera/ 。座標為機場（Nominatim）。",
+    "type": "youtube",
+    "videoId": "3nsYPW9PtDY",
+    "channelId": "UCT-PZ211r3_9mFdF0zC1HHg",
+    "sourceUrl": "https://www.youtube.com/watch?v=3nsYPW9PtDY",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "帶廣機場",
+    "scene": "雪原",
+    "aliases": [
+      "帶廣機場",
+      "十勝機場",
+      "とかち帯広空港",
+      "Obihiro Airport"
+    ]
+  },
+  {
+    "id": "tokachi-tokachigawa-hakucho-bridge",
+    "name": {
+      "zh": "十勝川溫泉 白鳥大橋（十勝川，冬季有天鵝）",
+      "ja": "十勝川白鳥大橋ライブカメラ（十勝川温泉第一ホテル屋上より）"
+    },
+    "region": "十勝",
+    "area": "十勝川溫泉",
+    "spot": "tokachigawa-onsen",
+    "lat": 42.9315,
+    "lng": 143.296,
+    "locationPrecision": "approx",
+    "operator": "十勝毎日新聞社",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "溫泉街",
+      "河川",
+      "天鵝"
+    ],
+    "viewTarget": "十勝川白鳥大橋",
+    "notes": "同頻道同時有 4 個直播，請只用 videoId。四機總覽頁 https://kachimai.jp/livecamera/ 。設於十勝川溫泉第一飯店屋頂，座標為該飯店的估計值。天鵝約 11–3 月。",
+    "visitorNote": "天鵝約 11–3 月。",
+    "type": "youtube",
+    "videoId": "MXabd7Nac7E",
+    "channelId": "UCT-PZ211r3_9mFdF0zC1HHg",
+    "sourceUrl": "https://www.youtube.com/watch?v=MXabd7Nac7E",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "十勝川溫泉",
+    "scene": "溫泉",
+    "aliases": [
+      "十勝川溫泉",
+      "十勝川温泉",
+      "とかちがわ",
+      "白鳥大橋",
+      "音更",
+      "天鵝"
+    ]
+  },
+  {
+    "id": "tokachi-hiroo-hbc",
+    "name": {
+      "zh": "廣尾 十勝港與太平洋（HBC）",
+      "ja": "HBC情報カメラ・いまの広尾"
+    },
+    "region": "十勝",
+    "area": "廣尾",
+    "spot": "hiroo",
+    "lat": 42.28575,
+    "lng": 143.31817,
+    "locationPrecision": "exact",
+    "operator": "HBC 北海道放送",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "港口",
+      "海景"
+    ],
+    "notes": "座標取自 HBC 頁面內嵌地圖。",
+    "type": "image",
+    "imageUrl": "https://www.hbc.co.jp/info-cam/media/hiroohd_720.jpg",
+    "refreshSec": 180,
+    "sourceUrl": "https://www.hbc.co.jp/info-cam/hiroo.html",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片不帶 Referer、帶第三方 Referer 皆可取得（2026-12-12 實測），但未查到營運者允許第三方直接顯示圖片的明文；依 livecam-data-audit 第 6 節第 5 條預設只外連，取得許可後才可改 embed。",
+    "nameShort": "廣尾十勝港",
+    "scene": "運河港口",
+    "aliases": [
+      "廣尾",
+      "広尾",
+      "ひろお",
+      "Hiroo",
+      "十勝港"
+    ]
+  },
+  {
+    "id": "tokachi-hiroo-bridge-road",
+    "name": {
+      "zh": "廣尾町市街邊 國道 336 號廣尾橋",
+      "ja": "国道336号 広尾町広尾橋"
+    },
+    "region": "十勝",
+    "area": "廣尾",
+    "spot": "hiroo",
+    "lat": 42.28203,
+    "lng": 143.31807,
+    "locationPrecision": "exact",
+    "operator": "国土交通省 北海道開発局",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "道路",
+      "市街"
+    ],
+    "termsUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/pcWhenUsing_00_0.html",
+    "notes": "鏡頭名稱「広尾町広尾橋」（国道336号，地點標示「広尾町会所前」）；位於廣尾市街邊緣，畫面遠處有房屋但以道路為主（2026-12-12 看過）。座標為官方 gis_point。 來源網址 /roadinfo/ 會轉到 /roadinfo/pc/，2026-12-12 已更新。",
+    "type": "link",
+    "sourceUrl": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pc/",
+    "embedPolicy": "link-only",
+    "permissionNote": "國土交通省「道路情報提供システム」條款：連結只限首頁、請勿直接連結各圖片、不可用框架嵌入（2026-12-12 讀條款頁）。依規定 sourceUrl 連首頁，進站後選「北海道 → 道路画像」再找此鏡頭。",
+    "nameShort": "廣尾橋",
+    "scene": "市街",
+    "aliases": [
+      "廣尾",
+      "広尾",
+      "ひろお",
+      "國道336號",
+      "国道336号"
+    ]
+  },
+  {
+    "id": "tokachi-sahoro-ski",
+    "name": {
+      "zh": "十勝佐幌度假村 雪場",
+      "ja": "LIVE CAMERA 24（十勝サホロリゾート）"
+    },
+    "region": "十勝",
+    "area": "新得",
+    "spot": "sahoro",
+    "lat": 43.168,
+    "lng": 142.79,
+    "locationPrecision": "approx",
+    "operator": "十勝サホロリゾート",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "雪場"
+    ],
+    "seasonal": "winter",
+    "seasonMonths": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "notes": "2026-12-12 實測 16 時的圖在 40 分鐘前更新。座標為度假村山麓估計值。",
+    "visitorNote": "約每小時一張。",
+    "type": "link",
+    "sourceUrl": "https://sahoro-resort.com/winter/live-camera-24",
+    "embedPolicy": "link-only",
+    "permissionNote": "圖片檔名依小時變動（glive_HH.jpg），沒有固定的最新網址，且未查到允許直連的條款 → 只能外連。",
+    "nameShort": "佐幌雪場",
+    "scene": "雪場",
+    "aliases": [
+      "佐幌",
+      "サホロ",
+      "Sahoro",
+      "新得",
+      "滑雪"
+    ]
+  },
+  {
+    "id": "tokachi-shihoro-town",
+    "name": {
+      "zh": "士幌町市街",
+      "ja": "【24時間LIVE】北海道 十勝 士幌町のライブカメラ"
+    },
+    "region": "十勝",
+    "area": "士幌",
+    "spot": "shihoro",
+    "lat": 43.1681,
+    "lng": 143.2411,
+    "locationPrecision": "approx",
+    "operator": "ジャガイモンプロジェクト",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "市街"
+    ],
+    "notes": "座標取士幌町公所（Nominatim）作為市街估計值。",
+    "type": "youtube",
+    "videoId": "cElpVZpu1wI",
+    "channelId": "UCpp9pwi4t0rKWoGvKZaAESA",
+    "sourceUrl": "https://www.youtube.com/watch?v=cElpVZpu1wI",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "士幌町",
+    "scene": "市街",
+    "aliases": [
+      "士幌",
+      "しほろ",
+      "Shihoro"
+    ]
+  },
+  {
+    "id": "tokachi-naitai-highland",
+    "name": {
+      "zh": "上士幌 Naitai 高原牧場",
+      "ja": "北海道上士幌町ナイタイ高原 ライブカメラ"
+    },
+    "region": "十勝",
+    "area": "上士幌",
+    "spot": "naitai",
+    "lat": 43.2864,
+    "lng": 143.1854,
+    "locationPrecision": "approx",
+    "operator": "かみしほろスマートPASSチャンネル（上士幌町相關）",
+    "status": "confirmed",
+    "verifiedAt": "2026-12-12",
+    "tags": [
+      "山景",
+      "牧場"
+    ],
+    "notes": "牧場道路冬季封閉，但直播仍在線（2026-12-12 實測）。座標取ナイタイテラス（Nominatim）；鏡頭是否在該處未核對。",
+    "visitorNote": "牧場道路冬季封閉，但鏡頭仍在運作。",
+    "type": "youtube",
+    "videoId": "Hp1PCyp2nqk",
+    "channelId": "UCNt-rAHD7y9ErDC_cO-VfeA",
+    "sourceUrl": "https://www.youtube.com/watch?v=Hp1PCyp2nqk",
+    "embedPolicy": "embed",
+    "permissionNote": "擁有者開放嵌入：oEmbed 200，嵌入頁 status OK／直播中（2026-12-12 實測，帶 Referer）。用標準 YouTube 播放器嵌入。",
+    "nameShort": "Naitai高原",
+    "scene": "雪原",
+    "aliases": [
+      "ナイタイ高原",
+      "ナイタイ",
+      "Naitai",
+      "上士幌",
+      "牧場"
+    ]
+  }
+]
