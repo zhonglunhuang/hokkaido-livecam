@@ -1,127 +1,121 @@
 {
   "_meta": {
     "blocked": false,
-    "generatedAt": "2026-12-19T23:52:30Z",
+    "generatedAt": "2026-12-21T00:23:58Z",
     "runFrom": "ci",
     "site": "https://zhonglunhuang.github.io/hokkaido-livecam/",
     "summary": {
-      "fail": 24,
-      "pass": 218,
+      "fail": 25,
+      "pass": 176,
       "skipped": 0,
       "total": 247,
-      "unknown": 1,
-      "warn": 4
+      "unknown": 46,
+      "warn": 0
     }
   },
   "douhoku-asahidake-biodic": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-asahidake-ropeway-img": {
-    "failCount": 2,
-    "firstFailAt": "2026-12-19T00:29:57Z",
+    "failCount": 0,
     "frameable": true,
-    "health": "offline",
-    "imageHash": "7528d525ed19206f6b388f4bfe8cf52f455e69a1c25c73be43b70d69ef2f5167",
-    "imageLastModified": "Fri, 18 Dec 2026 00:32:05 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-18T00:34:51Z",
-    "lastResult": "IMG_NOT_IMAGE：回 200 但不是圖片（content-type text/html）"
+    "health": "ok",
+    "imageHash": "03f1446b3de29b9c49cf86227188545aca7826007edbe6f87a3b72854002d7ca",
+    "imageLastModified": "Mon, 21 Dec 2026 00:32:03 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
+    "lastResult": "OK"
   },
   "douhoku-asahikawa-3points": {
     "authorName": "アウトバーン",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-asahikawa-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "c2a79faa23850a46e6b69d35a6005d58a3283580d7700c752b897ece57059977",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:09 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "06c8a859ff5a59b0e527133ba5693f677d2c0c7471e0afb4a2e2c143961bb1a7",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:08 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-asahikawa-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-asahikawa-weathercam": {
     "authorName": "株式会社北海道録画センター",
-    "failCount": 6,
+    "failCount": 7,
     "firstFailAt": "2026-12-15T15:25:48Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-14T09:31:40Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "KVf9wyfO8TI",
-    "suggestedVideoId": "KVf9wyfO8TI"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douhoku-asahiyama-zoo-penguin": {
     "authorName": "Live Zoo In あさひやま 【旭山動物園公認】",
-    "failCount": 0,
-    "health": "degraded",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "failCount": 1,
+    "firstFailAt": "2026-12-21T00:23:58Z",
+    "health": "offline",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
-    "lastResult": "YT_ID_ROTATED：需更新 ID：直播已結束（變成錄影）。到 https://www.youtube.com/channel/UCrOAX9_xMtlHHR6GE8ob2zA/streams 找新的影片 ID",
+    "lastResult": "YT_ID_ROTATED：需更新 ID：直播已結束（變成錄影）。到 https://www.youtube.com/channel/UCrOAX9_xMtlHHR6GE8ob2zA/streams 找新的影片 ID（已連續 3 次或超過 14 天）",
     "needsNewId": true,
-    "resolvedVideoId": "DaOlIpeaU24",
-    "softCount": 2,
-    "softSince": "2026-12-19T00:29:57Z",
-    "suggestedVideoId": "DaOlIpeaU24"
+    "softCount": 3,
+    "softSince": "2026-12-19T00:29:57Z"
   },
   "douhoku-biei-shikinotou": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "_dkT4BrXSHo"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douhoku-biei-tokachidake-view": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "0OflIcdsLUk"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douhoku-farm-tomita-hanabito": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "f4a10070d985852c2e0a1b7b0ccbbcff187c701818e367eec840637e978a2585",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:59 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "db8b69f0b8bcb0bf0f4932f178955f33d4df9032a3903b0620eb933622cd8f09",
+    "imageLastModified": "Mon, 21 Dec 2026 00:32:59 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-furano-ski-ropeway-summit": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-kamifurano-town": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-kurodake-onsen-view": {
@@ -129,8 +123,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-kurodake-summit-view": {
@@ -138,316 +132,311 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rebun-rishirifuji": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "296b1a5b695fc52eff1e06360bf8bcc6cc73cebcdf4fbaa165600339ffdf739d",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:56 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "0d506edd8a628eac0a439a6a2d9e3dac285bc592b41035d6b3a7e839a096769e",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:01 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-motodomari": {
     "authorName": "利尻島_旅番屋",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-oshidomari-port": {
     "authorName": "利尻島_旅番屋",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-otatomari": {
     "authorName": "Tetsu Kuro",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-peshi": {
     "authorName": "利尻島_旅番屋",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-peshi-from-ferry": {
     "authorName": "利尻島_旅番屋",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-senhoshi": {
     "authorName": "Tetsu Kuro",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rishiri-town-mt": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rumoi-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "ac8a720fac573bd1529eba884a542b6b7db0b97178ff163830596580e8f485f7",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:11 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "c7ff4c1d857bfa10fcbc73e9e7daf1c0be3f5631959bfd79583ca44f2ac89864",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:09 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-rumoi-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-sounkyo-r39": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-soya-lighthouse": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "558c82c134cbee39d4159662ab253f0997dfe7f20d9b61ab73f4e44683de03ca",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:00 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "8abb362eab843c28d4965ed1f267743577b48b60f73558d1b6118acf39152a87",
+    "imageLastModified": "Mon, 21 Dec 2026 00:30:00 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-tokachidake-bogakudai": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "99d98203845fb7dd48caddf738e73ba2b93a54a3a32f7339349b55a0e969de2e",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:00 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "d55173dbcf4975969820a32878857443d79c61475ac0153c742086490a194fa1",
+    "imageLastModified": "Mon, 21 Dec 2026 00:15:00 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-tokachidake-hinangoya": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "0ac99587c594ee87aefa31a007ce9bfaa8bebfaf2b628528d9421b7a27ee0145",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:00 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "888a9036ffabe3ec88054b300c8a596c4baf9f3a02eb76ab74616afb274378f3",
+    "imageLastModified": "Mon, 21 Dec 2026 00:30:00 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-wakkanai-chuo": {
     "authorName": "北海道稚内市中央お天気ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "XS6TbjRAPGE",
-    "suggestedVideoId": "XS6TbjRAPGE"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douhoku-wakkanai-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "fda34897a6a03761243e362bb0fcd4e5425d361f381e3fb810ffd3ca0b94a753",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:06 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "8facf26888edef0c63d588bc46955aaaa484e57e3ccc5d0488a4ea78a348159a",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:05 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-wakkanai-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douhoku-wakkanai-surfeel": {
     "authorName": "サフィールホテル稚内【公式】",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-esashi-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "8222df1f1ff6551ed5d3d8e96c2595d47bd10acb75a77de950bd3053a6d4378c",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:07 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "27d1ab3fe8bd5d601dfaf6f1ca56bc8cc7b4a351c1611c27e6c3af125fdc0ad5",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:06 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-esashi-kamomejima": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "47f89e87abdcebb3c5962b518f902fe3b1f8f47a9e208d69902ef09ab9a63a08",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:01 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "6df47f8e75151a0617ebdccfca88b2fa3e8266678adf28e9bd1b327dc43085cb",
+    "imageLastModified": "Mon, 21 Dec 2026 00:30:01 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-esashi-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-goryokaku-park-uramon": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-goryokaku-rail": {
     "authorName": "ようこそ はこだてへ Welcome to HAKODATE鉄道と、ときどきドクターヘリ",
-    "failCount": 0,
-    "health": "degraded",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "failCount": 1,
+    "firstFailAt": "2026-12-21T00:23:58Z",
+    "health": "offline",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-13T09:06:58Z",
-    "lastResult": "YT_ID_ROTATED：需更新 ID：直播已結束且沒有存檔。到 https://www.youtube.com/channel/UCNoxPx5sKmEu5TiH3w5KI8A/streams 找新的影片 ID",
+    "lastResult": "YT_ID_ROTATED：需更新 ID：直播已結束且沒有存檔。到 https://www.youtube.com/channel/UCNoxPx5sKmEu5TiH3w5KI8A/streams 找新的影片 ID（已連續 3 次或超過 14 天）",
     "needsNewId": true,
-    "resolvedVideoId": "VLYlBwNgcew",
-    "softCount": 2,
-    "softSince": "2026-12-19T00:29:57Z",
-    "suggestedVideoId": "VLYlBwNgcew"
+    "softCount": 3,
+    "softSince": "2026-12-19T00:29:57Z"
   },
   "dounan-hakodate-bay-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "8f654d8278c644ab7c7938e5d1ea7ff89ffcd7ab6314a1ad047a51d32f02d7fa",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:10 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "bcfcfc8118a756af9114ca86761a209702b31e68aa830be57ab986baaed04c7c",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:09 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodate-ekimae-1": {
     "authorName": "HAKODATE LIVE CAMERA",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodate-ekimae-2": {
     "authorName": "HAKODATE LIVE CAMERA",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodate-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "f28ecc48f11f28517f4248a3faa6f621cfb0789325e67dd60d0e7b013d7f20fe",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:08 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "492049456e63761a71d081b7af9105a63b44d742d76c41e062995ee5a3e677b6",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:06 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodate-mihara-crossing": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "f62e4018f735a381aa68b2d01f0ed0584153764b2535a47d3e727d7568be9830",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:03 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "5b03b589e97dcdb994796be8202bb22cd1331a7cf1920738424b387df6d8590d",
+    "imageLastModified": "Mon, 21 Dec 2026 00:32:59 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodate-park": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodate-sumiyoshi-port": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "67c7ebeb17e3291b7e1a6ae2e8ffc5b448ef676fc5829e3977c63ba077c13319",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:05 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "54758f461f6105d8794d778e7b1f50a552e153546ca8d33c89bde39bc6ed5cdb",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:01 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodateyama-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-hakodateyama-summit-img": {
     "failCount": 0,
     "frameable": false,
-    "health": "degraded",
-    "imageHash": "f8c607632738cec65d968d7e22cd24cad72a8ecbb6ca913f4c0d7157ecc23ed1",
-    "imageLastModified": "Sat, 19 Dec 2026 00:38:00 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T00:29:57Z",
-    "lastResult": "IMG_UNREACHABLE：圖片暫時取不到（timeout）",
-    "softCount": 1,
-    "softSince": "2026-12-19T23:52:30Z"
+    "health": "ok",
+    "imageHash": "a635e860ae31aadb5178efe3b02cf9700fdfd93caf25ba00d3e9795d0cfa1816",
+    "imageLastModified": "Mon, 21 Dec 2026 00:32:00 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
+    "lastResult": "OK"
   },
   "dounan-hakodateyama-summit-yt": {
     "authorName": "ＦＭいるか",
     "failCount": 0,
     "frameable": false,
-    "health": "degraded",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T00:29:57Z",
-    "lastResult": "LINK_UNREACHABLE：連不上（timeout）"
+    "health": "ok",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
+    "lastResult": "OK"
   },
   "dounan-jujigai-hakodateyama": {
     "authorName": "My Japan Tracks",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-kijihiki-hakodate": {
@@ -455,8 +444,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-kijihiki-onuma": {
@@ -464,113 +453,106 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-miharashi-park": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "dounan-yunokawa-sky": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "n5ozWb7Ini8"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-annupuri": {
     "authorName": "ニセコアンヌプリ国際スキー場",
     "failCount": 0,
     "frameable": true,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "z4xJYd7931A"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-annupuri-northern": {
     "authorName": "ニセコノーザンリゾート・アンヌプリ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "hEaggGOlsDg"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-annupuri-powcom-gondola": {
     "authorName": "POWDER COMPANY",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-annupuri-powcom-summit": {
     "authorName": "POWDER COMPANY",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-atsuta-cafe": {
     "authorName": "OLA GA TOCHI",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "IsfTGQi_9e8",
-    "suggestedVideoId": "IsfTGQi_9e8"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-bankei": {
     "authorName": "ban.K",
     "failCount": 0,
     "frameable": true,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "QEnDJ5_zfNI"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-chitose-ekimae": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "g2q-8LZN5LQ"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-chitose-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "38a78462ce617a9094e51d438f4ec2450cc5f256262a2237420928188d9752e4",
-    "imageLastModified": "Sat, 19 Dec 2026 23:53:04 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "bd1ffc10dcce286fb7bf83420c72737e358be01fa4d2bca80609fd29d3665348",
+    "imageLastModified": "Mon, 21 Dec 2026 00:25:04 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-chitose-htb": {
     "authorName": "HTB北海道テレビ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-chitose-stv-runway": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-chitose-stv-terminal": {
@@ -578,55 +560,51 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-chitose-stvnews": {
     "authorName": "STVニュース北海道",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-ebetsu-rakuno": {
     "authorName": "【北海道を盛り上げるtv!】酪大放送局 YouTubeチャンネル",
-    "failCount": 2,
+    "failCount": 3,
     "firstFailAt": "2026-12-19T00:29:57Z",
-    "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "dead",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-18T00:34:51Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "PIU2z6jMfNc",
-    "suggestedVideoId": "PIU2z6jMfNc"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-escon-htb": {
     "authorName": "HTBスポーツ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "oCf6wCvsVIo"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-hanazono": {
     "authorName": "Hanazono Niseko Resort ニセコ HANAZONOリゾート",
     "failCount": 0,
     "frameable": true,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "1ksmiy6EsDo"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-hirafu-ace-annupuri": {
     "authorName": "Niseko Tokyu Grand HIRAFU",
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-hirafu-ace-yotei": {
@@ -634,8 +612,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-hirafu-base": {
@@ -643,8 +621,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-hirafu-mountain-center": {
@@ -652,43 +630,42 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-ishikari-shinko": {
     "authorName": "石狩開発株式会社",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "Q9gMh3v35L8"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-iwamizawa-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "40a8362485dc9b4e1dfa3a743c692542d2fc5ebdac4d0a05482d82a10a71a4c5",
-    "imageLastModified": "Sat, 19 Dec 2026 23:53:08 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "152bc84e37cedbc1458a4f68daaa167b7df20cc212ce5ab547afaa2b678f4846",
+    "imageLastModified": "Mon, 21 Dec 2026 00:25:09 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-iwamizawa-kitamura": {
     "authorName": "北海道岩見沢市公式YouTubeチャンネル",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-iwamizawa-rose": {
     "authorName": "北海道岩見沢市公式YouTubeチャンネル",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-iwamizawa-stv": {
@@ -696,32 +673,32 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kaitaku-inner": {
     "authorName": "[公式LIVE] 野外博物館北海道開拓の村LIVEカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kaitaku-outer": {
     "authorName": "[公式LIVE] 野外博物館北海道開拓の村LIVEカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-karurusu-sanlaiva": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-asari": {
@@ -729,8 +706,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-base": {
@@ -738,35 +715,35 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-img-asari": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "efb84927711978e61f93debd43e820063288b9fd114d034de9af42e161183536",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "2673faa9009d98348acaafb26bd7b7a3dbf80b74be244f92e09499daec3c5e92",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-img-mc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "a28eb710887e5d0685535f38e045a0e6d4037f5532a86d719cb9791cac454209",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "e82e8aa84857033f486d891aaf27f4652d91722d3fbe7f2757b35a200253e824",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-img-nagamine": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "40cefef1d84c6d660a17c4cc021444e90b5e06abaef959cdb4aa00b00d632353",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "cbb674a070c4dc9fede6334ecbfe7d28689b35c1fff1a69e39f14ec862782d1a",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-nagamine": {
@@ -774,8 +751,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-snow": {
@@ -783,16 +760,16 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kiroro-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kitahiroshima-stv": {
@@ -800,8 +777,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kokusai-base": {
@@ -809,8 +786,8 @@
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kokusai-snow": {
@@ -818,183 +795,174 @@
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-kokusai-summit": {
     "authorName": "札幌国際スキー場",
-    "failCount": 0,
+    "failCount": 1,
+    "firstFailAt": "2026-12-21T00:23:58Z",
     "frameable": false,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "offline",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-kutchan-town": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "6b5f4561939ae0eca1aea83fd61b59b36e6ba26b321e366cf736cc6db90ab195",
-    "imageLastModified": "Sat, 19 Dec 2026 23:52:40 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "0c02a88571f2137e2efb579579373dc5b5970fb855b6c0ff69bee76bd6d5fe29",
+    "imageLastModified": "Mon, 21 Dec 2026 00:24:39 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-makkari-village": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "ad0f71765cc5ec27fce8dd7ed0dc8f17144bcb9bd3284a251dc1d19a4faeaedf",
-    "imageLastModified": "Sat, 19 Dec 2026 23:51:24 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "d18599890aeabb5f99853aed61771a5dc383ccc9fd011b979323ae2e07d22f41",
+    "imageLastModified": "Mon, 21 Dec 2026 00:24:26 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-miyanomori-karos": {
     "authorName": "ラジオカロスサッポロ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "_W43pH9LhuM"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-moiwa-531": {
     "authorName": "札幌もいわ山ロープウェイ【公式-2】",
-    "failCount": 2,
+    "failCount": 3,
     "firstFailAt": "2026-12-19T00:29:57Z",
     "frameable": false,
-    "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "dead",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "a1B-GL9F1vY",
-    "suggestedVideoId": "a1B-GL9F1vY"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-moiwa-from-city": {
     "authorName": "Hokkaido Kurashi no Yomimono",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-moiwa-ski-a": {
     "authorName": "札幌藻岩山スキー場WEBカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-moiwa-ski-b": {
     "authorName": "札幌藻岩山スキー場WEBカメラ",
-    "failCount": 8,
+    "failCount": 9,
     "firstFailAt": "2026-12-13T09:06:58Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "ASf4RKz6lXg",
-    "suggestedVideoId": "ASf4RKz6lXg"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-moiwa-summit": {
     "authorName": "札幌もいわ山ロープウェイ【公式】",
     "failCount": 0,
     "frameable": false,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "0W-sxbJ-6AM"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-muroran-chikiu": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-muroran-hacchodaira": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "2JAjXVB8OeI"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-muroran-hakucho": {
     "authorName": "なめらかカワイ音楽事務所",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "MgwHJspCLNc"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-muroran-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "4fed564829f8297f4ceff433c9bee62eae9cf5bc3025b253b26f8718e1fdcaf0",
-    "imageLastModified": "Sat, 19 Dec 2026 23:53:10 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "ad2661bd2714ca94f889bc5599bb397a51e0326d57589e0785508b6bbe91072c",
+    "imageLastModified": "Mon, 21 Dec 2026 00:25:11 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-muroran-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-muroran-takasago": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "--By1zSilRY"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-niseko-moiwa-a": {
     "authorName": "NISEKO MOIWA SKI RESORT OFFICIAL",
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-niseko-moiwa-b": {
     "authorName": "NISEKO MOIWA SKI RESORT OFFICIAL",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-niseko-viewplaza": {
     "authorName": "ニセコリゾート観光協会",
-    "failCount": 6,
+    "failCount": 7,
     "firstFailAt": "2026-12-15T15:25:48Z",
     "frameable": true,
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
-    "lastResult": "YT_EMBED_DISABLED：oEmbed 403：不能嵌入或不公開 → 改 link-only",
-    "resolvedVideoId": "59lD9RWvoXc"
+    "lastResult": "YT_EMBED_DISABLED：oEmbed 403：不能嵌入或不公開 → 改 link-only"
   },
   "douou-nisekovillage-gondola": {
     "authorName": "niseko village公式チャンネル",
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-nisekovillage-greenleaf": {
@@ -1002,59 +970,58 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-noboribetsu-414m": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-noboribetsu-jigokudani": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-noboribetsu-washibetsu": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "BkiHlBZprps"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-okurayama": {
     "authorName": "STV札幌テレビ放送 公式",
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-otaru-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "0e9398aa6e57d4d395062487130492b4e348996f7f1a6ddb54faf163cae347a2",
-    "imageLastModified": "Sat, 19 Dec 2026 23:53:02 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "d799bd144847a2a43ef387634c9fdc360bce9253c1ca8134d141c58d219ceafb",
+    "imageLastModified": "Mon, 21 Dec 2026 00:25:02 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-otaru-hiyoriyama": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-otaru-marina": {
@@ -1062,315 +1029,292 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-otaru-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-otaru-tenguyama": {
     "authorName": "小樽天狗山ロープウエイ",
     "failCount": 0,
     "frameable": true,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "4SW9YQI4lXQ"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-otaru-tenguyama-hbc": {
-    "failCount": 2,
+    "failCount": 3,
     "firstFailAt": "2026-12-19T00:29:57Z",
     "frameable": true,
-    "health": "offline",
+    "health": "dead",
     "imageHash": "60b58e92e2c1f72f8ffafd6a846604fc62b120cbb075351f73069bd8a238d3f1",
     "imageLastModified": "Thu, 17 Dec 2026 06:00:02 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-17T01:46:56Z",
-    "lastResult": "IMG_FROZEN：圖片已 66 小時沒更新，視為凍結"
+    "lastResult": "IMG_FROZEN：圖片已 90 小時沒更新，視為凍結"
   },
   "douou-rusutsu-isola-snow": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "477806a41b1a96dc5586ae8b42dbf93253e34d329292a33d170e3002003d5a80",
-    "imageLastModified": "Sat, 19 Dec 2026 23:55:57 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "450c73517cd0c472dba7a6183dc565d57d34aa82719ad482a57be121d97c579e",
+    "imageLastModified": "Mon, 21 Dec 2026 00:25:55 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-rusutsu-official": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-chuo-lofi": {
     "authorName": "Hokkaido Kurashi no Yomimono",
-    "failCount": 8,
+    "failCount": 9,
     "firstFailAt": "2026-12-13T09:06:58Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "g_tmqk4BvGo",
-    "suggestedVideoId": "g_tmqk4BvGo"
+    "resolvedVideoId": "uCearAEsGgE",
+    "suggestedVideoId": "uCearAEsGgE"
   },
   "douou-sapporo-hassamu": {
     "authorName": "北海道札幌市西区発寒十四条ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "yJydOIL5CFk",
-    "suggestedVideoId": "yJydOIL5CFk"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-kita24": {
     "authorName": "北海道札幌市北区北24条通ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "YKyQIV4ZHbQ",
-    "suggestedVideoId": "YKyQIV4ZHbQ"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-kita50higashi": {
     "authorName": "北海道札幌市東区北五十条東ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "fiE976zpizM",
-    "suggestedVideoId": "fiE976zpizM"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-kita7nishi": {
     "authorName": "北海道札幌市北区北七条西ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "uUjVCOmkhhk",
-    "suggestedVideoId": "uUjVCOmkhhk"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-livecam-city": {
     "authorName": "Sapporo Live Cam",
-    "failCount": 1,
+    "failCount": 2,
     "firstFailAt": "2026-12-19T23:52:30Z",
     "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastResult": "YT_ID_ROTATED：需更新 ID：直播已結束（變成錄影）。到 https://www.youtube.com/channel/UCbVtYG_Ag7lkKAk0NO2s1EQ/streams 找新的影片 ID（已連續 3 次或超過 14 天）",
     "needsNewId": true,
-    "resolvedVideoId": "Q-F-3LkEld8",
-    "softCount": 3,
-    "softSince": "2026-12-13T09:06:58Z",
-    "suggestedVideoId": "Q-F-3LkEld8"
+    "softCount": 4,
+    "softSince": "2026-12-13T09:06:58Z"
   },
   "douou-sapporo-minami1-higashi4": {
     "authorName": "株式会社技研工房",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-motomachi-1": {
     "authorName": "ライブカメラDB",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-motomachi-2": {
     "authorName": "ライブカメラDB",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-nakajima-st": {
     "authorName": "株式会社技研工房",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-nishibarato": {
     "authorName": "北海道札幌市北区西茨戸ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "lPCY-VQHBHM",
-    "suggestedVideoId": "lPCY-VQHBHM"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-odori-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "ffdb90ca6d1bea368de6e424b941acd4fde33ca8468d93ab7946d154997ba10a",
-    "imageLastModified": "Sat, 19 Dec 2026 23:57:03 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "5480d348fd9ef1a01502d824d3b4f01e70048e4d2310ae240996cb713890c68c",
+    "imageLastModified": "Mon, 21 Dec 2026 00:27:03 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-odori-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-oyachi-ic": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "789e0243cc741729a59ed5680a1d8b0ef311109e316ca044a274db3b18b0a813",
-    "imageLastModified": "Sat, 19 Dec 2026 23:55:35 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "db456fa709afd8ab2b1c141d2f11df9e2a00facf3b4c0e6a16d93dc32ccafa65",
+    "imageLastModified": "Mon, 21 Dec 2026 00:25:34 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-premist": {
     "authorName": "ホイールローダー除雪の教科書",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "EUWEyRTczn4"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-r36-sosei": {
     "authorName": "株式会社技研工房",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-shiden-kuyakusho": {
     "authorName": "yuki nomad",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "lQNDWuaZUUA"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-shiden-minami1": {
     "authorName": "Hokkaido Kurashi no Yomimono",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-shiden-nakajima": {
     "authorName": "北海道札幌市札幌市電中島公園通駅ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "yYsegRkODBc",
-    "suggestedVideoId": "yYsegRkODBc"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-shindo-ishikari": {
     "authorName": "札幌新道・石狩街道交差点ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "_qSQr_2VOE4"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-shinkawa-ic": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "293b6c7695510ae4903add6434600d33723ba2fe7c4d49b7f5e64914cedd29b8",
-    "imageLastModified": "Sat, 19 Dec 2026 23:55:06 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "ef9066bd15d6212848a9d5af1fb11112ee7157d54b31bec11f1961d79964f9a8",
+    "imageLastModified": "Mon, 21 Dec 2026 00:29:04 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-shiroishi-hondori": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "VVeH9H8vUkY"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-soen": {
     "authorName": "mediaservice rainbowinternet",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "0hwXny-dfZk",
-    "suggestedVideoId": "0hwXny-dfZk"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-sosei-asahi": {
     "authorName": "朝日新聞LIVE",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-sosei-sodane": {
     "authorName": "SODANEチャンネル",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-station-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "4cb950bb9f4ffc1e1d50db413388324b5c5d2c6e76944157337f774dcb09d814",
-    "imageLastModified": "Sat, 19 Dec 2026 23:57:12 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "ad3b716c2f68b459ada3bace45559a10d4f6b98f126fb5991d70986a0407358b",
+    "imageLastModified": "Mon, 21 Dec 2026 00:29:12 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-station-hbcnews": {
     "authorName": "HBCニュース　北海道放送",
-    "failCount": 2,
+    "failCount": 3,
     "firstFailAt": "2026-12-19T00:29:57Z",
-    "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "dead",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "_k37pCChbbg",
-    "suggestedVideoId": "_k37pCChbbg"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-sapporo-station-htb": {
     "authorName": "HTB北海道テレビ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-station-stv": {
@@ -1378,8 +1322,8 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-stv-honsha": {
@@ -1387,101 +1331,94 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-susukino": {
     "authorName": "SODANEチャンネル",
-    "failCount": 4,
+    "failCount": 5,
     "firstFailAt": "2026-12-17T01:46:56Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-16T09:30:09Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "T8K4Lp_AY9s",
-    "suggestedVideoId": "T8K4Lp_AY9s"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-sapporo-tanuki4": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "Hb5_1u3iWpU"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-tanuki8": {
     "authorName": "Hokkaido Kurashi no Yomimono",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-tongu": {
     "authorName": "株式会社技研工房",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-sapporo-utsukushigaoka": {
     "authorName": "北海道札幌市清田区美しが丘一条ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "GkaJ6Tbsais",
-    "suggestedVideoId": "GkaJ6Tbsais"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-sapporo-winter-puu": {
     "authorName": "【ほっかいどう】ぷーちゃんねるResort",
-    "failCount": 6,
+    "failCount": 7,
     "firstFailAt": "2026-12-15T15:25:48Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "tv9eCtcfFI0",
-    "suggestedVideoId": "tv9eCtcfFI0"
+    "softCount": 1,
+    "softSince": "2026-12-21T00:23:58Z"
   },
   "douou-shikotsu-hoohoo": {
     "authorName": "Cafe Lunch Store Hoo-Hoo!",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "67IzyrnJTKA"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-takino-daibutsu": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "170b9e4fce84e01dc2147d6e4a8b08e2cbfb5d8b975e7d753a565073feab508e",
-    "imageLastModified": "Sat, 19 Dec 2026 23:56:25 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "d1fe148879e5f37e6025e0b20f7cfe9970a64fbba80af7b3612d1b8839fd9486",
+    "imageLastModified": "Mon, 21 Dec 2026 00:26:24 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-teine-from-city": {
     "authorName": "手稲山ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "wonCxsHgM2M"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-teine-highland": {
     "authorName": "TEINE CHANNEL ～サッポロテイネ公式～",
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-teine-olympia": {
@@ -1489,525 +1426,497 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-teine-stills": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-tobetsu-nishi": {
     "authorName": "TobetsuTown",
-    "failCount": 2,
+    "failCount": 3,
     "firstFailAt": "2026-12-19T00:29:57Z",
-    "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "dead",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-18T00:34:51Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "softCount": 2,
-    "softSince": "2026-12-19T00:29:57Z"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-tobetsu-shirakaba": {
     "authorName": "TobetsuTown",
-    "failCount": 2,
+    "failCount": 3,
     "firstFailAt": "2026-12-19T00:29:57Z",
-    "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "dead",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-18T00:34:51Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "softCount": 2,
-    "softSince": "2026-12-19T00:29:57Z"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "douou-tomakomai-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "fde951991633c5005b9ac817253852d5e4c828390f61868c2f08769f6f11ed7b",
-    "imageLastModified": "Sat, 19 Dec 2026 23:59:14 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "00f2cb7ce1e01147eb092b4181c2777a5a17cad3317759c801938323ee03f233",
+    "imageLastModified": "Mon, 21 Dec 2026 00:31:13 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-tomakomai-omotemachi": {
     "authorName": "北海道苫小牧市表町ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK",
-    "resolvedVideoId": "jbTF72eOYPQ",
-    "suggestedVideoId": "jbTF72eOYPQ"
+    "resolvedVideoId": "me0f2ZB2Aqo",
+    "suggestedVideoId": "me0f2ZB2Aqo"
   },
   "douou-tomakomai-omotemachi-traffic": {
     "authorName": "北海道苫小牧市表町交通状況ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "NvstFweok2M",
-    "suggestedVideoId": "NvstFweok2M"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-tomakomai-sakuragi": {
     "authorName": "北海道苫小牧市桜木町 糸井東大通ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "2GXpcZvROe4",
-    "suggestedVideoId": "2GXpcZvROe4"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-tomakomai-tarumae-jinja": {
     "authorName": "街角ライブカメラ",
-    "failCount": 1,
+    "failCount": 2,
     "firstFailAt": "2026-12-19T23:52:30Z",
     "health": "offline",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T00:29:57Z",
     "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "softCount": 1,
+    "softCount": 2,
     "softSince": "2026-12-19T23:52:30Z"
   },
   "douou-toya-geoview": {
     "authorName": "GeoView Toya",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "f25Mib6JY98"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-toya-windsor-bay": {
     "authorName": "ザ・ウィンザーホテル洞爺リゾート&スパ【公式】",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-toya-windsor-lake": {
     "authorName": "ザ・ウィンザーホテル洞爺リゾート&スパ【公式】",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-usu-jma-higashi": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-usu-jma-tsukiura": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-usuzan-ropeway": {
-    "failCount": 2,
-    "firstFailAt": "2026-12-19T00:29:57Z",
+    "failCount": 0,
     "frameable": true,
-    "health": "offline",
-    "imageHash": "183e8f60ea8c76d1ebe65ba0108a48bcb37edf27a6f346792a47399e057ec4ad",
-    "imageLastModified": "Fri, 18 Dec 2026 00:40:04 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-18T00:34:51Z",
-    "lastResult": "IMG_NOT_IMAGE：回 200 但不是圖片（content-type text/html）"
+    "health": "ok",
+    "imageHash": "d372c2a766dc26e5aeeb12899f989ce8f8813e0f6f87ec44ae12b73954bc15bf",
+    "imageLastModified": "Mon, 21 Dec 2026 00:32:02 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
+    "lastResult": "OK"
   },
   "douou-yotei-honda": {
     "authorName": "本田珈琲店 | Niseko Mt Yotei Views & Ambience",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "IaIO5nZasMg"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "douou-yotei-htm": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "douou-yotei-kimobetsu": {
     "authorName": "喜茂別町ライブカメラ",
-    "failCount": 5,
+    "failCount": 6,
     "firstFailAt": "2026-12-16T09:30:09Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "softCount": 5,
+    "softCount": 6,
     "softSince": "2026-12-16T09:30:09Z"
   },
   "doutou-abashiri-midorimachi": {
     "authorName": "北海道網走市緑町ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "w4cJ6pAqTso",
-    "suggestedVideoId": "w4cJ6pAqTso"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-abashiri-minami4": {
     "authorName": "北海道網走市南四条東ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "EfxYIjCBv0s",
-    "suggestedVideoId": "EfxYIjCBv0s"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-abashiri-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-abashiri-yobito": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "5-uXT83LqBU"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-akan-ski": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-akkeshi-conchiglie": {
     "authorName": "厚岸町コンキリエカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-akkeshi-tokotan": {
     "authorName": "厚岸町床潭（トコタン）漁港カメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-akkeshi-waterfowl": {
     "authorName": "厚岸水鳥観察館",
-    "failCount": 7,
+    "failCount": 8,
     "firstFailAt": "2026-12-14T09:31:40Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastResult": "YT_ID_ROTATED：需更新 ID：直播已結束（變成錄影）。到 https://www.youtube.com/channel/UCGQZx8NjiNpLv3iYFPdTdUA/streams 找新的影片 ID（已連續 3 次或超過 14 天）",
     "needsNewId": true,
-    "resolvedVideoId": "X6YIT897bOw",
-    "softCount": 9,
-    "softSince": "2026-12-12T09:10:02Z",
-    "suggestedVideoId": "X6YIT897bOw"
+    "softCount": 10,
+    "softSince": "2026-12-12T09:10:02Z"
   },
   "doutou-bihoro-pass": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-furen-lake": {
     "authorName": "レイクサンセット　Lake Sunset",
-    "failCount": 8,
+    "failCount": 9,
     "firstFailAt": "2026-12-13T09:06:58Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "3n-Boa4EXcY",
-    "suggestedVideoId": "3n-Boa4EXcY"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "doutou-hamanaka-townhall": {
     "authorName": "浜中町ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-iozan-mokmok": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "2c5b4fd858c6397f2a6c74b4b17f51f5012096525dd5fe2ac0fcae18437a2949",
-    "imageLastModified": "Sun, 20 Dec 2026 00:03:19 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "8a3d0de9a8f057c0e5aba2e78d0800dc797fc3485ed3a3cff830382033427161",
+    "imageLastModified": "Mon, 21 Dec 2026 00:34:19 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kawayu-onsen": {
     "authorName": "お宿欣喜湯＆別邸忍冬（川湯温泉）",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kiritappu-biwase": {
     "authorName": "NPO法人霧多布湿原ナショナルトラスト",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kiritappu-center": {
     "authorName": "浜中町ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kitami-tokiwacho": {
     "authorName": "北海道北見市常盤町ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "GQtzIYayqFI",
-    "suggestedVideoId": "GQtzIYayqFI"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-koshimizu-hanayaka-parking": {
     "authorName": "小清水町役場ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-koshimizu-hanayaka-sea": {
     "authorName": "小清水町役場ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-koshimizu-townhall": {
     "authorName": "小清水町役場ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-doshin": {
     "authorName": "北海道新聞　どうしん動画ニュース",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "d43ca97b8ccbec377bda7568f19ec847ac107220adbe35ac3d4b7ee6ce91fc72",
-    "imageLastModified": "Sun, 20 Dec 2026 00:03:07 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "dcbb61cce58872df7f76e8abca3a4e3e22760068a577e5c4aa0a651bd7b42e9b",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:07 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-hoshigaura": {
     "authorName": "サンエス電気通信株式会社",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-maizuru": {
     "authorName": "釧路夕焼け倶楽部",
-    "failCount": 5,
+    "failCount": 6,
     "firstFailAt": "2026-12-16T09:30:09Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_ENDED：直播已結束（變成錄影）（已連續 3 次或超過 14 天）",
-    "resolvedVideoId": "UN0Vm3j2v68",
-    "softCount": 7,
-    "softSince": "2026-12-14T09:31:40Z",
-    "suggestedVideoId": "UN0Vm3j2v68"
+    "softCount": 8,
+    "softSince": "2026-12-14T09:31:40Z"
   },
   "doutou-kushiro-moo-estuary": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "5decd4aaddd339710d91f1cbcab1b3a1838247cbf3e7c7d437fb2562661521c5",
-    "imageLastModified": "Sat, 19 Dec 2026 23:56:53 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "af82e5b59c47c881a65e4b1881847183319ea904959debfd2898a68c215e9dc1",
+    "imageLastModified": "Mon, 21 Dec 2026 00:26:54 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-moo-pacific": {
     "authorName": "サンエス電気通信株式会社",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-nusamai-bridge": {
     "authorName": "サンエス電気通信株式会社",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-ohashi-road": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-otanoshike-road": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-river-mouth": {
     "authorName": "北海道釧路市大川町釧路川河口ライブカメラ",
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "0sa_IBK84Hk",
-    "suggestedVideoId": "0sa_IBK84Hk"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-kushiro-saki-lighthouse": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "1023833047603c66c402a1399a8bbef141ed5ac91ef191aff0ca1d748725f4de",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:00 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "79f6a043d0adfa416cf2e96cb697549082d2837d74b209bcfc19778e6fafe627",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:00 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kushiro-sunset-ana": {
     "authorName": "釧路夕焼け倶楽部& ANA釧路",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-kussharo-sunayu": {
     "failCount": 0,
     "health": "unknown",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastResult": "LINK_BLOCKED：回 403，換瀏覽器 UA 仍被擋；請人工確認"
   },
   "doutou-mashu-first-observatory": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "2a3468c851131c3626e49cfe869a2cb25763f990b066fa573186fce0d23fe220",
-    "imageLastModified": "Sun, 20 Dec 2026 00:03:31 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "fb44872113c05c195752e17af34fe2a24675ef462e6b77101688037b75fe1cdd",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:14 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-monbetsu-city": {
     "authorName": "株式会社　尾崎建機",
-    "failCount": 3,
+    "failCount": 4,
     "firstFailAt": "2026-12-18T00:34:51Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-17T01:46:56Z",
-    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔",
-    "resolvedVideoId": "IrosKYcWCIU",
-    "suggestedVideoId": "IrosKYcWCIU"
+    "lastResult": "YT_UNPLAYABLE：直播已結束且沒有存檔"
   },
   "doutou-monbetsu-tokkari": {
     "authorName": "紋別アザラシシーパラダイス",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-nakashibetsu-kaiyodai": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "4807a3475ae57d5fa0f1a1659a226ae2ced61728c30d00b2cd6f4ac64d4ef4d8",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:58 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "186bdc8e38dbebdeda8b83fb5734c227cc808beaa14f1c01eda6442e2bf08ddf",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:58 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-nakashibetsu-kunashiri": {
     "authorName": "Sys-T Network",
-    "failCount": 8,
+    "failCount": 9,
     "firstFailAt": "2026-12-13T09:06:58Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_EMBED_DISABLED：oEmbed 403：不能嵌入或不公開 → 改 link-only"
   },
   "doutou-nakashibetsu-musadake": {
     "authorName": "Sys-T Network",
-    "failCount": 8,
+    "failCount": 9,
     "firstFailAt": "2026-12-13T09:06:58Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_EMBED_DISABLED：oEmbed 403：不能嵌入或不公開 → 改 link-only"
   },
   "doutou-nakashibetsu-odori": {
     "authorName": "Sys-T Network",
-    "failCount": 8,
+    "failCount": 9,
     "firstFailAt": "2026-12-13T09:06:58Z",
     "health": "dead",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-12T09:39:02Z",
     "lastResult": "YT_EMBED_DISABLED：oEmbed 403：不能嵌入或不公開 → 改 link-only"
   },
@@ -2015,234 +1924,232 @@
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "74234a5376c02e2c7510f3422c4dc266c49b6b6d7fc2ad9e1e0bd1f876c58d34",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:53 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "6a67a09a8b20d9fc1159adeef6bc681aac6a2ac6aa8a059139f0d2fb4501482d",
+    "imageLastModified": "Mon, 21 Dec 2026 00:33:54 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-nemuro-hanasaki-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "8cfe26334958fcec05477f3657d5f53793585c63a33e744325195a897c34e1ba",
-    "imageLastModified": "Sun, 20 Dec 2026 00:03:05 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "464a5d6b062a7302b1cc139cf70064b465d85bb045b27d8bd90f82cf920b3c15",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:04 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-nemuro-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-nosappu-lighthouse": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "6f25e2a64649cb2b65a506a394b0ec0088e5987fd48c9f846578d9f6000577a6",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:01 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "9e85ac3b95cdedbf0a434ec6452cdb54aa3e3992c4eabf547a217a38e9c3378e",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:00 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-rausu-kunashiri-tower": {
     "authorName": "北方領土ライブカメラ",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-saroma-lakemouth-lighthouse": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "36142991fa74c68cab28d785abd9d5b0dbf5b2d338d9cf00c536ec39845976c1",
-    "imageLastModified": "Sun, 20 Dec 2026 00:00:02 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "be41894bddaf47aceb56afdb2b4a3b0341611172d137521f62f7706a51683628",
+    "imageLastModified": "Mon, 21 Dec 2026 00:30:01 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-saroma-tokoro": {
     "authorName": "藤吉電子設計",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-saroma-wakka": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "PTJDoZIqh-0"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-tofutsu-lake": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-tsurui-env-tancho": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-tsurui-sanctuary-feeding": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "769fd6e3906d92ab2d46bc8d29ac2a3721546ed6a41701b31692905ed7c0d9dd",
-    "imageLastModified": "Sun, 20 Dec 2026 00:01:21 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "1f939c2c40d3d3baf8b06c2d210691dbba18e968d83ff70a234ff80a98dd8858",
+    "imageLastModified": "Mon, 21 Dec 2026 00:36:20 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-tsurui-sanctuary-natural": {
     "failCount": 0,
     "frameable": false,
     "health": "ok",
-    "imageHash": "233fd0d60d3a9505770d2589caae64b304fd369640fa8661934ca1e0ca09a337",
-    "imageLastModified": "Sat, 19 Dec 2026 23:58:41 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "4884cb9f0c7e71a6e79fb0a626d7191873808055215c06b5742bddf76b12595f",
+    "imageLastModified": "Mon, 21 Dec 2026 00:28:41 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-utoro-daiichi-hotel": {
     "authorName": "知床第一ホテル【公式】",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-utoro-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "79844a9520eb00770a98afac41e1fbd0409e69c98afc49383dc0c97dfa7f60f9",
-    "imageLastModified": "Sun, 20 Dec 2026 00:03:11 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "3cb7fbb62332c59dcb92868737910429a2da1839324f705e2ad753ddd023ed36",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:10 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "doutou-utoro-rembrandt": {
     "failCount": 0,
-    "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
+    "health": "unknown",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
     "lastOkAt": "2026-12-19T23:52:30Z",
-    "lastResult": "OK",
-    "resolvedVideoId": "rP0ngnvdIzo"
+    "lastResult": "YT_PARSE：頻道頁找不到 canonical（YouTube 可能改版）"
   },
   "doutou-utoro-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-hiroo-bridge-road": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-hiroo-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "d044363b08bc5c814933ddcbb71e887f8c0f016e35a2414f7060afd21e58f550",
-    "imageLastModified": "Sun, 20 Dec 2026 00:05:12 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "0259127a3973ffda4de971c89a55db1c5e597909ad2bcf2ec27e8c193c86f936",
+    "imageLastModified": "Mon, 21 Dec 2026 00:35:11 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-naitai-highland": {
     "authorName": "かみしほろスマートPASSチャンネル",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-obihiro-airport": {
     "authorName": "十勝毎日新聞",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-obihiro-hbc": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "imageHash": "0d6c223e3a5fdbd579a9e972d9b26179a40331f2be9a86ea46c83f6fa11468c0",
-    "imageLastModified": "Sun, 20 Dec 2026 00:05:02 GMT",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "imageHash": "acced77288be3209790b5a50c284de70a6ece8614c22c3d35c6da288102ecf6b",
+    "imageLastModified": "Mon, 21 Dec 2026 00:37:02 GMT",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-obihiro-station": {
     "authorName": "十勝毎日新聞",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-obihiro-stv": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-sahoro-ski": {
     "failCount": 0,
     "frameable": true,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-shihoro-town": {
     "authorName": "ジャガイモンプロジェクト 北海道士幌町",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-tokachi-ohashi": {
     "authorName": "十勝毎日新聞",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   },
   "tokachi-tokachigawa-hakucho-bridge": {
     "authorName": "十勝毎日新聞",
     "failCount": 0,
     "health": "ok",
-    "lastCheckedAt": "2026-12-19T23:52:30Z",
-    "lastOkAt": "2026-12-19T23:52:30Z",
+    "lastCheckedAt": "2026-12-21T00:23:58Z",
+    "lastOkAt": "2026-12-21T00:23:58Z",
     "lastResult": "OK"
   }
 }
